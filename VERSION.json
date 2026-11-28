@@ -1,7 +1,7 @@
 {
   "name": "IVY CAR",
-  "version": "0.6.4",
-  "status": "Arquitetura tecnológica e instalação documentadas; consultas CAR permanecem em validação",
+  "version": "0.6.5",
+  "status": "Consulta federal por tema independente, progressiva; filtro espacial e alternativa em lotes; rede real pendente",
   "date": "2026-11-28",
   "pilot": "Mato Grosso do Sul",
   "language": "pt-BR",
@@ -27,7 +27,7 @@
   "thematic_style": "SGB: renderer recuperado; outras paletas identificadas; PIN MS: atualização local pendente",
   "field_notebook": "Caderno territorial: fichas opcionais, contexto poligonal, vínculo manual, GPS, área local, foto opcional original, relatório HTML A4, GPX/JSON/CSV/GeoJSON/ZIP; validação física pendente",
   "help": "113 fichas didáticas (50 locais, 51 tipos federais, 12 serviços remotos), 7 atividades, glossário e guia imprimível; datas de corte e atualização opcional preservadas. Capítulo de arquitetura, instalação por dispositivo, privacidade, limites e exercício de verificação offline.",
-  "federal_selection": "consulta temática por área: até 15 imóveis automaticamente ou seleção manual de até 15; diagnóstico API/rede; WFS real não validado",
+  "federal_selection": "Vista: filtro espacial MS por tema independente; até 500 feições por tema, 200 perímetros por vista; alternativa em lotes de 15 (máximo 60 lotes); 24 MiB de feições por consulta. Avançada manual: 15 códigos. Validação real pendente.",
   "map_reference": "OSM Carto padrão/cinza opcional, grade geográfica WGS84 adaptativa e coordenadas do centro; teste de rede real pendente",
   "sicar_transport": "HTTPS verificado: Python/OpenSSL; alternativa curl.exe do Windows em falha TLS, teste real pendente",
   "cartographic_line_style": "Contatos hidroestratigráficos: linhas contínuas e tracejadas, cores de visualização IVY CAR, espessura/opacidade adaptativas; rótulos municipais sem sobreposição.",

@@ -14,11 +14,11 @@ class ArchitectureTests(unittest.TestCase):
         self.assertIn('Exercício',standalone)
     def test_cache_and_version(self):
         sw=(ROOT/'service-worker.js').read_text()
-        self.assertIn('ivy-car-v064-core',sw)
+        self.assertIn('ivy-car-v065-core',sw)
         self.assertIn('ivy-car-v061-layers',sw)
         self.assertIn("'./docs/arquitetura_tecnologica.html'",sw)
         index=(ROOT/'index.html').read_text()
         for resource in re.findall(r'(?:src|href)="([^"#]+\?v=[0-9]+)"',index):
             self.assertIn("'./"+resource+"'",sw)
-        self.assertEqual(json.loads((ROOT/'VERSION.json').read_text())['version'],'0.6.4')
+        self.assertEqual(json.loads((ROOT/'VERSION.json').read_text())['version'],'0.6.5')
 if __name__=='__main__': unittest.main()

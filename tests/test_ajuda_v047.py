@@ -11,7 +11,7 @@ class AjudaTests(unittest.TestCase):
         self.assertIn('bibliografia',{x[0] for x in sections}); self.assertIn('autores',{x[0] for x in sections})
         for p in ['help.js','assets/institucional/uems.jpeg','assets/institucional/ppgdrs.jpg','docs/bibliografia.html','docs/fontes_camadas.csv']:
             self.assertTrue((ROOT/p).is_file());self.assertIn("'./"+p,(ROOT/'service-worker.js').read_text())
-        self.assertEqual(json.loads((ROOT/'VERSION.json').read_text())['version'],'0.6.4')
+        self.assertEqual(json.loads((ROOT/'VERSION.json').read_text())['version'],'0.6.5')
         by_id={x[0]:x[2] for x in sections}
         for section in ('inicio','car'):
             self.assertIn('Nota fundamental',by_id[section]); self.assertIn('CORS',by_id[section])

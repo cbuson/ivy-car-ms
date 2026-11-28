@@ -46,7 +46,7 @@ def build(params):
             f=q['CQL_FILTER']
             if not FILTER.fullmatch(f):
                 m=VIEW_FILTER.fullmatch(f)
-                if t==PERIM or not m or not FILTER.fullmatch(m.group(1)) or m.group(2) not in fields:raise ValueError('Código CAR ou filtro espacial inválido.')
+                if t==PERIM or not m or not (FILTER.fullmatch(m.group(1)) or m.group(1)=="cod_imovel LIKE 'MS-50%'") or m.group(2) not in fields:raise ValueError('Código CAR ou filtro espacial inválido.')
                 check_box(m.groups()[2:])
     else:raise ValueError('Operação inválida.')
     return url+'?'+urllib.parse.urlencode(q)

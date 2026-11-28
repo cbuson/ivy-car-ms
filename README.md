@@ -1,3 +1,7 @@
+# IVY CAR v0.6.5 — consulta independente das camadas CAR
+
+Consulta federal por extensão e tema selecionado, sem bloqueio geral acima de 15 imóveis. Filtro espacial WFS com prefixo CAR de MS e BBOX; até 500 feições por tema, 200 perímetros e 8 MiB por resposta. Caso o serviço rejeite expressamente o filtro direto, usa lotes de até 15 códigos (máximo 60 lotes alternativos por operação). Memória de feições limitada a 24 MiB por consulta federal; pacote offline continua limitado a 20 MiB. Resultados parciais, limites, erros e respostas vazias são identificados. A consulta manual avançada continua limitada a 15 códigos. A atualização automática continua opcional. Não há download integral do CAR. A aceitação do novo filtro pelo SICAR e CORS da fonte temática ainda exigem teste real; testes simulados não comprovam conectividade. Dados, guia didático e caderno mantidos.
+
 # IVY CAR v0.6.4 — arquitetura tecnológica e autonomia digital
 
 Ajuda → Arquitetura tecnológica, autonomia digital e soberania dos dados: hospedagem estática, processamento no dispositivo, fluxo de dados, consulta seletiva aos serviços oficiais, armazenamento local e limites. Inclui exercício de verificação online/offline e instalação por dispositivo. Capítulo imprimível: `docs/arquitetura_tecnologica.html`. Mantidos os dados, conectores e guia didático; sem alteração de geometria, perfis, itinerários ou formato do caderno. Não há comprovação nova de redução de carga no SICAR.
