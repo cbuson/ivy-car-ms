@@ -1,3 +1,15 @@
+# IVY CAR v0.6.4 — arquitetura tecnológica e autonomia digital
+
+Ajuda → Arquitetura tecnológica, autonomia digital e soberania dos dados: hospedagem estática, processamento no dispositivo, fluxo de dados, consulta seletiva aos serviços oficiais, armazenamento local e limites. Inclui exercício de verificação online/offline e instalação por dispositivo. Capítulo imprimível: `docs/arquitetura_tecnologica.html`. Mantidos os dados, conectores e guia didático; sem alteração de geometria, perfis, itinerários ou formato do caderno. Não há comprovação nova de redução de carga no SICAR.
+
+# IVY CAR v0.6.3 — guia didático
+
+Ajuda → Guia de utilização das camadas: 113 fichas individuais (50 camadas locais, 51 tipos federais, 12 serviços remotos), com aplicação, exercício, combinações e limites. Ajuda → Atividades de aprendizagem: sete roteiros com objetivos, procedimentos, entrega e critérios de avaliação, além de glossário. Guia imprimível: `docs/guia_didatico.html`. Os dados cartográficos, os conectores, os perfis e os itinerários não foram alterados. As consultas reais e o uso offline em dispositivos físicos continuam sujeitos à validação. Não há certificação ambiental.
+
+# IVY CAR v0.6.2 — APP e consulta seletiva
+
+APP declaradas e APP a recompor em grupos próprios, seleção individual ou por grupo, estado por tema, cores distintas e perímetros mais transparentes. Atualização automática opcional, desligada inicialmente. Limites de 15 imóveis por consulta temática e 500 feições por tema preservados. Dados oficiais em tempo real dependem de rede, TLS e CORS; nenhuma garantia de ausência de APP em resposta vazia. As 50 camadas territoriais, 3.877 poços e 960 silos permanecem inalterados. GitHub Pages: publique os arquivos na raiz, sem GeoPackages completos.
+
 # IVY CAR v0.6.1 — base territorial local e CAR sob demanda
 
 **Escopo: exclusivamente Mato Grosso do Sul.** A base distribuída contém 50 camadas e 47.819 registros geográficos, inclusive 3.877 poços SIAGAS e 960 silos CONAB/WRI (compilação 23/07/2026, arquivo modificado 20/08/2026). Não é necessário obter os silos novamente. Os dados de corte, fontes, limitações e links de atualização são apresentados na Ajuda. Os GeoPackages completos do SICAR não integram o pacote nem devem entrar no Git. A consulta por área visível do SICAR federal e do CAR-MS estadual usa fontes independentes. A atualização após zoom é ativada na tela da fonte; pode ser desligada. Apenas a última fonte aberta é atualizada automaticamente. Limites: 0,65° por eixo, 200 imóveis federais por vista, 15 imóveis para temas ambientais, 500 feições por tema/camada. Consultas parciais e falhas são identificadas; não constituem certificação ambiental.

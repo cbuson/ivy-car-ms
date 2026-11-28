@@ -20,3 +20,11 @@ Thumbs.db
 # Camadas adquiridas localmente: aguardar auditoria de licenças
 /data/local/
 /data/camadas_locais.json
+
+# Bases integrais e registros locais: nunca publicar
+*.gpkg
+*.gpkg-wal
+*.gpkg-shm
+*.zip
+*.sqlite
+*.sqlite3

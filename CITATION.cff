@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Se utilizar o IVY CAR, cite esta versão e as fontes primárias das camadas."
 title: "IVY CAR: Plataforma Aberta de Inteligência Territorial Rural"
 type: software
-version: "0.6.1"
+version: "0.6.4"
 authors:
   - family-names: "Busón Buesa"
     given-names: "Carlos"

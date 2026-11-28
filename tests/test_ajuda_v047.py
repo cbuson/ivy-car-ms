@@ -7,11 +7,11 @@ class AjudaTests(unittest.TestCase):
         self.assertEqual({x['id'] for x in rows},{x['id'] for x in cat+online}); self.assertEqual(sum(x['estado']=='local' for x in rows),50); self.assertEqual(sum(x['estado']=='servico_remoto_experimental' for x in rows),12)
         self.assertTrue(all(x['fonte'] and x['url'] for x in rows))
     def test_help_sections_and_cache(self):
-        js=(ROOT/'help.js').read_text(); sections=json.loads(re.search(r'const sections=(.*);\n',js).group(1)); self.assertEqual(len(sections),10); self.assertEqual(len({x[0] for x in sections}),10)
+        js=(ROOT/'help.js').read_text(); sections=json.loads(re.search(r'const sections=(.*);\n',js).group(1)); self.assertEqual(len(sections),13); self.assertEqual(len({x[0] for x in sections}),13)
         self.assertIn('bibliografia',{x[0] for x in sections}); self.assertIn('autores',{x[0] for x in sections})
         for p in ['help.js','assets/institucional/uems.jpeg','assets/institucional/ppgdrs.jpg','docs/bibliografia.html','docs/fontes_camadas.csv']:
             self.assertTrue((ROOT/p).is_file());self.assertIn("'./"+p,(ROOT/'service-worker.js').read_text())
-        self.assertEqual(json.loads((ROOT/'VERSION.json').read_text())['version'],'0.6.1')
+        self.assertEqual(json.loads((ROOT/'VERSION.json').read_text())['version'],'0.6.4')
         by_id={x[0]:x[2] for x in sections}
         for section in ('inicio','car'):
             self.assertIn('Nota fundamental',by_id[section]); self.assertIn('CORS',by_id[section])

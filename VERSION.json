@@ -1,7 +1,7 @@
 {
   "name": "IVY CAR",
-  "version": "0.6.1",
-  "status": "CAR federal e estadual por área visível; 50 camadas locais; validação de rede pendente",
+  "version": "0.6.4",
+  "status": "Arquitetura tecnológica e instalação documentadas; consultas CAR permanecem em validação",
   "date": "2026-11-28",
   "pilot": "Mato Grosso do Sul",
   "language": "pt-BR",
@@ -26,7 +26,7 @@
   "acquisition_ui": "Poços incluídos; silos locais preservados; atualização opcional; SICAR via ZIP ou GPKG oficial local.",
   "thematic_style": "SGB: renderer recuperado; outras paletas identificadas; PIN MS: atualização local pendente",
   "field_notebook": "Caderno territorial: fichas opcionais, contexto poligonal, vínculo manual, GPS, área local, foto opcional original, relatório HTML A4, GPX/JSON/CSV/GeoJSON/ZIP; validação física pendente",
-  "help": "Datas de corte por camada; atualização opcional nas fontes; preservação dos dados locais.",
+  "help": "113 fichas didáticas (50 locais, 51 tipos federais, 12 serviços remotos), 7 atividades, glossário e guia imprimível; datas de corte e atualização opcional preservadas. Capítulo de arquitetura, instalação por dispositivo, privacidade, limites e exercício de verificação offline.",
   "federal_selection": "consulta temática por área: até 15 imóveis automaticamente ou seleção manual de até 15; diagnóstico API/rede; WFS real não validado",
   "map_reference": "OSM Carto padrão/cinza opcional, grade geográfica WGS84 adaptativa e coordenadas do centro; teste de rede real pendente",
   "sicar_transport": "HTTPS verificado: Python/OpenSSL; alternativa curl.exe do Windows em falha TLS, teste real pendente",
@@ -41,5 +41,6 @@
     "CNES completo",
     "SIGEF",
     "áreas urbanizadas"
-  ]
+  ],
+  "car_ui": "APP e APP a recompor separadas; seleção por grupo; estados individuais; consulta automática opcional, desativada inicialmente"
 }

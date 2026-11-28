@@ -1,21 +1,153 @@
 [
   {
-    "id": "vegetacao_nativa",
-    "label": "Remanescente de Vegetação Nativa",
-    "group": "Cobertura do solo",
-    "color": "#48975c"
+    "id": "app_rio_ate_10",
+    "label": "APP de rios até 10 m",
+    "group": "Áreas de Preservação Permanente (APP)",
+    "color": "#D5AA16"
   },
   {
-    "id": "area_consolidada",
-    "label": "Área Consolidada",
-    "group": "Cobertura do solo",
-    "color": "#48975c"
+    "id": "app_rio_10_a_50",
+    "label": "APP de rios de 10 a 50 m",
+    "group": "Áreas de Preservação Permanente (APP)",
+    "color": "#D5AA16"
   },
   {
-    "id": "area_pousio",
-    "label": "Área de Pousio",
-    "group": "Cobertura do solo",
-    "color": "#48975c"
+    "id": "app_rio_50_a_200",
+    "label": "APP de rios de 50 a 200 m",
+    "group": "Áreas de Preservação Permanente (APP)",
+    "color": "#D5AA16"
+  },
+  {
+    "id": "app_rio_200_a_600",
+    "label": "APP de rios de 200 a 600 m",
+    "group": "Áreas de Preservação Permanente (APP)",
+    "color": "#D5AA16"
+  },
+  {
+    "id": "app_rio_acima_600",
+    "label": "APP de rios acima de 600 m",
+    "group": "Áreas de Preservação Permanente (APP)",
+    "color": "#D5AA16"
+  },
+  {
+    "id": "app_nascente_olho_dagua",
+    "label": "APP de nascentes",
+    "group": "Áreas de Preservação Permanente (APP)",
+    "color": "#D5AA16"
+  },
+  {
+    "id": "app_lago_natural",
+    "label": "APP de lagos e lagoas naturais",
+    "group": "Áreas de Preservação Permanente (APP)",
+    "color": "#D5AA16"
+  },
+  {
+    "id": "app_vereda",
+    "label": "APP de veredas",
+    "group": "Áreas de Preservação Permanente (APP)",
+    "color": "#D5AA16"
+  },
+  {
+    "id": "app_manguezal",
+    "label": "APP de manguezais",
+    "group": "Áreas de Preservação Permanente (APP)",
+    "color": "#D5AA16"
+  },
+  {
+    "id": "app_banhado",
+    "label": "APP de banhado",
+    "group": "Áreas de Preservação Permanente (APP)",
+    "color": "#D5AA16"
+  },
+  {
+    "id": "app_restinga",
+    "label": "APP de restingas",
+    "group": "Áreas de Preservação Permanente (APP)",
+    "color": "#D5AA16"
+  },
+  {
+    "id": "app_reservatorio_artificial_decorrente_barramento",
+    "label": "APP de reservatório artificial",
+    "group": "Áreas de Preservação Permanente (APP)",
+    "color": "#D5AA16"
+  },
+  {
+    "id": "app_reservatorio_geracao_energia_ate_24_08_2001",
+    "label": "APP de reservatório de energia até 2001",
+    "group": "Áreas de Preservação Permanente (APP)",
+    "color": "#D5AA16"
+  },
+  {
+    "id": "app_area_topo_morro",
+    "label": "APP de topos de morro",
+    "group": "Áreas de Preservação Permanente (APP)",
+    "color": "#D5AA16"
+  },
+  {
+    "id": "app_borda_chapada",
+    "label": "APP de bordas de chapada",
+    "group": "Áreas de Preservação Permanente (APP)",
+    "color": "#D5AA16"
+  },
+  {
+    "id": "app_area_declividade_maior_45",
+    "label": "APP de declividade maior que 45°",
+    "group": "Áreas de Preservação Permanente (APP)",
+    "color": "#D5AA16"
+  },
+  {
+    "id": "app_area_altitude_superior_1800",
+    "label": "APP de altitude superior a 1.800 m",
+    "group": "Áreas de Preservação Permanente (APP)",
+    "color": "#D5AA16"
+  },
+  {
+    "id": "app_escadinha_rio_ate_10",
+    "label": "APP a recompor de rios até 10 m",
+    "group": "APP a recompor",
+    "color": "#D26935"
+  },
+  {
+    "id": "app_escadinha_rio_10_a_50",
+    "label": "APP a recompor de rios de 10 a 50 m",
+    "group": "APP a recompor",
+    "color": "#D26935"
+  },
+  {
+    "id": "app_escadinha_rio_50_a_200",
+    "label": "APP a recompor de rios de 50 a 200 m",
+    "group": "APP a recompor",
+    "color": "#D26935"
+  },
+  {
+    "id": "app_escadinha_rio_200_a_600",
+    "label": "APP a recompor de rios de 200 a 600 m",
+    "group": "APP a recompor",
+    "color": "#D26935"
+  },
+  {
+    "id": "app_escadinha_rio_acima_600",
+    "label": "APP a recompor de rios acima de 600 m",
+    "group": "APP a recompor",
+    "color": "#D26935"
+  },
+  {
+    "id": "app_escadinha_nascente_olho_dagua",
+    "label": "APP a recompor de nascentes",
+    "group": "APP a recompor",
+    "color": "#D26935"
+  },
+  {
+    "id": "app_escadinha_lago_natural",
+    "label": "APP a recompor de lagos e lagoas",
+    "group": "APP a recompor",
+    "color": "#D26935"
+  },
+  {
+    "id": "app_escadinha_vereda",
+    "label": "APP a recompor de veredas",
+    "group": "APP a recompor",
+    "color": "#D26935"
   },
   {
     "id": "arl_averbada",
@@ -36,226 +168,118 @@
     "color": "#176a38"
   },
   {
-    "id": "area_servidao_administrativa_total",
-    "label": "Servidão Administrativa",
-    "group": "Outras áreas",
-    "color": "#8b6654"
+    "id": "vegetacao_nativa",
+    "label": "Remanescente de Vegetação Nativa",
+    "group": "Vegetação Nativa",
+    "color": "#5D9F58"
   },
   {
-    "id": "area_uso_restrito_declividade_25_a_45",
-    "label": "Uso restrito (declividade 25° a 45°)",
-    "group": "Outras áreas",
-    "color": "#8b6654"
+    "id": "area_consolidada",
+    "label": "Área Consolidada",
+    "group": "Área Consolidada",
+    "color": "#B19A72"
   },
   {
-    "id": "area_uso_restrito_pantaneira",
-    "label": "Uso restrito (área pantaneira)",
-    "group": "Outras áreas",
-    "color": "#8b6654"
+    "id": "area_pousio",
+    "label": "Área de Pousio",
+    "group": "Área de Pousio",
+    "color": "#A4A66C"
   },
   {
     "id": "rio_ate_10",
     "label": "Curso d'água até 10 m",
-    "group": "Hidrografia e APP",
+    "group": "Hidrografia",
     "color": "#2387bc"
-  },
-  {
-    "id": "app_rio_ate_10",
-    "label": "APP de rios até 10 m",
-    "group": "Hidrografia e APP",
-    "color": "#d2ac21"
-  },
-  {
-    "id": "app_escadinha_rio_ate_10",
-    "label": "APP a recompor de rios até 10 m",
-    "group": "Hidrografia e APP",
-    "color": "#cc7956"
   },
   {
     "id": "rio_10_a_50",
     "label": "Curso d'água de 10 a 50 m",
-    "group": "Hidrografia e APP",
+    "group": "Hidrografia",
     "color": "#2387bc"
-  },
-  {
-    "id": "app_rio_10_a_50",
-    "label": "APP de rios de 10 a 50 m",
-    "group": "Hidrografia e APP",
-    "color": "#d2ac21"
-  },
-  {
-    "id": "app_escadinha_rio_10_a_50",
-    "label": "APP a recompor de rios de 10 a 50 m",
-    "group": "Hidrografia e APP",
-    "color": "#cc7956"
   },
   {
     "id": "rio_50_a_200",
     "label": "Curso d'água de 50 a 200 m",
-    "group": "Hidrografia e APP",
+    "group": "Hidrografia",
     "color": "#2387bc"
-  },
-  {
-    "id": "app_rio_50_a_200",
-    "label": "APP de rios de 50 a 200 m",
-    "group": "Hidrografia e APP",
-    "color": "#d2ac21"
-  },
-  {
-    "id": "app_escadinha_rio_50_a_200",
-    "label": "APP a recompor de rios de 50 a 200 m",
-    "group": "Hidrografia e APP",
-    "color": "#cc7956"
   },
   {
     "id": "rio_200_a_600",
     "label": "Curso d'água de 200 a 600 m",
-    "group": "Hidrografia e APP",
+    "group": "Hidrografia",
     "color": "#2387bc"
-  },
-  {
-    "id": "app_rio_200_a_600",
-    "label": "APP de rios de 200 a 600 m",
-    "group": "Hidrografia e APP",
-    "color": "#d2ac21"
-  },
-  {
-    "id": "app_escadinha_rio_200_a_600",
-    "label": "APP a recompor de rios de 200 a 600 m",
-    "group": "Hidrografia e APP",
-    "color": "#cc7956"
   },
   {
     "id": "rio_acima_600",
     "label": "Curso d'água acima de 600 m",
-    "group": "Hidrografia e APP",
+    "group": "Hidrografia",
     "color": "#2387bc"
-  },
-  {
-    "id": "app_rio_acima_600",
-    "label": "APP de rios acima de 600 m",
-    "group": "Hidrografia e APP",
-    "color": "#d2ac21"
-  },
-  {
-    "id": "app_escadinha_rio_acima_600",
-    "label": "APP a recompor de rios acima de 600 m",
-    "group": "Hidrografia e APP",
-    "color": "#cc7956"
   },
   {
     "id": "nascente_olho_dagua",
     "label": "Nascente ou olho d'água perene",
-    "group": "Hidrografia e APP",
+    "group": "Hidrografia",
     "color": "#2387bc"
-  },
-  {
-    "id": "app_nascente_olho_dagua",
-    "label": "APP de nascentes",
-    "group": "Hidrografia e APP",
-    "color": "#d2ac21"
-  },
-  {
-    "id": "app_escadinha_nascente_olho_dagua",
-    "label": "APP a recompor de nascentes",
-    "group": "Hidrografia e APP",
-    "color": "#cc7956"
   },
   {
     "id": "lago_natural",
     "label": "Lago ou lagoa natural",
-    "group": "Hidrografia e APP",
+    "group": "Hidrografia",
     "color": "#2387bc"
-  },
-  {
-    "id": "app_lago_natural",
-    "label": "APP de lagos e lagoas naturais",
-    "group": "Hidrografia e APP",
-    "color": "#d2ac21"
-  },
-  {
-    "id": "app_escadinha_lago_natural",
-    "label": "APP a recompor de lagos e lagoas",
-    "group": "Hidrografia e APP",
-    "color": "#cc7956"
   },
   {
     "id": "vereda",
     "label": "Vereda",
-    "group": "Hidrografia e APP",
+    "group": "Hidrografia",
     "color": "#2387bc"
-  },
-  {
-    "id": "app_vereda",
-    "label": "APP de veredas",
-    "group": "Hidrografia e APP",
-    "color": "#d2ac21"
-  },
-  {
-    "id": "app_escadinha_vereda",
-    "label": "APP a recompor de veredas",
-    "group": "Hidrografia e APP",
-    "color": "#cc7956"
   },
   {
     "id": "manguezal",
     "label": "Manguezal",
-    "group": "Hidrografia e APP",
+    "group": "Hidrografia",
     "color": "#2387bc"
-  },
-  {
-    "id": "app_manguezal",
-    "label": "APP de manguezais",
-    "group": "Hidrografia e APP",
-    "color": "#d2ac21"
   },
   {
     "id": "banhado",
     "label": "Banhado",
-    "group": "Hidrografia e APP",
+    "group": "Hidrografia",
     "color": "#2387bc"
-  },
-  {
-    "id": "app_banhado",
-    "label": "APP de banhado",
-    "group": "Hidrografia e APP",
-    "color": "#d2ac21"
   },
   {
     "id": "restinga",
     "label": "Restinga",
-    "group": "Hidrografia e APP",
+    "group": "Hidrografia",
     "color": "#2387bc"
-  },
-  {
-    "id": "app_restinga",
-    "label": "APP de restingas",
-    "group": "Hidrografia e APP",
-    "color": "#d2ac21"
   },
   {
     "id": "reservatorio_artificial_decorrente_barramento",
     "label": "Reservatório artificial (barramento)",
-    "group": "Hidrografia e APP",
+    "group": "Hidrografia",
     "color": "#2387bc"
-  },
-  {
-    "id": "app_reservatorio_artificial_decorrente_barramento",
-    "label": "APP de reservatório artificial",
-    "group": "Hidrografia e APP",
-    "color": "#d2ac21"
   },
   {
     "id": "reservatorio_geracao_energia_ate_24_08_2001",
     "label": "Reservatório de energia até 24/08/2001",
-    "group": "Hidrografia e APP",
+    "group": "Hidrografia",
     "color": "#2387bc"
   },
   {
-    "id": "app_reservatorio_geracao_energia_ate_24_08_2001",
-    "label": "APP de reservatório de energia até 2001",
-    "group": "Hidrografia e APP",
-    "color": "#d2ac21"
+    "id": "area_uso_restrito_declividade_25_a_45",
+    "label": "Uso restrito (declividade 25° a 45°)",
+    "group": "Área de Uso Restrito",
+    "color": "#8C68B1"
+  },
+  {
+    "id": "area_uso_restrito_pantaneira",
+    "label": "Uso restrito (área pantaneira)",
+    "group": "Área de Uso Restrito",
+    "color": "#8C68B1"
+  },
+  {
+    "id": "area_servidao_administrativa_total",
+    "label": "Servidão Administrativa",
+    "group": "Outras áreas",
+    "color": "#8b6654"
   },
   {
     "id": "area_topo_morro",
@@ -264,22 +288,10 @@
     "color": "#a97744"
   },
   {
-    "id": "app_area_topo_morro",
-    "label": "APP de topos de morro",
-    "group": "Relevo",
-    "color": "#d2ac21"
-  },
-  {
     "id": "borda_chapada",
     "label": "Borda de chapada",
     "group": "Relevo",
     "color": "#a97744"
-  },
-  {
-    "id": "app_borda_chapada",
-    "label": "APP de bordas de chapada",
-    "group": "Relevo",
-    "color": "#d2ac21"
   },
   {
     "id": "area_declividade_maior_45",
@@ -288,21 +300,9 @@
     "color": "#a97744"
   },
   {
-    "id": "app_area_declividade_maior_45",
-    "label": "APP de declividade maior que 45°",
-    "group": "Relevo",
-    "color": "#d2ac21"
-  },
-  {
     "id": "area_altitude_superior_1800",
     "label": "Altitude superior a 1.800 m",
     "group": "Relevo",
     "color": "#a97744"
-  },
-  {
-    "id": "app_area_altitude_superior_1800",
-    "label": "APP de altitude superior a 1.800 m",
-    "group": "Relevo",
-    "color": "#d2ac21"
   }
 ]
