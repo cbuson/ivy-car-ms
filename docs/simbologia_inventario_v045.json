@@ -1,0 +1,345 @@
+[
+  {
+    "id": "hex",
+    "classes": 0,
+    "field": null,
+    "status": "Símbolo simples de identificação",
+    "source": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio.html"
+  },
+  {
+    "id": "municipios_limites",
+    "classes": 0,
+    "field": null,
+    "status": "Símbolo simples de identificação",
+    "source": "https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/ESTADO_DE_MS_POLITICO/FeatureServer/0"
+  },
+  {
+    "id": "municipios_sedes",
+    "classes": 0,
+    "field": null,
+    "status": "Símbolo simples de identificação",
+    "source": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio.html"
+  },
+  {
+    "id": "localidades_aglomerados",
+    "classes": 8,
+    "field": "TIPO",
+    "status": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+    "source": "https://www.pinms.ms.gov.br/arcgis/rest/services/AGRAER_SERVICOS/Sede_dos_municipios_e_aglomerados_rurais_e_urbano/FeatureServer/1"
+  },
+  {
+    "id": "localidades_ibge_completas",
+    "classes": 10,
+    "field": "CT_LOCALID",
+    "status": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+    "source": "https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/localidades/Localidades_do_Brasil/2022/Localidades_UFs_shp.zip"
+  },
+  {
+    "id": "assentamentos_rurais_incra",
+    "classes": 5,
+    "field": "fase",
+    "status": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+    "source": "https://pamgia.ibama.gov.br/server/rest/services/01_Publicacoes_Bases/assentamentos_incra/FeatureServer/1"
+  },
+  {
+    "id": "terras_indigenas_poligonos",
+    "classes": 4,
+    "field": "fase_ti",
+    "status": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+    "source": "https://www.gov.br/funai/pt-br/atuacao/terras-indigenas/geoprocessamento-e-mapas"
+  },
+  {
+    "id": "territorios_quilombolas_poligonos",
+    "classes": 4,
+    "field": "fase",
+    "status": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+    "source": "https://pamgia.ibama.gov.br/server/rest/services/BasesSincronizadas/lim_quilombos_incra_a/FeatureServer/0"
+  },
+  {
+    "id": "localidades_indigenas_ibge",
+    "classes": 2,
+    "field": "SITUACAO",
+    "status": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+    "source": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio.html"
+  },
+  {
+    "id": "localidades_quilombolas_ibge",
+    "classes": 2,
+    "field": "OCORRENCIA",
+    "status": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+    "source": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio.html"
+  },
+  {
+    "id": "isa_uc_ms",
+    "classes": 8,
+    "field": "CATEGORIA",
+    "status": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+    "source": "https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/SiriemaGeo_Sisla/MapServer/3"
+  },
+  {
+    "id": "isa_za_ms",
+    "classes": 0,
+    "field": null,
+    "status": "Símbolo simples de identificação",
+    "source": "https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/SiriemaGeo_Sisla/MapServer/4"
+  },
+  {
+    "id": "isa_corredores_ecologicos",
+    "classes": 4,
+    "field": "corredor",
+    "status": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+    "source": "https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/SiriemaGeo_Sisla/MapServer/6"
+  },
+  {
+    "id": "isa_uso_restrito",
+    "classes": 0,
+    "field": null,
+    "status": "Símbolo simples de identificação",
+    "source": "https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/SiriemaGeo_Sisla/MapServer/49"
+  },
+  {
+    "id": "isa_aur_pantanal",
+    "classes": 0,
+    "field": null,
+    "status": "Símbolo simples de identificação",
+    "source": "https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/SiriemaGeo_Sisla/MapServer/47"
+  },
+  {
+    "id": "mapa_zee_ms",
+    "classes": 10,
+    "field": "zonas",
+    "status": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+    "source": "https://www.semadesc.ms.gov.br/wp-content/uploads/2018/04/Consolida%C3%A7%C3%A3o-ZEE-2%C2%AA-Aproxima%C3%A7%C3%A3o.pdf"
+  },
+  {
+    "id": "mapa_solos_ms",
+    "classes": 230,
+    "field": "classe",
+    "status": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas). Execute ATUALIZAR_SIMBOLOGIA.bat para obter o renderer oficial, quando disponível e compatível.",
+    "source": "https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/SiriemaGeo_Sisla/MapServer/42"
+  },
+  {
+    "id": "rodovias_federais",
+    "classes": 2,
+    "field": "COBE",
+    "status": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+    "source": "https://www.pinms.ms.gov.br/arcgis/rest/services/AGRAER_SERVICOS/Viario_MS/FeatureServer/2"
+  },
+  {
+    "id": "rodovias_estaduais",
+    "classes": 3,
+    "field": "COBE",
+    "status": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+    "source": "https://www.pinms.ms.gov.br/arcgis/rest/services/AGRAER_SERVICOS/Viario_MS/FeatureServer/1"
+  },
+  {
+    "id": "estradas_vicinais",
+    "classes": 2,
+    "field": "COBE",
+    "status": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+    "source": "https://www.pinms.ms.gov.br/arcgis/rest/services/AGRAER_SERVICOS/Estradas_Vicinais/MapServer/0"
+  },
+  {
+    "id": "ferrovias_operacao",
+    "classes": 5,
+    "field": "vhr_ferrov",
+    "status": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+    "source": "https://geo.infrasa.gov.br/server/rest/services/Ferrovias_Concedidas_em_opera%C3%A7%C3%A3o/FeatureServer/0"
+  },
+  {
+    "id": "terminais_ferroviarios",
+    "classes": 9,
+    "field": "mercadoria_",
+    "status": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+    "source": "https://geo.infrasa.gov.br/server/rest/services/Hosted/Terminal_Ferrovi%C3%A1rio/FeatureServer/0"
+  },
+  {
+    "id": "instalacoes_portuarias",
+    "classes": 0,
+    "field": null,
+    "status": "Símbolo simples de identificação",
+    "source": "https://geo.infrasa.gov.br/server/rest/services/Terminais_Portu%C3%A1rias/FeatureServer/0"
+  },
+  {
+    "id": "hidrovia_paraguai_ven_antaq",
+    "classes": 3,
+    "field": "tipo",
+    "status": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+    "source": "https://www.gov.br/antaq/pt-br/central-de-conteudos/informacoes-geograficas"
+  },
+  {
+    "id": "escolas",
+    "classes": 2,
+    "field": "TP_LOCALIZACAO",
+    "status": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+    "source": "https://download.inep.gov.br/dados_abertos/microdados_censo_escolar_2025_.zip"
+  },
+  {
+    "id": "pib_municipal_2021",
+    "classes": 5,
+    "field": "classe_visual",
+    "status": "Faixas de visualização IVY CAR (quantis da base municipal, sem desagregação territorial). Não são classes oficiais.",
+    "source": "https://www.ibge.gov.br/estatisticas/economicas/contas-nacionais/9088-produto-interno-bruto-dos-municipios.html"
+  },
+  {
+    "id": "pib_per_capita_2021",
+    "classes": 5,
+    "field": "classe_visual",
+    "status": "Faixas de visualização IVY CAR (quantis da base municipal, sem desagregação territorial). Não são classes oficiais.",
+    "source": "https://www.ibge.gov.br/estatisticas/economicas/contas-nacionais/9088-produto-interno-bruto-dos-municipios.html"
+  },
+  {
+    "id": "populacao_censo_2022_ms",
+    "classes": 5,
+    "field": "classe_visual",
+    "status": "Faixas de visualização IVY CAR (quantis da base municipal, sem desagregação territorial). Não são classes oficiais.",
+    "source": "https://sidra.ibge.gov.br/"
+  },
+  {
+    "id": "rotas_culturais_propostas",
+    "classes": 8,
+    "field": "tipo_registro",
+    "status": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+    "source": "https://github.com/cbuson/atlas-interativo-ms"
+  },
+  {
+    "id": "mapa_qualidade_agua_ana",
+    "classes": 0,
+    "field": null,
+    "status": "Símbolo simples de identificação",
+    "source": "https://www.gov.br/ana/pt-br/assuntos/monitoramento-e-eventos-criticos/qualidade-da-agua"
+  },
+  {
+    "id": "mapa_hidrogeologico_ms",
+    "classes": 8,
+    "field": "CLS_STYLE",
+    "status": "Cores e padrão de imagem extraídos do projeto QGIS oficial do SGB, renderer conservado em PIH MS.",
+    "source": "https://rigeo.sgb.gov.br/items/72faa1af-56fa-45cd-92d9-d53f2db27ee7"
+  },
+  {
+    "id": "mapa_vegetacao_original_radam",
+    "classes": 56,
+    "field": "legenda",
+    "status": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas). Execute ATUALIZAR_SIMBOLOGIA.bat para obter o renderer oficial, quando disponível e compatível.",
+    "source": "https://bdiaweb.ibge.gov.br/"
+  },
+  {
+    "id": "mapa_geologico_ms",
+    "classes": 67,
+    "field": "ID_UNIDADE_ESTRATIGRAFICA",
+    "status": "Cores do renderer oficial SGB, captura 12/08/2026.",
+    "source": "https://geoportal.sgb.gov.br/server/rest/services/geologia/litoestratigrafia_estados/MapServer/7"
+  },
+  {
+    "id": "sistema_aquifero_guarani_ana",
+    "classes": 0,
+    "field": null,
+    "status": "Símbolo simples de identificação",
+    "source": "https://www.snirh.gov.br/arcgis/rest/services/SNIRH2016/Disponibilidade_hidrica_sistemas_aquiferos/MapServer"
+  },
+  {
+    "id": "siga_ms_safras_2023_2024",
+    "classes": 4,
+    "field": "UCS",
+    "status": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+    "source": "https://www.pinms.ms.gov.br/arcgis/rest/services/SEMADESC/SIGA_MS_SAFRAS/MapServer"
+  },
+  {
+    "id": "unidades_saude",
+    "classes": 5,
+    "field": "codigo_tipo_unidade",
+    "status": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+    "source": "https://apidadosabertos.saude.gov.br/static/swagger.json"
+  },
+  {
+    "id": "aeroportos_aerodromos",
+    "classes": 5,
+    "field": "vhr_tipo",
+    "status": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+    "source": "https://geo.infrasa.gov.br/server/rest/services/Aeroportos/FeatureServer/0"
+  },
+  {
+    "id": "concessoes_rodoviarias",
+    "classes": 6,
+    "field": "concessionaria",
+    "status": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+    "source": "https://geo.infrasa.gov.br/server/rest/services/Hosted/Concess%C3%B5es_Rodovi%C3%A1rias/FeatureServer/35"
+  },
+  {
+    "id": "risco_fogo_observado_ms",
+    "classes": 5,
+    "field": "risco_fogo",
+    "status": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+    "source": "https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/quei_rf_observado/MapServer"
+  },
+  {
+    "id": "unidades_conservacao",
+    "classes": 2,
+    "field": "categoria_",
+    "status": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+    "source": "https://dados.mma.gov.br/dataset/44b6dc8a-dc82-4a84-8d95-1b0da7c85dac/resource/b1f7a269-a0b2-4a81-9ac5-108905e74a00"
+  },
+  {
+    "id": "postos_combustivel_anp",
+    "classes": 5,
+    "field": "classe_visual",
+    "status": "Faixas de visualização IVY CAR (quantis da base municipal, sem desagregação territorial). Não são classes oficiais.",
+    "source": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/dados-cadastrais-dos-revendedores-varejistas-de-combustiveis-automotivos"
+  },
+  {
+    "id": "dominio_hidrolitologico_sgb_2024",
+    "classes": 3,
+    "field": "U_HL_AFL",
+    "status": "Cores e padrão extraídos do projeto QGIS oficial SGB.",
+    "source": "https://rigeo.sgb.gov.br/items/72faa1af-56fa-45cd-92d9-d53f2db27ee7"
+  },
+  {
+    "id": "capacidade_infiltracao_sgb_2024",
+    "classes": 5,
+    "field": "infiltraca",
+    "status": "Paleta de referência PIH MS; equivalência com a legenda oficial não verificada.",
+    "source": "https://rigeo.sgb.gov.br/items/72faa1af-56fa-45cd-92d9-d53f2db27ee7"
+  },
+  {
+    "id": "geomorfologia_sgb_2024",
+    "classes": 6,
+    "field": "compartime",
+    "status": "Paleta de referência PIH MS; equivalência com a legenda oficial não verificada.",
+    "source": "https://rigeo.sgb.gov.br/items/72faa1af-56fa-45cd-92d9-d53f2db27ee7"
+  },
+  {
+    "id": "bacias_hidrograficas_sgb_2024",
+    "classes": 15,
+    "field": "No",
+    "status": "Paleta de referência PIH MS; equivalência com a legenda oficial não verificada.",
+    "source": "https://rigeo.sgb.gov.br/items/72faa1af-56fa-45cd-92d9-d53f2db27ee7"
+  },
+  {
+    "id": "cursos_agua_sgb_2024",
+    "classes": 0,
+    "field": null,
+    "status": "Símbolo simples de identificação",
+    "source": "https://rigeo.sgb.gov.br/items/72faa1af-56fa-45cd-92d9-d53f2db27ee7"
+  },
+  {
+    "id": "massas_agua_sgb_2024",
+    "classes": 3,
+    "field": "TIPO",
+    "status": "Paleta de referência PIH MS; equivalência com a legenda oficial não verificada.",
+    "source": "https://rigeo.sgb.gov.br/items/72faa1af-56fa-45cd-92d9-d53f2db27ee7"
+  },
+  {
+    "id": "hidrogeologia_contatos_sgb_2024",
+    "classes": 2,
+    "field": "Tipo",
+    "status": "Paleta de referência PIH MS; equivalência com a legenda oficial não verificada.",
+    "source": "https://rigeo.sgb.gov.br/items/72faa1af-56fa-45cd-92d9-d53f2db27ee7"
+  },
+  {
+    "id": "pocos_siagas_ms",
+    "classes": 11,
+    "field": "situacao",
+    "status": "Cores de identificação IVY CAR por situação cadastral; não são simbologia oficial SIAGAS.",
+    "source": "https://siagasweb.sgb.gov.br/"
+  }
+]

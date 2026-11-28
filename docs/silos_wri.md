@@ -1,0 +1,7 @@
+# Silos e armazéns — CONAB/WRI
+
+Fonte intermediária: World Resources Institute. (2026). *Soft Commodity Infrastructure (Brazil): BR_intake_points* [Conjunto de dados]. Source Cooperative. https://source.coop/tristangruppwri/soft-commodity-infrastructure/facilities/BR_intake_points.parquet
+
+Origem: CONAB, cadastro nacional de armazéns. Compilação de 23/07/2026; arquivo modificado em 20/08/2026. O catálogo WRI declara CC BY 4.0. Crédito: Soft Commodity Infrastructure (Brazil), WRI; fonte CONAB. O arquivo nacional tem 18.802 linhas, 1.355.041 bytes, SHA-256 `d8eb5305b6f830766b6b366ad03698434542d0a1b403a2cb0e95808059cfc4c3` conforme `collection.json`. Apenas MS é incorporado; o arquivo nacional não é armazenado. Não é o cadastro atualizado em tempo real. A data exata de captura CONAB não está disponível no catálogo consultado.
+
+Na interface: Camadas → Poços / baixar silos → Baixar silos de MS (CONAB/WRI). Autorize a instalação de dependências se necessário. Alternativamente: `python scripts/baixar_silos_wri.py --instalar-dependencias`. Se baixar o Parquet pelo navegador, use `python scripts/baixar_silos_wri.py --arquivo "CAMINHO_DO_ARQUIVO" --instalar-dependencias`. Recarregue a aplicação. Se falhar a rede, o leitor, a integridade ou o controle territorial, a camada anterior permanece intacta. O CSV SICARM continua como alternativa. Não houve download efetivo do binário no ambiente de desenvolvimento. Não publicar antes de revisar as condições de redistribuição dos dados de origem.

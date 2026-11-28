@@ -1,0 +1,33 @@
+﻿grupo;tema;fonte;url;estado;nota
+CAR federal;Imóveis rurais;SICAR;https://consulta.car.gov.br/;pendente_download;"Somente UF MS; confirmar cada tema disponível. WFS de imóveis documentado; teste de conexão falhou."
+CAR federal;APP;SICAR;https://consulta.car.gov.br/;pendente_download;"Somente UF MS; confirmar cada tema disponível. WFS de imóveis documentado; teste de conexão falhou."
+CAR federal;Reserva legal;SICAR;https://consulta.car.gov.br/;pendente_download;"Somente UF MS; confirmar cada tema disponível. WFS de imóveis documentado; teste de conexão falhou."
+CAR federal;Vegetação nativa;SICAR;https://consulta.car.gov.br/;pendente_download;"Somente UF MS; confirmar cada tema disponível. WFS de imóveis documentado; teste de conexão falhou."
+CAR federal;Área consolidada;SICAR;https://consulta.car.gov.br/;pendente_download;"Somente UF MS; confirmar cada tema disponível. WFS de imóveis documentado; teste de conexão falhou."
+CAR federal;Uso restrito;SICAR;https://consulta.car.gov.br/;pendente_download;"Somente UF MS; confirmar cada tema disponível. WFS de imóveis documentado; teste de conexão falhou."
+CAR federal;Servidão administrativa;SICAR;https://consulta.car.gov.br/;pendente_download;"Somente UF MS; confirmar cada tema disponível. WFS de imóveis documentado; teste de conexão falhou."
+CAR estadual;Estadual — Limites de imóveis rurais;CAR-MS / PIN MS / IMASUL;https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/car_lim_propriedade/MapServer/8;conector_experimental;"Sem download local; conexão não validada."
+CAR estadual;Estadual — Área de preservação permanente (APP);CAR-MS / PIN MS / IMASUL;https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/car_app/MapServer/9;conector_experimental;"Sem download local; conexão não validada."
+CAR estadual;Estadual — Reserva legal;CAR-MS / PIN MS / IMASUL;https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/car_reserva_legal/MapServer/6;conector_experimental;"Sem download local; conexão não validada."
+CAR estadual;Estadual — Remanescentes de vegetação nativa;CAR-MS / PIN MS / IMASUL;https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/car_remanescente_veg_nativa/MapServer/7;conector_experimental;"Sem download local; conexão não validada."
+CAR estadual;Estadual — Uso consolidado;CAR-MS / PIN MS / IMASUL;https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/car_uso_consolidado/MapServer/4;conector_experimental;"Sem download local; conexão não validada."
+CAR estadual;Estadual — Uso restrito;CAR-MS / PIN MS / IMASUL;https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/car_uso_restrito/MapServer/3;conector_experimental;"Sem download local; conexão não validada."
+CAR estadual;Estadual — Servidão administrativa;CAR-MS / PIN MS / IMASUL;https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/car_servidao_adm/MapServer/5;conector_experimental;"Sem download local; conexão não validada."
+Água estadual;Rede hidrográfica estadual;PIN MS / AGRAER;https://www.pinms.ms.gov.br/arcgis/rest/services/AGRAER_SERVICOS/Hidrografia_MS/MapServer/0;conector_experimental;"Sem download local; conexão não validada."
+Água estadual;Pontos de outorga de água;PIN MS / IMASUL;https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/Pontos_Outorga_MS_Pub/MapServer/0;conector_experimental;"Sem download local; conexão não validada."
+Ambiente estadual;Limites de biomas;PIN MS / IMASUL;https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/lim_biomas_atual/MapServer/0;conector_experimental;"Sem download local; conexão não validada."
+Clima estadual;Estações meteorológicas INMET;PIN MS / IMASUL;https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/clim_estacao_inmet_p/MapServer/0;conector_experimental;"Sem download local; conexão não validada."
+Produção;Uso e cobertura da terra 2025;MapBiomas coleção 11;https://brasil.mapbiomas.org/iniciativas-e-produtos/cobertura-e-uso-da-terra/cobertura-30m/cobertura/;pendente_download;"Raster MS; conservar legenda original."
+Produção;Agricultura, pastagens, silvicultura;MapBiomas;https://brasil.mapbiomas.org/downloads/estatisticas/;pendente_download;Mapas e tabelas separados.
+Logística;Silos e armazéns;CONAB SICARM;https://www.gov.br/conab/pt-br/atuacao/armazenagem/saiba-mais-sobre-o-cadastro;pendente_download;"Filtrar MS; capacidade e unidade; não redistribuir CPF/CNPJ."
+Água;Bacias e sub-bacias;ANA BHO6;https://www.snirh.gov.br/portal/snirh-1/acesso-tematico/divisao-hidrografica;pendente_download;Recorte MS.
+Água;Pivôs centrais;ANA SNIRH;https://www2.snirh.gov.br/;pendente_download;Recorte MS e ano de referência.
+Água;Poços registrados;SGB SIAGAS / PIH-MS;https://github.com/cbuson/pih-ms;pendente_download;"Preservar autoria; arquivo não disponível no ambiente."
+Água;Infiltração e unidades hidroestratigráficas;PIH-MS;https://github.com/cbuson/pih-ms;pendente_download;Camadas distintas da hidrogeologia regional já incluída.
+Território;Áreas urbanizadas 2022;IBGE;https://www.ibge.gov.br/geociencias/informacoes-ambientais/vegetacao/15789-areas-urbanizadas.html;pendente_download;"Recorte MS; edição 2022."
+Território;Imóveis certificados;INCRA SIGEF;https://www.gov.br/pt-br/servicos/obter-coordenadas-e-baixar-os-arquivos-dos-imoveis-ruras-certificados;pendente_download;Não equivale ao CAR.
+Serviços;Estabelecimentos de saúde completos;CNES;https://apidadosabertos.saude.gov.br/static/swagger.json;pendente_download;"Amostra histórica de 20 já incorporada; inventário completo pendente."
+Economia;Produção agrícola;IBGE PAM;https://sidra.ibge.gov.br/pesquisa/pam/tabelas;pendente_download;Escala municipal.
+Economia;Pecuária;IBGE PPM;https://sidra.ibge.gov.br/pesquisa/ppm/tabelas;pendente_download;Escala municipal.
+Economia;Silvicultura;IBGE PEVS;https://sidra.ibge.gov.br/pesquisa/pevs/tabelas;pendente_download;Escala municipal.
+Economia;Agricultura familiar;IBGE Censo Agropecuário;https://sidra.ibge.gov.br/pesquisa/censo-agropecuario/censo-agropecuario-2017;pendente_download;"Escala municipal; ano censitário."

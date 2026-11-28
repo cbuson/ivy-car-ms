@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Se utilizar o IVY CAR, cite esta versão e as fontes primárias das camadas."
+title: "IVY CAR: Plataforma Aberta de Inteligência Territorial Rural"
+type: software
+version: "0.6.1"
+authors:
+  - family-names: "Busón Buesa"
+    given-names: "Carlos"
+    orcid: "https://orcid.org/0000-0002-1446-2252"
+  - family-names: "Zamberlan"
+    given-names: "Carlos Otávio"
+    orcid: "https://orcid.org/0000-0001-9975-9612"
+  - family-names: "Centenaro"
+    given-names: "Moisés"
+    orcid: "https://orcid.org/0000-0003-2299-9102"
+license: MIT

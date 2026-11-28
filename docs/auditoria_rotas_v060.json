@@ -1,0 +1,235 @@
+{
+  "network_nodes": 134723,
+  "routes": [
+    {
+      "id": "ROTA-PROP-001",
+      "name": "Rota Pantaneira do Banho de São João e da Viola de Cocho",
+      "status": "calculada; não validada",
+      "km": 16.5,
+      "max_snap_km": 1.023
+    },
+    {
+      "id": "ROTA-PROP-002",
+      "name": "Rota da Memória Ferroviária da Noroeste",
+      "status": "calculada; não validada",
+      "km": 772.3,
+      "max_snap_km": 1.238
+    },
+    {
+      "id": "ROTA-PROP-003",
+      "name": "Rota Guarani Kaiowá dos Jardins Etnobotânicos",
+      "status": "calculada; não validada",
+      "km": 242.9,
+      "max_snap_km": 0.867
+    },
+    {
+      "id": "ROTA-PROP-004",
+      "name": "Rota Quilombola das Festas e da Ancestralidade",
+      "status": "calculada; não validada",
+      "km": 1547.2,
+      "max_snap_km": 1.238
+    },
+    {
+      "id": "ROTA-PROP-005",
+      "name": "Rota Geocultural Bodoquena Pantanal",
+      "status": "calculada; não validada",
+      "km": 384.3,
+      "max_snap_km": 1.023
+    },
+    {
+      "id": "ROTA-PROP-006",
+      "name": "Rota do Tereré, da Erva Mate e da Fronteira",
+      "status": "calculada; não validada",
+      "km": 240.4,
+      "max_snap_km": 0.867
+    },
+    {
+      "id": "ROTA-PROP-007",
+      "name": "Rota Gastronômica das Migrações e Identidades de MS",
+      "status": "calculada; não validada",
+      "km": 415.5,
+      "max_snap_km": 0.867
+    },
+    {
+      "id": "ROTA-EST-008",
+      "name": "Rota Histórica da Retirada da Laguna",
+      "status": "calculada; não validada",
+      "km": 397.8,
+      "max_snap_km": 1.238
+    },
+    {
+      "id": "ROTA-EST-009",
+      "name": "Rota dos Pioneiros e das Memórias do Rio Paraná",
+      "status": "calculada; não validada",
+      "km": 324.8,
+      "max_snap_km": 0.455
+    },
+    {
+      "id": "ROTA-EST-010",
+      "name": "Rota do Cerrado",
+      "status": "calculada; não validada",
+      "km": 86.2,
+      "max_snap_km": 0.208
+    },
+    {
+      "id": "ROTA-EST-011",
+      "name": "Rota da Arte Rupestre, dos Chapadões e das Águas do Norte",
+      "status": "calculada; não validada",
+      "km": 362.3,
+      "max_snap_km": 0.405
+    },
+    {
+      "id": "ROTA-EST-012",
+      "name": "Rota dos Ipês, das Ruralidades e das Memórias do Centro",
+      "status": "calculada; não validada",
+      "km": 464.7,
+      "max_snap_km": 0.648
+    },
+    {
+      "id": "ROTA-EST-013",
+      "name": "Rota das Fortificações e da Guerra do Paraguai",
+      "status": "calculada; não validada",
+      "km": 800.0,
+      "max_snap_km": 1.023
+    },
+    {
+      "id": "ROTA-EST-014",
+      "name": "Rota Bioceânica das Culturas de Fronteira",
+      "status": "calculada; não validada",
+      "km": 464.9,
+      "max_snap_km": 0.648
+    },
+    {
+      "id": "ROTA-EST-015",
+      "name": "Rota da CAND, das Migrações e das Transformações Territoriais",
+      "status": "calculada; não validada",
+      "km": 186.2,
+      "max_snap_km": 0.588
+    },
+    {
+      "id": "ROTA-EST-016",
+      "name": "Rota das Águas e do Patrimônio Industrial da Costa Leste",
+      "status": "calculada; não validada",
+      "km": 361.6,
+      "max_snap_km": 2.396
+    },
+    {
+      "id": "ROTA-EST-017",
+      "name": "Rota Pantaneira das Comitivas e Fazendas Históricas",
+      "status": "calculada; não validada",
+      "km": 911.7,
+      "max_snap_km": 1.238
+    },
+    {
+      "id": "ROTA-EST-018",
+      "name": "Rota das Festas de Fé e Devoção Popular",
+      "status": "calculada; não validada",
+      "km": 1194.6,
+      "max_snap_km": 1.023
+    },
+    {
+      "id": "ROTA-EST-019",
+      "name": "Rota dos Portos e das Culturas do Rio Paraguai",
+      "status": "calculada; não validada",
+      "km": 489.0,
+      "max_snap_km": 1.023
+    },
+    {
+      "id": "ROTA-EST-020",
+      "name": "Rota dos Saberes do Cerrado",
+      "status": "calculada; não validada",
+      "km": 665.1,
+      "max_snap_km": 0.712
+    },
+    {
+      "id": "ROTA-EST-021",
+      "name": "Rota de Aviturismo nas Unidades de Conservação da Mata Atlântica",
+      "status": "calculada; não validada",
+      "km": 570.2,
+      "max_snap_km": 1.095
+    },
+    {
+      "id": "ROTA-EST-022",
+      "name": "Rota de Aviturismo da Rota Bioceânica",
+      "status": "calculada; não validada",
+      "km": 538.2,
+      "max_snap_km": 0.648
+    },
+    {
+      "id": "ROTA-EST-023",
+      "name": "Rota de Aviturismo do Pantanal Sul",
+      "status": "calculada; não validada",
+      "km": 934.0,
+      "max_snap_km": 1.238
+    },
+    {
+      "id": "ROTA-EST-024",
+      "name": "Rota de Aviturismo da Serra da Bodoquena",
+      "status": "calculada; não validada",
+      "km": 298.0,
+      "max_snap_km": 0.329
+    },
+    {
+      "id": "ROTA-EST-025",
+      "name": "Rota das Monções e do Folclore Monçoeiro",
+      "status": "calculada; não validada",
+      "km": 445.2,
+      "max_snap_km": 1.594
+    },
+    {
+      "id": "ROTA-EST-026",
+      "name": "Rota Pantanal Bonito",
+      "status": "calculada; não validada",
+      "km": 1150.3,
+      "max_snap_km": 1.238
+    },
+    {
+      "id": "ROTA-EST-027",
+      "name": "Rota do Artesanato e das Cerâmicas de Mato Grosso do Sul",
+      "status": "calculada; não validada",
+      "km": 2238.6,
+      "max_snap_km": 2.396
+    },
+    {
+      "id": "ROTA-EST-028",
+      "name": "Rota das Águas e Paisagens do Vale do Ivinhema",
+      "status": "calculada; não validada",
+      "km": 355.4,
+      "max_snap_km": 1.095
+    },
+    {
+      "id": "ROTA-EST-029",
+      "name": "Rota do Chaco e da Fronteira Oeste",
+      "status": "calculada; não validada",
+      "km": 272.5,
+      "max_snap_km": 0.329
+    },
+    {
+      "id": "ROTA-EST-030",
+      "name": "Rota dos Museus, Memórias e Centros Históricos Urbanos",
+      "status": "calculada; não validada",
+      "km": 2154.3,
+      "max_snap_km": 2.396
+    },
+    {
+      "id": "ROTA-EST-031",
+      "name": "Rota dos Marcos e das Cidades de Fronteira",
+      "status": "calculada; não validada",
+      "km": 757.1,
+      "max_snap_km": 1.122
+    },
+    {
+      "id": "ROTA-INST-001",
+      "name": "Rota Bioceânica em Mato Grosso do Sul",
+      "status": "referência preservada",
+      "date": "2026-09-14"
+    }
+  ],
+  "pending": [
+    {
+      "id": "ROTA-EST-032",
+      "name": "Caminho para os Ervais",
+      "reason": "Sede/ponto de referência a mais de 3 km da rede conectada"
+    }
+  ]
+}

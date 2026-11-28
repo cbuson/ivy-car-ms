@@ -1,0 +1,4 @@
+const assert=require('node:assert/strict');const m=require('../map-reference.js');
+for(const z of [3,7,12,17])for(const [lon,lat] of [[-54.62,-20.45],[-58,-24],[-51,-17],[0,0]]){assert.ok(Math.abs(m.tileLon(m.tileX(lon,z),z)-lon)<1e-9);assert.ok(Math.abs(m.tileLat(m.tileY(lat,z),z)-lat)<1e-9)}
+for(const b of [[-58.25,-24.2,-50.8,-16.8],[-54.7,-20.6,-54.5,-20.4],[-54.625,-20.451,-54.62,-20.445]]){let ts=m.tilesFor(b,1000,.94);assert.ok(ts.length&&ts.length<=36);for(const t of ts){assert.ok(m.tileLon(t.x,t.z)<b[2]&&m.tileLon(t.x+1,t.z)>b[0]);assert.ok(m.tileLat(t.y,t.z)>b[1]&&m.tileLat(t.y+1,t.z)<b[3]);}}
+assert.equal(m.coord(-20.45,'lat',2),'20,45° S');assert.equal(m.coord(-54.62,'lon',2),'54,62° O');assert.ok(m.stepFor(1200,100)<m.stepFor(100,100));assert.deepEqual(m.gridValues(-55.1,-54.8,.1).map(x=>x.toFixed(1)),['-55.1','-55.0','-54.9','-54.8']);console.log('Map reference: Mercator inverse, tile visibility/cap, graticule and labels passed');

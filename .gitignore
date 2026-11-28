@@ -1,0 +1,22 @@
+# Dados de trabalho: não versionar nem publicar
+/dados_brutos/
+/downloads/
+/dados_privados/
+/data/car_federal_*.geojson
+/data/car_estadual_*.geojson
+# Ambientes locais e arquivos temporários
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.tmp
+*.log
+Thumbs.db
+.DS_Store
+
+# Camadas adquiridas localmente: aguardar auditoria de licenças
+/data/local/
+/data/camadas_locais.json

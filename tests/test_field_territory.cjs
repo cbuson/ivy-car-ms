@@ -1,0 +1,16 @@
+const a=require('node:assert/strict'),t=require('../field-territory.js');
+const p={longitude:-54,latitude:-20,accuracy:10,timestamp:'2026-11-28T12:00:00Z'},poly={type:'Polygon',coordinates:[[[-54.01,-20.01],[-53.99,-20.01],[-53.99,-19.99],[-54.01,-19.99],[-54.01,-20.01]]]},hole={type:'Polygon',coordinates:[...poly.coordinates,[[-54.001,-20.001],[-53.999,-20.001],[-53.999,-19.999],[-54.001,-19.999],[-54.001,-20.001]]]};
+a.equal(t.relate([-54,-20],poly,10),'posição dentro da geometria de referência');
+a.equal(t.relate([-54.01001,-20],poly,10),'interseção possível na margem de precisão');
+a.equal(t.relate([-54.02,-20],poly,10),null);
+a.equal(t.relate([-54,-20],hole,10),null);
+a.equal(t.relate([-54,-20],poly,null),'posição dentro; precisão desconhecida');
+a.equal(t.relate([-54,-20],{type:'Point',coordinates:[-54,-20]},10),null);
+a.equal(t.relate([-54,-20],{type:'MultiPolygon',coordinates:[poly.coordinates]},10),'posição dentro da geometria de referência');
+const c=t.capture(p,[{m:{id:'car',name:'CAR',source:'SICAR',date:'2026'},features:[{geometry:poly,properties:{cod_imovel:'MS-123',cpf:'private',proprietario:'private'}}]}],['Solo']);
+a.equal(c.matches.length,1);a.deepEqual(c.matches[0].attributes,{cod_imovel:'MS-123'});a.deepEqual(c.missing,['Solo']);a.equal(c.checked.length,1);
+const q={...p,longitude:-54.001,timestamp:'2026-11-28T12:00:10Z'},r={...q,timestamp:'2026-11-28T12:04:00Z'};
+a.equal(t.segments([p,q,r]).length,2);a.equal(t.segments([p,{...q,breakBefore:true}]).length,2);a(t.distance(p,q)>100&&t.distance(p,q)<106);
+a(t.gpx([{title:'<x>',track:[p,q,r]}]).includes('&lt;x&gt;'));a.equal((t.gpx([{track:[p,q,r]}]).match(/<trkseg>/g)||[]).length,2);
+const st=t.strip({position:p,photo:'x',originalPhoto:'x',context:c,linked:c.matches[0],track:[p,q],notes:'keep'});a.deepEqual(st,{position:null,photo:null,originalPhoto:null,context:null,linked:null,track:[],notes:'keep'});a(t.contextHtml({matches:[{layer:'<script>',attributes:{}}]}).includes('&lt;script&gt;'));
+console.log('Território: 18 verificações OK');

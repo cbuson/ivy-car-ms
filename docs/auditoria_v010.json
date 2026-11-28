@@ -1,0 +1,172 @@
+{
+  "layers": [
+    {
+      "id": "hex",
+      "count": 1554,
+      "valid_structure": true
+    },
+    {
+      "id": "municipios_limites",
+      "count": 79,
+      "valid_structure": true
+    },
+    {
+      "id": "municipios_sedes",
+      "count": 79,
+      "valid_structure": true
+    },
+    {
+      "id": "localidades_aglomerados",
+      "count": 103,
+      "valid_structure": true
+    },
+    {
+      "id": "localidades_ibge_completas",
+      "count": 1673,
+      "valid_structure": true
+    },
+    {
+      "id": "assentamentos_rurais_incra",
+      "count": 396,
+      "valid_structure": true
+    },
+    {
+      "id": "terras_indigenas_poligonos",
+      "count": 52,
+      "valid_structure": true
+    },
+    {
+      "id": "territorios_quilombolas_poligonos",
+      "count": 11,
+      "valid_structure": true
+    },
+    {
+      "id": "localidades_indigenas_ibge",
+      "count": 518,
+      "valid_structure": true
+    },
+    {
+      "id": "localidades_quilombolas_ibge",
+      "count": 27,
+      "valid_structure": true
+    },
+    {
+      "id": "isa_uc_ms",
+      "count": 132,
+      "valid_structure": true
+    },
+    {
+      "id": "isa_za_ms",
+      "count": 15,
+      "valid_structure": true
+    },
+    {
+      "id": "isa_corredores_ecologicos",
+      "count": 4,
+      "valid_structure": true
+    },
+    {
+      "id": "isa_uso_restrito",
+      "count": 4,
+      "valid_structure": true
+    },
+    {
+      "id": "isa_aur_pantanal",
+      "count": 2,
+      "valid_structure": true
+    },
+    {
+      "id": "mapa_zee_ms",
+      "count": 10,
+      "valid_structure": true
+    },
+    {
+      "id": "mapa_solos_ms",
+      "count": 1851,
+      "valid_structure": true
+    },
+    {
+      "id": "rodovias_federais",
+      "count": 16,
+      "valid_structure": true
+    },
+    {
+      "id": "rodovias_estaduais",
+      "count": 125,
+      "valid_structure": true
+    },
+    {
+      "id": "estradas_vicinais",
+      "count": 18857,
+      "valid_structure": true
+    },
+    {
+      "id": "ferrovias_operacao",
+      "count": 98,
+      "valid_structure": true
+    },
+    {
+      "id": "terminais_ferroviarios",
+      "count": 28,
+      "valid_structure": true
+    },
+    {
+      "id": "instalacoes_portuarias",
+      "count": 4,
+      "valid_structure": true
+    },
+    {
+      "id": "hidrovia_paraguai_ven_antaq",
+      "count": 36,
+      "valid_structure": true
+    },
+    {
+      "id": "escolas",
+      "count": 1761,
+      "valid_structure": true
+    },
+    {
+      "id": "pib_municipal_2021",
+      "count": 79,
+      "valid_structure": true
+    },
+    {
+      "id": "pib_per_capita_2021",
+      "count": 79,
+      "valid_structure": true
+    },
+    {
+      "id": "populacao_censo_2022_ms",
+      "count": 79,
+      "valid_structure": true
+    },
+    {
+      "id": "rotas_culturais_propostas",
+      "count": 33,
+      "valid_structure": true
+    },
+    {
+      "id": "mapa_qualidade_agua_ana",
+      "count": 86,
+      "valid_structure": true
+    }
+  ],
+  "feature_count": 27791,
+  "hexagons": 1554,
+  "school_point_count_in_grid": 1761,
+  "tests": {
+    "javascript_syntax": "pass",
+    "service_worker_syntax": "pass",
+    "mobile_390x844_inline_files": "pass",
+    "desktop_1366x768_inline_files": "pass",
+    "layer_load_assentamentos": "pass",
+    "hex_profile_and_csv": "pass",
+    "attribute_query_municipios": "pass",
+    "routes_count_and_bioceanica": "pass",
+    "local_import_and_remove_test_fixture": "pass",
+    "real_http_browser": "blocked by environment administrator",
+    "service_worker_install_and_offline": "not tested",
+    "physical_android": "not tested",
+    "official_car": "not integrated"
+  }
+}

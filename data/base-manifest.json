@@ -1,0 +1,270 @@
+{
+  "version": "0.6.1",
+  "files": [
+    {
+      "path": "data/aeroportos_aerodromos.geojson",
+      "bytes": 7108,
+      "sha256": "0e605af16aa300fdeac2e0fd324f2f35763c3e95e44a0050a8ec2110574231c9"
+    },
+    {
+      "path": "data/armazens_sicarm_ms.geojson",
+      "bytes": 629750,
+      "sha256": "f69656f974eddcba5e61e3d549901bcb68ba79be5bc6b2fde87551e9ddb0cdca"
+    },
+    {
+      "path": "data/assentamentos_rurais_incra.geojson",
+      "bytes": 702198,
+      "sha256": "0b4e9ee663f862d2c4c6d3fdf99d9dc6fd451c615212c87190942216ac49c162"
+    },
+    {
+      "path": "data/bacias_hidrograficas_sgb_2024.geojson",
+      "bytes": 550018,
+      "sha256": "d95b9d15a8892f41a5f0716c04ac573185ca8a76cd015afbb9d170978001eb63"
+    },
+    {
+      "path": "data/capacidade_infiltracao_sgb_2024.geojson",
+      "bytes": 7707966,
+      "sha256": "5e41dcd54793569ee9f8dafe902090080e692802069c7eae309a72036b0e120d"
+    },
+    {
+      "path": "data/catalog.json",
+      "bytes": 138551,
+      "sha256": "e204978b16efc3d42edbc4d5e8fc55086ee12e955dfa88d41797107c3e97360c"
+    },
+    {
+      "path": "data/concessoes_rodoviarias.geojson",
+      "bytes": 4223756,
+      "sha256": "94fd740a1c7719a32a8aff978f6dfbde40dd7d29e8cfb4384c4bfee90b189e25"
+    },
+    {
+      "path": "data/cursos_agua_sgb_2024.geojson",
+      "bytes": 3023491,
+      "sha256": "9fb85fe8952894d9031a190a27896fe86f4db11c7fabb98c9334a5b5e844b5da"
+    },
+    {
+      "path": "data/dominio_hidrolitologico_sgb_2024.geojson",
+      "bytes": 4315041,
+      "sha256": "5909e2d658b7270ca8aa68825188e1cfaba0cb0680c5731356aa56d816370e4c"
+    },
+    {
+      "path": "data/escolas.geojson",
+      "bytes": 600012,
+      "sha256": "89beeae2ae1c052643f7b3e08949057bf60234e8cf981208f4df5d7ad5309536"
+    },
+    {
+      "path": "data/estradas_vicinais.geojson",
+      "bytes": 8401081,
+      "sha256": "4016a731f4b38942d6ead4a8f589454ba645bad42443dcb4f0534c0bbfdcbe2d"
+    },
+    {
+      "path": "data/ferrovias_operacao.geojson",
+      "bytes": 192278,
+      "sha256": "2a50be24bbaeb09430a60690674aac8a6fd4a998b039444c0a4d96003d88d65a"
+    },
+    {
+      "path": "data/geomorfologia_sgb_2024.geojson",
+      "bytes": 3198780,
+      "sha256": "dcb305cc3336309469b05db1fffa40fae262ec4d0c09edf9f371f1406ad9c0ad"
+    },
+    {
+      "path": "data/hex-stats.json",
+      "bytes": 699620,
+      "sha256": "e1a81be19a9d5402addf91cb27cd0fc65c032311499d41860e0a9018b6ee0183"
+    },
+    {
+      "path": "data/hex.geojson",
+      "bytes": 873563,
+      "sha256": "8a012440fb247163e0fec30a266635e3913d1aa5b3278411baf54367345aa96b"
+    },
+    {
+      "path": "data/hidrogeologia_contatos_sgb_2024.geojson",
+      "bytes": 2474871,
+      "sha256": "d098a062c663280b1a2f8d95fcae01bee6889c170a27e45a0724d2d53745952a"
+    },
+    {
+      "path": "data/hidrovia_paraguai_ven_antaq.geojson",
+      "bytes": 48748,
+      "sha256": "98566adefa744cffcb24c6edb4a59f51f576459a3e56db2d87ec4d461d28fba9"
+    },
+    {
+      "path": "data/instalacoes_portuarias.geojson",
+      "bytes": 1155,
+      "sha256": "d7e28aff882e221df4dcf3224df09bc19e361df961e5eb113628d982e6d79523"
+    },
+    {
+      "path": "data/isa_aur_pantanal.geojson",
+      "bytes": 378769,
+      "sha256": "127c5ce6f6ba9074ec339092571ae2a06b52dba0e0c7d26919cc08bb3200b2e3"
+    },
+    {
+      "path": "data/isa_corredores_ecologicos.geojson",
+      "bytes": 130143,
+      "sha256": "63476f126d619e2291c5e6efaaa81e6060d8394064730937fc1512c50bb7532f"
+    },
+    {
+      "path": "data/isa_uc_ms.geojson",
+      "bytes": 886559,
+      "sha256": "2ff179dbdc57d9227ce0a1a9912fb3d33f7bcd70856b90fd800f33c5269fa535"
+    },
+    {
+      "path": "data/isa_uso_restrito.geojson",
+      "bytes": 306472,
+      "sha256": "5fde7643ecfdcb3dac37b007a8cde58d0822f245013c566fe1a29a57a5bdb45f"
+    },
+    {
+      "path": "data/isa_za_ms.geojson",
+      "bytes": 115941,
+      "sha256": "daa24e1fe806dcd02e85818793fe6b2fbd84bc378eb32a06de47dd10be3ebc1f"
+    },
+    {
+      "path": "data/localidades_aglomerados.geojson",
+      "bytes": 54749,
+      "sha256": "e23c4b97b3eeaa638884a4736432796bda06b8f9a61903525610fa087cb9df30"
+    },
+    {
+      "path": "data/localidades_ibge_completas.geojson",
+      "bytes": 495494,
+      "sha256": "ec3b03026f81c0b51b9aec868fb6710dc116754512823d001ee21c553d8c4a7d"
+    },
+    {
+      "path": "data/localidades_indigenas_ibge.geojson",
+      "bytes": 134215,
+      "sha256": "36372c8159c6c29374a32ca0a3cc8e767d728f31d86a6f1e535c7b5cad614634"
+    },
+    {
+      "path": "data/localidades_quilombolas_ibge.geojson",
+      "bytes": 6163,
+      "sha256": "38a6e99aa4d2fb7d2c87d8e3ea8df55387ce585447cdda07a5f467129e6dede2"
+    },
+    {
+      "path": "data/mapa_geologico_ms.geojson",
+      "bytes": 2013281,
+      "sha256": "70810284dd8017bdb03cda8ca5cf94f6a00592f20f0e29f15b8bb6b7ad1e3b0f"
+    },
+    {
+      "path": "data/mapa_hidrogeologico_ms.geojson",
+      "bytes": 4794618,
+      "sha256": "3a24d1c0702bb09f5ab553f44d8d7c86cfa08d05b170f2a6e676b86c38394e57"
+    },
+    {
+      "path": "data/mapa_qualidade_agua_ana.geojson",
+      "bytes": 28354,
+      "sha256": "392f7a3305a294ee693a1baa4ba5dcf425d10a7304d424fd68dd1269b8d706d3"
+    },
+    {
+      "path": "data/mapa_solos_ms.geojson",
+      "bytes": 21340830,
+      "sha256": "e6fb6d08ba61dd34cfdebff321eca8411422361a6bcde5dd5294c37e04931267"
+    },
+    {
+      "path": "data/mapa_vegetacao_original_radam.geojson",
+      "bytes": 27073451,
+      "sha256": "704ddce725dd5a54a942753f37db7eaeedbd8c6b1e5cf20cb0854248b40bf26b"
+    },
+    {
+      "path": "data/mapa_zee_ms.geojson",
+      "bytes": 572616,
+      "sha256": "a8f46eaa56d3d682e7af949a5dc91ebf6a77c9914e2e3c3fa4ad4bfb85d22d41"
+    },
+    {
+      "path": "data/massas_agua_sgb_2024.geojson",
+      "bytes": 420145,
+      "sha256": "8e6735f32389a9972bbc7622b7273c6e47bd6dd3c1192699fdefcbe215f0a221"
+    },
+    {
+      "path": "data/municipios_limites.geojson",
+      "bytes": 2991571,
+      "sha256": "d3b28a7249a3a09db7e8203ad78570e3cac6cdb775006ca301328134aaa1b58f"
+    },
+    {
+      "path": "data/municipios_sedes.geojson",
+      "bytes": 17746,
+      "sha256": "b2a0a52b5708d931552d1dd46602000ef86b802d930aead0c663d961e8ffde2b"
+    },
+    {
+      "path": "data/pib_municipal_2021.geojson",
+      "bytes": 1833569,
+      "sha256": "6b8558289c33668ec0e0319d0f0b8129356f2852bc3dbff6d9de7d74c5ab888e"
+    },
+    {
+      "path": "data/pib_per_capita_2021.geojson",
+      "bytes": 1830606,
+      "sha256": "c91956da8fb5242a6fc93f52271d79b05c4a25c2193c832df310ff567b7b2321"
+    },
+    {
+      "path": "data/pocos_siagas_ms.geojson",
+      "bytes": 3198644,
+      "sha256": "cc9f1174369f009508bd426e10197ada6fb5a1ebf8ba402f7a4ab3e7f13585b4"
+    },
+    {
+      "path": "data/populacao_censo_2022_ms.geojson",
+      "bytes": 1829626,
+      "sha256": "ab12f15a25baf9c02e3f0a0fd583382c5c9d47954f25ff5c026047f436be924e"
+    },
+    {
+      "path": "data/postos_combustivel_anp.geojson",
+      "bytes": 36687,
+      "sha256": "61eb53813065ab1f0f4d5d01d7c88b65f5abcf891473a1dcde01adddbe24f19d"
+    },
+    {
+      "path": "data/risco_fogo_observado_ms.geojson",
+      "bytes": 7835910,
+      "sha256": "0e42dc6638d2016f8908e19e22a5e9f95afeb9694eb053daa6205dcc07672228"
+    },
+    {
+      "path": "data/rodovias_estaduais.geojson",
+      "bytes": 351569,
+      "sha256": "6959cae3e37681faf7a323943bbb223b9bf2080bc2745267e1593155936f464d"
+    },
+    {
+      "path": "data/rodovias_federais.geojson",
+      "bytes": 60836,
+      "sha256": "92c9050765b1852e2cf22d184cac7955e8013ec70669554d5ab082506632f87d"
+    },
+    {
+      "path": "data/rotas_culturais_propostas.geojson",
+      "bytes": 672700,
+      "sha256": "6124aba473106e1829e5e5d039f6c54fd6875f5bcc5beafaea34b6be0238d70b"
+    },
+    {
+      "path": "data/rotas_pendentes.json",
+      "bytes": 130,
+      "sha256": "075e6841ac76f13adf449a6184ef45ccefdcdd083a7b798d2e01ab48f68d6854"
+    },
+    {
+      "path": "data/siga_ms_safras_2023_2024.geojson",
+      "bytes": 4229792,
+      "sha256": "f955074a6dec00d5133225cadf93a0177ae1b27d6e36c5f3f6e30fa5cb42596f"
+    },
+    {
+      "path": "data/sistema_aquifero_guarani_ana.geojson",
+      "bytes": 401010,
+      "sha256": "82106bf7f1d9804685746356ca33d0b4a2166f177eef596ed27c2c64612b69a1"
+    },
+    {
+      "path": "data/terminais_ferroviarios.geojson",
+      "bytes": 7987,
+      "sha256": "22be6676627bbe4cb84b2974f56d973edc029be25cd59c4c9d6e2e0081c2e152"
+    },
+    {
+      "path": "data/terras_indigenas_poligonos.geojson",
+      "bytes": 269196,
+      "sha256": "614707d1989175bc3b8d09062d1875ffacd5591efc16cea75bbdd0ec92619ee3"
+    },
+    {
+      "path": "data/territorios_quilombolas_poligonos.geojson",
+      "bytes": 15552,
+      "sha256": "815b018d3f2a48a468df97d861ca5df4041245fa0678036bd8c3ed64c27321b2"
+    },
+    {
+      "path": "data/unidades_conservacao.geojson",
+      "bytes": 1471731,
+      "sha256": "f2087e8fed891375d578be14b9ffff7bff3aaa1064e3ddcbbb4e55c119d84bae"
+    },
+    {
+      "path": "data/unidades_saude.geojson",
+      "bytes": 7903,
+      "sha256": "263c346c37e7cbec748249109ad21f7408d471cfdbaf2162aba8cee59dda97f2"
+    }
+  ]
+}

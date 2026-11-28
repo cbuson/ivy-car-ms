@@ -1,0 +1,3 @@
+Base de dados e referência de interface: JOAJU MS v1.8.0-dev, build 14/09/2026.
+https://github.com/cbuson/atlas-interativo-ms
+SHA-256 ZIP original: bc26fbe2615384825663970adb256899e37be4061e2a88176c453f30870c8460

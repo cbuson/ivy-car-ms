@@ -1,0 +1,4365 @@
+[
+  {
+    "id": "hex",
+    "group": "Território",
+    "name": "Malha territorial — 250 km²",
+    "color": "#829c87",
+    "count": 1554,
+    "source": "IBGE — Malha Municipal Digital 2025; grade derivada do atlas de referência",
+    "url": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio.html",
+    "date": "2026-08-10",
+    "file": "data/hex.geojson",
+    "default": false,
+    "note": "Cópia histórica do pacote de origem; cobertura e atualização não verificadas nesta versão.",
+    "license": "Condições da fonte original; verificar antes da publicação externa.",
+    "description": "Malha nominal de 250 km²; perfis históricos não recalculados.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "municipios_limites",
+    "group": "Território",
+    "name": "Limites municipais",
+    "color": "#81908a",
+    "count": 79,
+    "source": "PIN MS e IMASUL",
+    "url": "https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/ESTADO_DE_MS_POLITICO/FeatureServer/0",
+    "date": "2026-08-10",
+    "file": "data/municipios_limites.geojson",
+    "default": true,
+    "note": "Cópia histórica do pacote de origem; cobertura e atualização não verificadas nesta versão.",
+    "license": "Consultar licença ou termos da instituição responsável",
+    "description": "Limites administrativos dos 79 municípios.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "municipios_sedes",
+    "group": "Território",
+    "name": "Sedes municipais",
+    "color": "#34463d",
+    "count": 79,
+    "source": "IBGE e compilação municipal do projeto",
+    "url": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio.html",
+    "date": "pacote de 14/09/2026",
+    "file": "data/municipios_sedes.geojson",
+    "default": true,
+    "note": "Pontos das sedes; não representam áreas urbanizadas. População estimada 2025.",
+    "license": "CC BY 4.0 para a compilação e os produtos autorais; manter atribuição e termos das fontes primárias",
+    "description": "Pontos das sedes municipais, não áreas urbanizadas.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "localidades_aglomerados",
+    "group": "Território",
+    "name": "Aglomerados rurais e urbanos",
+    "color": "#b38450",
+    "count": 103,
+    "source": "PIN MS e AGRAER",
+    "url": "https://www.pinms.ms.gov.br/arcgis/rest/services/AGRAER_SERVICOS/Sede_dos_municipios_e_aglomerados_rurais_e_urbano/FeatureServer/1",
+    "date": "2026-08-10",
+    "file": "data/localidades_aglomerados.geojson",
+    "default": false,
+    "note": "Não equivale à totalidade das áreas urbanizadas.",
+    "license": "Consultar licença ou termos da instituição responsável",
+    "symbology": {
+      "field": "TIPO",
+      "title": "Classes — TIPO",
+      "classes": [
+        {
+          "value": "Aldeia Indígena",
+          "label": "Aldeia Indígena",
+          "color": "#de6d6d",
+          "provisional": true
+        },
+        {
+          "value": "Cidade",
+          "label": "Cidade",
+          "color": "#6d8ede",
+          "provisional": true
+        },
+        {
+          "value": "Loteamento",
+          "label": "Loteamento",
+          "color": "#afde6d",
+          "provisional": true
+        },
+        {
+          "value": "Lugarejo",
+          "label": "Lugarejo",
+          "color": "#b85aac",
+          "provisional": true
+        },
+        {
+          "value": "Núcleo",
+          "label": "Núcleo",
+          "color": "#5ab8a8",
+          "provisional": true
+        },
+        {
+          "value": "Povoado",
+          "label": "Povoado",
+          "color": "#b88d5a",
+          "provisional": true
+        },
+        {
+          "value": "Vila",
+          "label": "Vila",
+          "color": "#9979f7",
+          "provisional": true
+        },
+        {
+          "value": "Zona Industrial",
+          "label": "Zona Industrial",
+          "color": "#4df745",
+          "provisional": true
+        }
+      ],
+      "note": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+      "source": "https://www.pinms.ms.gov.br/arcgis/rest/services/AGRAER_SERVICOS/Sede_dos_municipios_e_aglomerados_rurais_e_urbano/FeatureServer/1",
+      "fillOpacity": 0.9
+    },
+    "description": "Localização dos aglomerados rurais e urbanos inventariados.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "localidades_ibge_completas",
+    "group": "Território",
+    "name": "Localidades IBGE 2022",
+    "color": "#826f55",
+    "count": 1673,
+    "source": "IBGE Localidades do Brasil 2022",
+    "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/localidades/Localidades_do_Brasil/2022/Localidades_UFs_shp.zip",
+    "date": "2026-08-10",
+    "file": "data/localidades_ibge_completas.geojson",
+    "default": false,
+    "note": "Localidades pontuais, não perímetros.",
+    "license": "Consultar licença ou termos da instituição responsável",
+    "symbology": {
+      "field": "CT_LOCALID",
+      "title": "Classes — CT_LOCALID",
+      "classes": [
+        {
+          "value": "Agrovila do PA",
+          "label": "Agrovila do PA",
+          "color": "#de6d6d",
+          "provisional": true
+        },
+        {
+          "value": "Cidade",
+          "label": "Cidade",
+          "color": "#6d8ede",
+          "provisional": true
+        },
+        {
+          "value": "Localidade Indígena",
+          "label": "Localidade Indígena",
+          "color": "#afde6d",
+          "provisional": true
+        },
+        {
+          "value": "Localidade Quilombola",
+          "label": "Localidade Quilombola",
+          "color": "#b85aac",
+          "provisional": true
+        },
+        {
+          "value": "Lugarejo",
+          "label": "Lugarejo",
+          "color": "#5ab8a8",
+          "provisional": true
+        },
+        {
+          "value": "Núcleo Rural",
+          "label": "Núcleo Rural",
+          "color": "#b88d5a",
+          "provisional": true
+        },
+        {
+          "value": "Núcleo Urbano",
+          "label": "Núcleo Urbano",
+          "color": "#9979f7",
+          "provisional": true
+        },
+        {
+          "value": "Outras Localidades",
+          "label": "Outras Localidades",
+          "color": "#4df745",
+          "provisional": true
+        },
+        {
+          "value": "Povoado",
+          "label": "Povoado",
+          "color": "#f74581",
+          "provisional": true
+        },
+        {
+          "value": "Vila",
+          "label": "Vila",
+          "color": "#3ea2de",
+          "provisional": true
+        }
+      ],
+      "note": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+      "source": "https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/localidades/Localidades_do_Brasil/2022/Localidades_UFs_shp.zip",
+      "fillOpacity": 0.9
+    },
+    "description": "Localidades identificadas pelo IBGE por categoria.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "assentamentos_rurais_incra",
+    "group": "Comunidades",
+    "name": "Assentamentos rurais",
+    "color": "#b77c3c",
+    "count": 396,
+    "source": "INCRA, projetos de assentamento publicados no PAMGIA IBAMA",
+    "url": "https://pamgia.ibama.gov.br/server/rest/services/01_Publicacoes_Bases/assentamentos_incra/FeatureServer/1",
+    "date": "2026-08-10",
+    "file": "data/assentamentos_rurais_incra.geojson",
+    "default": false,
+    "note": "Cópia histórica do pacote de origem; cobertura e atualização não verificadas nesta versão.",
+    "license": "Consultar licença ou termos da instituição responsável",
+    "symbology": {
+      "field": "fase",
+      "title": "Classes — fase",
+      "classes": [
+        {
+          "value": "3",
+          "label": "3",
+          "color": "#de6d6d",
+          "provisional": true
+        },
+        {
+          "value": "4",
+          "label": "4",
+          "color": "#6d8ede",
+          "provisional": true
+        },
+        {
+          "value": "5",
+          "label": "5",
+          "color": "#afde6d",
+          "provisional": true
+        },
+        {
+          "value": "6",
+          "label": "6",
+          "color": "#b85aac",
+          "provisional": true
+        },
+        {
+          "value": "7",
+          "label": "7",
+          "color": "#5ab8a8",
+          "provisional": true
+        }
+      ],
+      "note": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+      "source": "https://pamgia.ibama.gov.br/server/rest/services/01_Publicacoes_Bases/assentamentos_incra/FeatureServer/1",
+      "fillOpacity": 0.9
+    },
+    "description": "Perímetros de projetos de assentamento rural e fases cadastradas.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "terras_indigenas_poligonos",
+    "group": "Comunidades",
+    "name": "Terras indígenas",
+    "color": "#936638",
+    "count": 52,
+    "source": "FUNAI. Polígonos oficiais e fases administrativas. Serviço sincronizado pelo PAMGIA IBAMA",
+    "url": "https://www.gov.br/funai/pt-br/atuacao/terras-indigenas/geoprocessamento-e-mapas",
+    "date": "2026-08-10",
+    "file": "data/terras_indigenas_poligonos.geojson",
+    "default": false,
+    "note": "Preservar fase administrativa.",
+    "license": "Consultar licença ou termos da instituição responsável",
+    "symbology": {
+      "field": "fase_ti",
+      "title": "Classes — fase_ti",
+      "classes": [
+        {
+          "value": "Declarada",
+          "label": "Declarada",
+          "color": "#de6d6d",
+          "provisional": true
+        },
+        {
+          "value": "Delimitada",
+          "label": "Delimitada",
+          "color": "#6d8ede",
+          "provisional": true
+        },
+        {
+          "value": "Homologada",
+          "label": "Homologada",
+          "color": "#afde6d",
+          "provisional": true
+        },
+        {
+          "value": "Regularizada",
+          "label": "Regularizada",
+          "color": "#b85aac",
+          "provisional": true
+        }
+      ],
+      "note": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+      "source": "https://www.gov.br/funai/pt-br/atuacao/terras-indigenas/geoprocessamento-e-mapas",
+      "fillOpacity": 0.9
+    },
+    "description": "Terras indígenas e fases administrativas registradas pela FUNAI.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "territorios_quilombolas_poligonos",
+    "group": "Comunidades",
+    "name": "Territórios quilombolas",
+    "color": "#ad783d",
+    "count": 11,
+    "source": "INCRA, camada sincronizada pelo PAMGIA IBAMA",
+    "url": "https://pamgia.ibama.gov.br/server/rest/services/BasesSincronizadas/lim_quilombos_incra_a/FeatureServer/0",
+    "date": "2026-08-10",
+    "file": "data/territorios_quilombolas_poligonos.geojson",
+    "default": false,
+    "note": "Preservar situação administrativa.",
+    "license": "Consultar licença ou termos da instituição responsável",
+    "symbology": {
+      "field": "fase",
+      "title": "Classes — fase",
+      "classes": [
+        {
+          "value": "DECRETO",
+          "label": "DECRETO",
+          "color": "#de6d6d",
+          "provisional": true
+        },
+        {
+          "value": "PORTARIA",
+          "label": "PORTARIA",
+          "color": "#6d8ede",
+          "provisional": true
+        },
+        {
+          "value": "RTID",
+          "label": "RTID",
+          "color": "#afde6d",
+          "provisional": true
+        },
+        {
+          "value": "TITULO PARCIAL",
+          "label": "TITULO PARCIAL",
+          "color": "#b85aac",
+          "provisional": true
+        }
+      ],
+      "note": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+      "source": "https://pamgia.ibama.gov.br/server/rest/services/BasesSincronizadas/lim_quilombos_incra_a/FeatureServer/0",
+      "fillOpacity": 0.9
+    },
+    "description": "Perímetros de territórios quilombolas e fases administrativas.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "localidades_indigenas_ibge",
+    "group": "Comunidades",
+    "name": "Localidades indígenas",
+    "color": "#a15c34",
+    "count": 518,
+    "source": "IBGE Censo Demográfico 2022, atualização de 19 de setembro de 2025",
+    "url": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio.html",
+    "date": "pacote de 14/09/2026",
+    "file": "data/localidades_indigenas_ibge.geojson",
+    "default": false,
+    "note": "Localidades censitárias públicas, não limites de terras indígenas.",
+    "license": "CC BY 4.0 para a compilação e os produtos autorais; manter atribuição e termos das fontes primárias",
+    "symbology": {
+      "field": "SITUACAO",
+      "title": "Classes — SITUACAO",
+      "classes": [
+        {
+          "value": "Rural",
+          "label": "Rural",
+          "color": "#de6d6d",
+          "provisional": true
+        },
+        {
+          "value": "Urbana",
+          "label": "Urbana",
+          "color": "#6d8ede",
+          "provisional": true
+        }
+      ],
+      "note": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+      "source": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio.html",
+      "fillOpacity": 0.9
+    },
+    "description": "Localidades indígenas IBGE; pontos, não territórios legais.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "localidades_quilombolas_ibge",
+    "group": "Comunidades",
+    "name": "Localidades quilombolas",
+    "color": "#8e573d",
+    "count": 27,
+    "source": "IBGE Censo Demográfico 2022, arquivo de 10 de julho de 2024",
+    "url": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio.html",
+    "date": "pacote de 14/09/2026",
+    "file": "data/localidades_quilombolas_ibge.geojson",
+    "default": false,
+    "note": "Localidades censitárias públicas, não limites de territórios.",
+    "license": "CC BY 4.0 para a compilação e os produtos autorais; manter atribuição e termos das fontes primárias",
+    "symbology": {
+      "field": "OCORRENCIA",
+      "title": "Classes — OCORRENCIA",
+      "classes": [
+        {
+          "value": "1",
+          "label": "1",
+          "color": "#de6d6d",
+          "provisional": true
+        },
+        {
+          "value": "2",
+          "label": "2",
+          "color": "#6d8ede",
+          "provisional": true
+        }
+      ],
+      "note": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+      "source": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio.html",
+      "fillOpacity": 0.9
+    },
+    "description": "Localidades quilombolas IBGE; não equivalem a delimitação de territórios.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "isa_uc_ms",
+    "group": "Ambiente",
+    "name": "Unidades de conservação — mosaico MS",
+    "color": "#2f7947",
+    "count": 132,
+    "source": "IMASUL/PIN MS — Mosaico_UCs_MS",
+    "url": "https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/SiriemaGeo_Sisla/MapServer/3",
+    "date": "2026-08-10",
+    "file": "data/isa_uc_ms.geojson",
+    "default": false,
+    "note": "Mosaico estadual; não constitui garantia de inventário completo.",
+    "license": "Condições da fonte original; verificar antes da publicação externa.",
+    "symbology": {
+      "field": "CATEGORIA",
+      "title": "Classes — CATEGORIA",
+      "classes": [
+        {
+          "value": "Area Espec Interesse Turistico",
+          "label": "Area Espec Interesse Turistico",
+          "color": "#de6d6d",
+          "provisional": true
+        },
+        {
+          "value": "Area de Protecao Ambiental",
+          "label": "Area de Protecao Ambiental",
+          "color": "#6d8ede",
+          "provisional": true
+        },
+        {
+          "value": "Estacao Ecologica",
+          "label": "Estacao Ecologica",
+          "color": "#afde6d",
+          "provisional": true
+        },
+        {
+          "value": "Monumento Natural",
+          "label": "Monumento Natural",
+          "color": "#b85aac",
+          "provisional": true
+        },
+        {
+          "value": "Parque",
+          "label": "Parque",
+          "color": "#5ab8a8",
+          "provisional": true
+        },
+        {
+          "value": "Refugio da Vida Silvestre",
+          "label": "Refugio da Vida Silvestre",
+          "color": "#b88d5a",
+          "provisional": true
+        },
+        {
+          "value": "Reserva Partic Patrim Natural",
+          "label": "Reserva Partic Patrim Natural",
+          "color": "#9979f7",
+          "provisional": true
+        },
+        {
+          "value": "s/ categoria",
+          "label": "s/ categoria",
+          "color": "#4df745",
+          "provisional": true
+        }
+      ],
+      "note": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+      "source": "https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/SiriemaGeo_Sisla/MapServer/3",
+      "fillOpacity": 0.9
+    },
+    "description": "Mosaico estadual de unidades de conservação, por categoria.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "isa_za_ms",
+    "group": "Ambiente",
+    "name": "Zonas de amortecimento",
+    "color": "#72a14f",
+    "count": 15,
+    "source": "IMASUL/PIN MS — ZA_MS",
+    "url": "https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/SiriemaGeo_Sisla/MapServer/4",
+    "date": "2026-08-10",
+    "file": "data/isa_za_ms.geojson",
+    "default": false,
+    "note": "Cópia histórica do pacote de origem; cobertura e atualização não verificadas nesta versão.",
+    "license": "Condições da fonte original; verificar antes da publicação externa.",
+    "description": "Zonas de amortecimento associadas a unidades de conservação.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "isa_corredores_ecologicos",
+    "group": "Ambiente",
+    "name": "Corredores ecológicos",
+    "color": "#61965d",
+    "count": 4,
+    "source": "IMASUL/PIN MS — corredores_ecologicos",
+    "url": "https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/SiriemaGeo_Sisla/MapServer/6",
+    "date": "2026-08-10",
+    "file": "data/isa_corredores_ecologicos.geojson",
+    "default": false,
+    "note": "Cópia histórica do pacote de origem; cobertura e atualização não verificadas nesta versão.",
+    "license": "Condições da fonte original; verificar antes da publicação externa.",
+    "symbology": {
+      "field": "corredor",
+      "title": "Classes — corredor",
+      "classes": [
+        {
+          "value": "Chaco",
+          "label": "Chaco",
+          "color": "#de6d6d",
+          "provisional": true
+        },
+        {
+          "value": "Pantanal Cerrado",
+          "label": "Pantanal Cerrado",
+          "color": "#6d8ede",
+          "provisional": true
+        },
+        {
+          "value": "Pantanal Mata Atlantica",
+          "label": "Pantanal Mata Atlantica",
+          "color": "#afde6d",
+          "provisional": true
+        },
+        {
+          "value": "Planicie Pantaneira",
+          "label": "Planicie Pantaneira",
+          "color": "#b85aac",
+          "provisional": true
+        }
+      ],
+      "note": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+      "source": "https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/SiriemaGeo_Sisla/MapServer/6",
+      "fillOpacity": 0.9
+    },
+    "description": "Corredores ecológicos do serviço estadual.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "isa_uso_restrito",
+    "group": "Ambiente",
+    "name": "Áreas de uso restrito — MS",
+    "color": "#ca9c3e",
+    "count": 4,
+    "source": "IMASUL/PIN MS — Areas_Uso_Restrito_Decreto_Normativo_15661",
+    "url": "https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/SiriemaGeo_Sisla/MapServer/49",
+    "date": "2026-08-10",
+    "file": "data/isa_uso_restrito.geojson",
+    "default": false,
+    "note": "Base estadual, não camada declaratória do CAR.",
+    "license": "Condições da fonte original; verificar antes da publicação externa.",
+    "description": "Áreas estaduais de uso restrito do ato normativo indicado na fonte.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "isa_aur_pantanal",
+    "group": "Ambiente",
+    "name": "Área de uso restrito — Pantanal",
+    "color": "#ac8e42",
+    "count": 2,
+    "source": "IMASUL/PIN MS — AUR_Pantanal_LEI_6160_DE_18122023",
+    "url": "https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/SiriemaGeo_Sisla/MapServer/47",
+    "date": "2026-08-10",
+    "file": "data/isa_aur_pantanal.geojson",
+    "default": false,
+    "note": "Base estadual, não camada declaratória do CAR.",
+    "license": "Condições da fonte original; verificar antes da publicação externa.",
+    "description": "Área de uso restrito do Pantanal definida na fonte estadual.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "mapa_zee_ms",
+    "group": "Ambiente",
+    "name": "Zoneamento ecológico-econômico",
+    "color": "#8e9a58",
+    "count": 10,
+    "source": "IMASUL e PIN MS. ZEE MS disponível no serviço cartográfico estadual",
+    "url": "https://www.semadesc.ms.gov.br/wp-content/uploads/2018/04/Consolida%C3%A7%C3%A3o-ZEE-2%C2%AA-Aproxima%C3%A7%C3%A3o.pdf",
+    "date": "2026-08-10",
+    "file": "data/mapa_zee_ms.geojson",
+    "default": false,
+    "note": "Cópia histórica do pacote de origem; cobertura e atualização não verificadas nesta versão.",
+    "license": "Consultar licença ou termos da instituição responsável",
+    "symbology": {
+      "field": "zonas",
+      "title": "Classes — zonas",
+      "classes": [
+        {
+          "value": "Zona Alto Taquari",
+          "label": "Zona Alto Taquari",
+          "color": "#de6d6d",
+          "provisional": true
+        },
+        {
+          "value": "Zona Depressão do Miranda",
+          "label": "Zona Depressão do Miranda",
+          "color": "#6d8ede",
+          "provisional": true
+        },
+        {
+          "value": "Zona Iguatemi",
+          "label": "Zona Iguatemi",
+          "color": "#afde6d",
+          "provisional": true
+        },
+        {
+          "value": "Zona Planície Pantaneira",
+          "label": "Zona Planície Pantaneira",
+          "color": "#b85aac",
+          "provisional": true
+        },
+        {
+          "value": "Zona Proteção da Planície Pantaneira",
+          "label": "Zona Proteção da Planície Pantaneira",
+          "color": "#5ab8a8",
+          "provisional": true
+        },
+        {
+          "value": "Zona Serra da Bodoquena",
+          "label": "Zona Serra da Bodoquena",
+          "color": "#b88d5a",
+          "provisional": true
+        },
+        {
+          "value": "Zona Serra de Maracajú",
+          "label": "Zona Serra de Maracajú",
+          "color": "#9979f7",
+          "provisional": true
+        },
+        {
+          "value": "Zona Sucuriú - Aporé",
+          "label": "Zona Sucuriú - Aporé",
+          "color": "#4df745",
+          "provisional": true
+        },
+        {
+          "value": "Zona das Monções",
+          "label": "Zona das Monções",
+          "color": "#f74581",
+          "provisional": true
+        },
+        {
+          "value": "Zona do Chaco",
+          "label": "Zona do Chaco",
+          "color": "#3ea2de",
+          "provisional": true
+        }
+      ],
+      "note": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+      "source": "https://www.semadesc.ms.gov.br/wp-content/uploads/2018/04/Consolida%C3%A7%C3%A3o-ZEE-2%C2%AA-Aproxima%C3%A7%C3%A3o.pdf",
+      "fillOpacity": 0.9
+    },
+    "description": "Zonas do Zoneamento Ecológico-Econômico de MS.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "mapa_solos_ms",
+    "group": "Ambiente",
+    "name": "Solos — 1:250.000",
+    "color": "#b88b52",
+    "count": 1851,
+    "source": "IMASUL e PIN MS. Solos de Mato Grosso do Sul na escala 1:250.000",
+    "url": "https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/SiriemaGeo_Sisla/MapServer/42",
+    "date": "2026-08-10",
+    "file": "data/mapa_solos_ms.geojson",
+    "default": false,
+    "note": "Escala regional 1:250.000; não indica aptidão individual. Cor de referência não é simbologia pedológica oficial.",
+    "license": "Consultar licença ou termos da instituição responsável",
+    "symbology": {
+      "field": "classe",
+      "title": "Classes — classe",
+      "classes": [
+        {
+          "value": "??",
+          "label": "??",
+          "color": "#de6d6d",
+          "provisional": true
+        },
+        {
+          "value": "AC1",
+          "label": "AC1",
+          "color": "#6d8ede",
+          "provisional": true
+        },
+        {
+          "value": "AC2",
+          "label": "AC2",
+          "color": "#afde6d",
+          "provisional": true
+        },
+        {
+          "value": "AQa1",
+          "label": "AQa1",
+          "color": "#b85aac",
+          "provisional": true
+        },
+        {
+          "value": "AQa10",
+          "label": "AQa10",
+          "color": "#5ab8a8",
+          "provisional": true
+        },
+        {
+          "value": "AQa11",
+          "label": "AQa11",
+          "color": "#b88d5a",
+          "provisional": true
+        },
+        {
+          "value": "AQa12",
+          "label": "AQa12",
+          "color": "#9979f7",
+          "provisional": true
+        },
+        {
+          "value": "AQa13",
+          "label": "AQa13",
+          "color": "#4df745",
+          "provisional": true
+        },
+        {
+          "value": "AQa14",
+          "label": "AQa14",
+          "color": "#f74581",
+          "provisional": true
+        },
+        {
+          "value": "AQa2",
+          "label": "AQa2",
+          "color": "#3ea2de",
+          "provisional": true
+        },
+        {
+          "value": "AQa3",
+          "label": "AQa3",
+          "color": "#d1de3e",
+          "provisional": true
+        },
+        {
+          "value": "AQa4",
+          "label": "AQa4",
+          "color": "#bc3ede",
+          "provisional": true
+        },
+        {
+          "value": "AQa5",
+          "label": "AQa5",
+          "color": "#33b875",
+          "provisional": true
+        },
+        {
+          "value": "AQa6",
+          "label": "AQa6",
+          "color": "#b84f33",
+          "provisional": true
+        },
+        {
+          "value": "AQa7",
+          "label": "AQa7",
+          "color": "#1c29b8",
+          "provisional": true
+        },
+        {
+          "value": "AQa8",
+          "label": "AQa8",
+          "color": "#74f725",
+          "provisional": true
+        },
+        {
+          "value": "AQa9",
+          "label": "AQa9",
+          "color": "#f725b2",
+          "provisional": true
+        },
+        {
+          "value": "AQd1",
+          "label": "AQd1",
+          "color": "#25eff7",
+          "provisional": true
+        },
+        {
+          "value": "AQd2",
+          "label": "AQd2",
+          "color": "#deae21",
+          "provisional": true
+        },
+        {
+          "value": "AQd3",
+          "label": "AQd3",
+          "color": "#7721de",
+          "provisional": true
+        },
+        {
+          "value": "AQd4",
+          "label": "AQd4",
+          "color": "#21de40",
+          "provisional": true
+        },
+        {
+          "value": "AQe6",
+          "label": "AQe6",
+          "color": "#b85a66",
+          "provisional": true
+        },
+        {
+          "value": "Ad",
+          "label": "Ad",
+          "color": "#5a81b8",
+          "provisional": true
+        },
+        {
+          "value": "BV1",
+          "label": "BV1",
+          "color": "#9db85a",
+          "provisional": true
+        },
+        {
+          "value": "BV2",
+          "label": "BV2",
+          "color": "#f779f7",
+          "provisional": true
+        },
+        {
+          "value": "BV3",
+          "label": "BV3",
+          "color": "#79f7d2",
+          "provisional": true
+        },
+        {
+          "value": "Banco de Areia",
+          "label": "Banco de Areia",
+          "color": "#f7ad79",
+          "provisional": true
+        },
+        {
+          "value": "HAQa1",
+          "label": "HAQa1",
+          "color": "#7a6dde",
+          "provisional": true
+        },
+        {
+          "value": "HAQa2",
+          "label": "HAQa2",
+          "color": "#59de3e",
+          "provisional": true
+        },
+        {
+          "value": "HAQa3",
+          "label": "HAQa3",
+          "color": "#de3e88",
+          "provisional": true
+        },
+        {
+          "value": "HAQd1",
+          "label": "HAQd1",
+          "color": "#3397b8",
+          "provisional": true
+        },
+        {
+          "value": "HAQd2",
+          "label": "HAQd2",
+          "color": "#b8b233",
+          "provisional": true
+        },
+        {
+          "value": "HAQd3",
+          "label": "HAQd3",
+          "color": "#8b33b8",
+          "provisional": true
+        },
+        {
+          "value": "HGHVe",
+          "label": "HGHVe",
+          "color": "#45f787",
+          "provisional": true
+        },
+        {
+          "value": "HGPd1",
+          "label": "HGPd1",
+          "color": "#f75345",
+          "provisional": true
+        },
+        {
+          "value": "HGPd2",
+          "label": "HGPd2",
+          "color": "#2552f7",
+          "provisional": true
+        },
+        {
+          "value": "HGPd3",
+          "label": "HGPd3",
+          "color": "#80de21",
+          "provisional": true
+        },
+        {
+          "value": "HGPd4",
+          "label": "HGPd4",
+          "color": "#de21b7",
+          "provisional": true
+        },
+        {
+          "value": "HGPd5",
+          "label": "HGPd5",
+          "color": "#21decd",
+          "provisional": true
+        },
+        {
+          "value": "HGPd6",
+          "label": "HGPd6",
+          "color": "#b87c1c",
+          "provisional": true
+        },
+        {
+          "value": "HGPd7",
+          "label": "HGPd7",
+          "color": "#4f1cb8",
+          "provisional": true
+        },
+        {
+          "value": "HGPe1",
+          "label": "HGPe1",
+          "color": "#1cb821",
+          "provisional": true
+        },
+        {
+          "value": "HGPe10",
+          "label": "HGPe10",
+          "color": "#f77999",
+          "provisional": true
+        },
+        {
+          "value": "HGPe11",
+          "label": "HGPe11",
+          "color": "#79bef7",
+          "provisional": true
+        },
+        {
+          "value": "HGPe2",
+          "label": "HGPe2",
+          "color": "#e3f779",
+          "provisional": true
+        },
+        {
+          "value": "HGPe3",
+          "label": "HGPe3",
+          "color": "#cf6dde",
+          "provisional": true
+        },
+        {
+          "value": "HGPe4",
+          "label": "HGPe4",
+          "color": "#6ddeae",
+          "provisional": true
+        },
+        {
+          "value": "HGPe5",
+          "label": "HGPe5",
+          "color": "#de8d6d",
+          "provisional": true
+        },
+        {
+          "value": "HGPe6",
+          "label": "HGPe6",
+          "color": "#5a5bb8",
+          "provisional": true
+        },
+        {
+          "value": "HGPe7",
+          "label": "HGPe7",
+          "color": "#5bb833",
+          "provisional": true
+        },
+        {
+          "value": "HGPe8",
+          "label": "HGPe8",
+          "color": "#b83381",
+          "provisional": true
+        },
+        {
+          "value": "HGPe9",
+          "label": "HGPe9",
+          "color": "#45e2f7",
+          "provisional": true
+        },
+        {
+          "value": "HOd",
+          "label": "HOd",
+          "color": "#f7d845",
+          "provisional": true
+        },
+        {
+          "value": "HP1",
+          "label": "HP1",
+          "color": "#a545f7",
+          "provisional": true
+        },
+        {
+          "value": "HP2",
+          "label": "HP2",
+          "color": "#3ede65",
+          "provisional": true
+        },
+        {
+          "value": "HP3",
+          "label": "HP3",
+          "color": "#de3e46",
+          "provisional": true
+        },
+        {
+          "value": "LEa1",
+          "label": "LEa1",
+          "color": "#2162de",
+          "provisional": true
+        },
+        {
+          "value": "LEa10",
+          "label": "LEa10",
+          "color": "#7eb81c",
+          "provisional": true
+        },
+        {
+          "value": "LEa11",
+          "label": "LEa11",
+          "color": "#b81cac",
+          "provisional": true
+        },
+        {
+          "value": "LEa12",
+          "label": "LEa12",
+          "color": "#1cb896",
+          "provisional": true
+        },
+        {
+          "value": "LEa13",
+          "label": "LEa13",
+          "color": "#f78d25",
+          "provisional": true
+        },
+        {
+          "value": "LEa14",
+          "label": "LEa14",
+          "color": "#4f25f7",
+          "provisional": true
+        },
+        {
+          "value": "LEa15",
+          "label": "LEa15",
+          "color": "#38f725",
+          "provisional": true
+        },
+        {
+          "value": "LEa16",
+          "label": "LEa16",
+          "color": "#de6d98",
+          "provisional": true
+        },
+        {
+          "value": "LEa17",
+          "label": "LEa17",
+          "color": "#6db9de",
+          "provisional": true
+        },
+        {
+          "value": "LEa18",
+          "label": "LEa18",
+          "color": "#dade6d",
+          "provisional": true
+        },
+        {
+          "value": "LEa19",
+          "label": "LEa19",
+          "color": "#9f5ab8",
+          "provisional": true
+        },
+        {
+          "value": "LEa2",
+          "label": "LEa2",
+          "color": "#5ab884",
+          "provisional": true
+        },
+        {
+          "value": "LEa20",
+          "label": "LEa20",
+          "color": "#b8695a",
+          "provisional": true
+        },
+        {
+          "value": "LEa21",
+          "label": "LEa21",
+          "color": "#798af7",
+          "provisional": true
+        },
+        {
+          "value": "LEa22",
+          "label": "LEa22",
+          "color": "#91f745",
+          "provisional": true
+        },
+        {
+          "value": "LEa23",
+          "label": "LEa23",
+          "color": "#f745c5",
+          "provisional": true
+        },
+        {
+          "value": "LEa3",
+          "label": "LEa3",
+          "color": "#3ededc",
+          "provisional": true
+        },
+        {
+          "value": "LEa4",
+          "label": "LEa4",
+          "color": "#deae3e",
+          "provisional": true
+        },
+        {
+          "value": "LEa5",
+          "label": "LEa5",
+          "color": "#7f3ede",
+          "provisional": true
+        },
+        {
+          "value": "LEa6",
+          "label": "LEa6",
+          "color": "#33b843",
+          "provisional": true
+        },
+        {
+          "value": "LEa7",
+          "label": "LEa7",
+          "color": "#b8334b",
+          "provisional": true
+        },
+        {
+          "value": "LEa8",
+          "label": "LEa8",
+          "color": "#1c65b8",
+          "provisional": true
+        },
+        {
+          "value": "LEa9",
+          "label": "LEa9",
+          "color": "#c5f725",
+          "provisional": true
+        },
+        {
+          "value": "LEd1",
+          "label": "LEd1",
+          "color": "#ec25f7",
+          "provisional": true
+        },
+        {
+          "value": "LEd2",
+          "label": "LEd2",
+          "color": "#25f7af",
+          "provisional": true
+        },
+        {
+          "value": "LEd3",
+          "label": "LEd3",
+          "color": "#de6621",
+          "provisional": true
+        },
+        {
+          "value": "LEd4",
+          "label": "LEd4",
+          "color": "#2f21de",
+          "provisional": true
+        },
+        {
+          "value": "LEd5",
+          "label": "LEd5",
+          "color": "#4bde21",
+          "provisional": true
+        },
+        {
+          "value": "LPd1",
+          "label": "LPd1",
+          "color": "#b85a8a",
+          "provisional": true
+        },
+        {
+          "value": "LRa1",
+          "label": "LRa1",
+          "color": "#5aa5b8",
+          "provisional": true
+        },
+        {
+          "value": "LRa2",
+          "label": "LRa2",
+          "color": "#b8af5a",
+          "provisional": true
+        },
+        {
+          "value": "LRd1",
+          "label": "LRd1",
+          "color": "#c779f7",
+          "provisional": true
+        },
+        {
+          "value": "LRd2",
+          "label": "LRd2",
+          "color": "#79f7a2",
+          "provisional": true
+        },
+        {
+          "value": "LRd3",
+          "label": "LRd3",
+          "color": "#f77d79",
+          "provisional": true
+        },
+        {
+          "value": "LRd4",
+          "label": "LRd4",
+          "color": "#6d8ade",
+          "provisional": true
+        },
+        {
+          "value": "LRd5",
+          "label": "LRd5",
+          "color": "#97de3e",
+          "provisional": true
+        },
+        {
+          "value": "LRd6",
+          "label": "LRd6",
+          "color": "#de3ec5",
+          "provisional": true
+        },
+        {
+          "value": "LRd7",
+          "label": "LRd7",
+          "color": "#33b8a5",
+          "provisional": true
+        },
+        {
+          "value": "LRe1",
+          "label": "LRe1",
+          "color": "#b87f33",
+          "provisional": true
+        },
+        {
+          "value": "LRe2",
+          "label": "LRe2",
+          "color": "#5833b8",
+          "provisional": true
+        },
+        {
+          "value": "LRe3",
+          "label": "LRe3",
+          "color": "#47f745",
+          "provisional": true
+        },
+        {
+          "value": "LRe4",
+          "label": "LRe4",
+          "color": "#f7457b",
+          "provisional": true
+        },
+        {
+          "value": "LVa1",
+          "label": "LVa1",
+          "color": "#25a2f7",
+          "provisional": true
+        },
+        {
+          "value": "LVa2",
+          "label": "LVa2",
+          "color": "#c9de21",
+          "provisional": true
+        },
+        {
+          "value": "LVa3",
+          "label": "LVa3",
+          "color": "#bc21de",
+          "provisional": true
+        },
+        {
+          "value": "LVa4",
+          "label": "LVa4",
+          "color": "#21de85",
+          "provisional": true
+        },
+        {
+          "value": "LVa5",
+          "label": "LVa5",
+          "color": "#b8401c",
+          "provisional": true
+        },
+        {
+          "value": "LVa6",
+          "label": "LVa6",
+          "color": "#1c24b8",
+          "provisional": true
+        },
+        {
+          "value": "LVd",
+          "label": "LVd",
+          "color": "#52b81c",
+          "provisional": true
+        },
+        {
+          "value": "Lagoa Baia Vermelha",
+          "label": "Lagoa Baia Vermelha",
+          "color": "#f779ca",
+          "provisional": true
+        },
+        {
+          "value": "Lagoa Guaiba",
+          "label": "Lagoa Guaiba",
+          "color": "#79eff7",
+          "provisional": true
+        },
+        {
+          "value": "Lagoa MandiorÃ©",
+          "label": "Lagoa MandiorÃ©",
+          "color": "#f7db79",
+          "provisional": true
+        },
+        {
+          "value": "PELe1",
+          "label": "PELe1",
+          "color": "#a46dde",
+          "provisional": true
+        },
+        {
+          "value": "PELe2",
+          "label": "PELe2",
+          "color": "#6dde83",
+          "provisional": true
+        },
+        {
+          "value": "PELe3",
+          "label": "PELe3",
+          "color": "#de6d78",
+          "provisional": true
+        },
+        {
+          "value": "PELe4",
+          "label": "PELe4",
+          "color": "#5a7eb8",
+          "provisional": true
+        },
+        {
+          "value": "PELe5",
+          "label": "PELe5",
+          "color": "#8db833",
+          "provisional": true
+        },
+        {
+          "value": "PEa",
+          "label": "PEa",
+          "color": "#b833b4",
+          "provisional": true
+        },
+        {
+          "value": "PEd1",
+          "label": "PEd1",
+          "color": "#45f7c8",
+          "provisional": true
+        },
+        {
+          "value": "PEd2",
+          "label": "PEd2",
+          "color": "#f79445",
+          "provisional": true
+        },
+        {
+          "value": "PEd3",
+          "label": "PEd3",
+          "color": "#6045f7",
+          "provisional": true
+        },
+        {
+          "value": "PEd4",
+          "label": "PEd4",
+          "color": "#55de3e",
+          "provisional": true
+        },
+        {
+          "value": "PEd5",
+          "label": "PEd5",
+          "color": "#de3e83",
+          "provisional": true
+        },
+        {
+          "value": "PEe1",
+          "label": "PEe1",
+          "color": "#21aade",
+          "provisional": true
+        },
+        {
+          "value": "PEe2",
+          "label": "PEe2",
+          "color": "#b8b51c",
+          "provisional": true
+        },
+        {
+          "value": "PEe3",
+          "label": "PEe3",
+          "color": "#881cb8",
+          "provisional": true
+        },
+        {
+          "value": "PEe4",
+          "label": "PEe4",
+          "color": "#1cb85a",
+          "provisional": true
+        },
+        {
+          "value": "PEe5",
+          "label": "PEe5",
+          "color": "#f73c25",
+          "provisional": true
+        },
+        {
+          "value": "PLSe1",
+          "label": "PLSe1",
+          "color": "#254cf7",
+          "provisional": true
+        },
+        {
+          "value": "PLSe2",
+          "label": "PLSe2",
+          "color": "#89f725",
+          "provisional": true
+        },
+        {
+          "value": "PLSe3",
+          "label": "PLSe3",
+          "color": "#de6dc3",
+          "provisional": true
+        },
+        {
+          "value": "PLSe4",
+          "label": "PLSe4",
+          "color": "#6dded7",
+          "provisional": true
+        },
+        {
+          "value": "PLSe5",
+          "label": "PLSe5",
+          "color": "#deb66d",
+          "provisional": true
+        },
+        {
+          "value": "PLSe6",
+          "label": "PLSe6",
+          "color": "#7c5ab8",
+          "provisional": true
+        },
+        {
+          "value": "PLa1",
+          "label": "PLa1",
+          "color": "#5ab860",
+          "provisional": true
+        },
+        {
+          "value": "PLa2",
+          "label": "PLa2",
+          "color": "#b85a6f",
+          "provisional": true
+        },
+        {
+          "value": "PLa3",
+          "label": "PLa3",
+          "color": "#79baf7",
+          "provisional": true
+        },
+        {
+          "value": "PLa4",
+          "label": "PLa4",
+          "color": "#d5f745",
+          "provisional": true
+        },
+        {
+          "value": "PLd1",
+          "label": "PLd1",
+          "color": "#e545f7",
+          "provisional": true
+        },
+        {
+          "value": "PLd2",
+          "label": "PLd2",
+          "color": "#3ede9f",
+          "provisional": true
+        },
+        {
+          "value": "PLd3",
+          "label": "PLd3",
+          "color": "#de713e",
+          "provisional": true
+        },
+        {
+          "value": "PLd4",
+          "label": "PLd4",
+          "color": "#423ede",
+          "provisional": true
+        },
+        {
+          "value": "PLd5",
+          "label": "PLd5",
+          "color": "#57b833",
+          "provisional": true
+        },
+        {
+          "value": "PLd7",
+          "label": "PLd7",
+          "color": "#b8337d",
+          "provisional": true
+        },
+        {
+          "value": "PLd8",
+          "label": "PLd8",
+          "color": "#1ca0b8",
+          "provisional": true
+        },
+        {
+          "value": "PLe1",
+          "label": "PLe1",
+          "color": "#f7d925",
+          "provisional": true
+        },
+        {
+          "value": "PLe2",
+          "label": "PLe2",
+          "color": "#9c25f7",
+          "provisional": true
+        },
+        {
+          "value": "PLe3",
+          "label": "PLe3",
+          "color": "#25f75f",
+          "provisional": true
+        },
+        {
+          "value": "PLe4",
+          "label": "PLe4",
+          "color": "#de2125",
+          "provisional": true
+        },
+        {
+          "value": "PLe5",
+          "label": "PLe5",
+          "color": "#215cde",
+          "provisional": true
+        },
+        {
+          "value": "PLe6",
+          "label": "PLe6",
+          "color": "#93de21",
+          "provisional": true
+        },
+        {
+          "value": "PLe7",
+          "label": "PLe7",
+          "color": "#b85aae",
+          "provisional": true
+        },
+        {
+          "value": "PLe8",
+          "label": "PLe8",
+          "color": "#5ab8a6",
+          "provisional": true
+        },
+        {
+          "value": "PTSe1",
+          "label": "PTSe1",
+          "color": "#b88b5a",
+          "provisional": true
+        },
+        {
+          "value": "PTSe2",
+          "label": "PTSe2",
+          "color": "#9679f7",
+          "provisional": true
+        },
+        {
+          "value": "PTa",
+          "label": "PTa",
+          "color": "#81f779",
+          "provisional": true
+        },
+        {
+          "value": "PTd1",
+          "label": "PTd1",
+          "color": "#f779a6",
+          "provisional": true
+        },
+        {
+          "value": "PTd2",
+          "label": "PTd2",
+          "color": "#6db6de",
+          "provisional": true
+        },
+        {
+          "value": "PTd3",
+          "label": "PTd3",
+          "color": "#d4de3e",
+          "provisional": true
+        },
+        {
+          "value": "PTd4",
+          "label": "PTd4",
+          "color": "#b93ede",
+          "provisional": true
+        },
+        {
+          "value": "PTd6",
+          "label": "PTd6",
+          "color": "#33b873",
+          "provisional": true
+        },
+        {
+          "value": "PTe1",
+          "label": "PTe1",
+          "color": "#b84c33",
+          "provisional": true
+        },
+        {
+          "value": "PTe2",
+          "label": "PTe2",
+          "color": "#3341b8",
+          "provisional": true
+        },
+        {
+          "value": "PTe3",
+          "label": "PTe3",
+          "color": "#8cf745",
+          "provisional": true
+        },
+        {
+          "value": "PTe8",
+          "label": "PTe8",
+          "color": "#f745c0",
+          "provisional": true
+        },
+        {
+          "value": "PVa1",
+          "label": "PVa1",
+          "color": "#25f3f7",
+          "provisional": true
+        },
+        {
+          "value": "PVa10",
+          "label": "PVa10",
+          "color": "#deab21",
+          "provisional": true
+        },
+        {
+          "value": "PVa11",
+          "label": "PVa11",
+          "color": "#7421de",
+          "provisional": true
+        },
+        {
+          "value": "PVa12",
+          "label": "PVa12",
+          "color": "#21de3d",
+          "provisional": true
+        },
+        {
+          "value": "PVa13",
+          "label": "PVa13",
+          "color": "#b81c32",
+          "provisional": true
+        },
+        {
+          "value": "PVa2",
+          "label": "PVa2",
+          "color": "#1c60b8",
+          "provisional": true
+        },
+        {
+          "value": "PVa3",
+          "label": "PVa3",
+          "color": "#8db81c",
+          "provisional": true
+        },
+        {
+          "value": "PVa4",
+          "label": "PVa4",
+          "color": "#f579f7",
+          "provisional": true
+        },
+        {
+          "value": "PVa5",
+          "label": "PVa5",
+          "color": "#79f7d0",
+          "provisional": true
+        },
+        {
+          "value": "PVa6",
+          "label": "PVa6",
+          "color": "#f7ab79",
+          "provisional": true
+        },
+        {
+          "value": "PVa7",
+          "label": "PVa7",
+          "color": "#786dde",
+          "provisional": true
+        },
+        {
+          "value": "PVa8",
+          "label": "PVa8",
+          "color": "#82de6d",
+          "provisional": true
+        },
+        {
+          "value": "PVa9",
+          "label": "PVa9",
+          "color": "#de6da3",
+          "provisional": true
+        },
+        {
+          "value": "PVd1",
+          "label": "PVd1",
+          "color": "#5aa2b8",
+          "provisional": true
+        },
+        {
+          "value": "PVd2",
+          "label": "PVd2",
+          "color": "#b8af33",
+          "provisional": true
+        },
+        {
+          "value": "PVd3",
+          "label": "PVd3",
+          "color": "#8933b8",
+          "provisional": true
+        },
+        {
+          "value": "PVd4",
+          "label": "PVd4",
+          "color": "#45f784",
+          "provisional": true
+        },
+        {
+          "value": "PVd5",
+          "label": "PVd5",
+          "color": "#f75045",
+          "provisional": true
+        },
+        {
+          "value": "PVd6",
+          "label": "PVd6",
+          "color": "#456ef7",
+          "provisional": true
+        },
+        {
+          "value": "PVd7",
+          "label": "PVd7",
+          "color": "#92de3e",
+          "provisional": true
+        },
+        {
+          "value": "PVd8",
+          "label": "PVd8",
+          "color": "#de3ec0",
+          "provisional": true
+        },
+        {
+          "value": "PVd9",
+          "label": "PVd9",
+          "color": "#21deca",
+          "provisional": true
+        },
+        {
+          "value": "PVe1",
+          "label": "PVe1",
+          "color": "#b8791c",
+          "provisional": true
+        },
+        {
+          "value": "PVe2",
+          "label": "PVe2",
+          "color": "#4c1cb8",
+          "provisional": true
+        },
+        {
+          "value": "PVe3",
+          "label": "PVe3",
+          "color": "#1cb81e",
+          "provisional": true
+        },
+        {
+          "value": "PVe4",
+          "label": "PVe4",
+          "color": "#f7255f",
+          "provisional": true
+        },
+        {
+          "value": "PVe5",
+          "label": "PVe5",
+          "color": "#259cf7",
+          "provisional": true
+        },
+        {
+          "value": "PVe6",
+          "label": "PVe6",
+          "color": "#d9f725",
+          "provisional": true
+        },
+        {
+          "value": "PVe7",
+          "label": "PVe7",
+          "color": "#cd6dde",
+          "provisional": true
+        },
+        {
+          "value": "Pe2",
+          "label": "Pe2",
+          "color": "#6ddeac",
+          "provisional": true
+        },
+        {
+          "value": "REa1",
+          "label": "REa1",
+          "color": "#de8b6d",
+          "provisional": true
+        },
+        {
+          "value": "REa2",
+          "label": "REa2",
+          "color": "#5a5cb8",
+          "provisional": true
+        },
+        {
+          "value": "REa3",
+          "label": "REa3",
+          "color": "#78b85a",
+          "provisional": true
+        },
+        {
+          "value": "REa4",
+          "label": "REa4",
+          "color": "#b85a93",
+          "provisional": true
+        },
+        {
+          "value": "REe1",
+          "label": "REe1",
+          "color": "#79ebf7",
+          "provisional": true
+        },
+        {
+          "value": "REe2",
+          "label": "REe2",
+          "color": "#f7d545",
+          "provisional": true
+        },
+        {
+          "value": "RZ1",
+          "label": "RZ1",
+          "color": "#a145f7",
+          "provisional": true
+        },
+        {
+          "value": "RZ2",
+          "label": "RZ2",
+          "color": "#3ede62",
+          "provisional": true
+        },
+        {
+          "value": "RZ3",
+          "label": "RZ3",
+          "color": "#de3e49",
+          "provisional": true
+        },
+        {
+          "value": "Ra1",
+          "label": "Ra1",
+          "color": "#3e77de",
+          "provisional": true
+        },
+        {
+          "value": "Ra2",
+          "label": "Ra2",
+          "color": "#89b833",
+          "provisional": true
+        },
+        {
+          "value": "Ra3",
+          "label": "Ra3",
+          "color": "#b833b0",
+          "provisional": true
+        },
+        {
+          "value": "Rd2",
+          "label": "Rd2",
+          "color": "#1cb893",
+          "provisional": true
+        },
+        {
+          "value": "Rd3",
+          "label": "Rd3",
+          "color": "#f78925",
+          "provisional": true
+        },
+        {
+          "value": "Rd4",
+          "label": "Rd4",
+          "color": "#4b25f7",
+          "provisional": true
+        },
+        {
+          "value": "Re1",
+          "label": "Re1",
+          "color": "#3cf725",
+          "provisional": true
+        },
+        {
+          "value": "Re2",
+          "label": "Re2",
+          "color": "#de216d",
+          "provisional": true
+        },
+        {
+          "value": "Re3",
+          "label": "Re3",
+          "color": "#21a4de",
+          "provisional": true
+        },
+        {
+          "value": "Re4",
+          "label": "Re4",
+          "color": "#dbde21",
+          "provisional": true
+        },
+        {
+          "value": "Re5",
+          "label": "Re5",
+          "color": "#9e5ab8",
+          "provisional": true
+        },
+        {
+          "value": "Re6",
+          "label": "Re6",
+          "color": "#5ab882",
+          "provisional": true
+        },
+        {
+          "value": "Re7",
+          "label": "Re7",
+          "color": "#b8675a",
+          "provisional": true
+        },
+        {
+          "value": "Re8",
+          "label": "Re8",
+          "color": "#798cf7",
+          "provisional": true
+        },
+        {
+          "value": "SS1",
+          "label": "SS1",
+          "color": "#b1f779",
+          "provisional": true
+        },
+        {
+          "value": "SS2",
+          "label": "SS2",
+          "color": "#f779d6",
+          "provisional": true
+        },
+        {
+          "value": "SS3",
+          "label": "SS3",
+          "color": "#6ddedb",
+          "provisional": true
+        },
+        {
+          "value": "SS4",
+          "label": "SS4",
+          "color": "#deab3e",
+          "provisional": true
+        },
+        {
+          "value": "SS5",
+          "label": "SS5",
+          "color": "#7c3ede",
+          "provisional": true
+        },
+        {
+          "value": "TRe1",
+          "label": "TRe1",
+          "color": "#33b840",
+          "provisional": true
+        },
+        {
+          "value": "TRe2",
+          "label": "TRe2",
+          "color": "#b8334d",
+          "provisional": true
+        },
+        {
+          "value": "TRe3",
+          "label": "TRe3",
+          "color": "#3374b8",
+          "provisional": true
+        },
+        {
+          "value": "V1",
+          "label": "V1",
+          "color": "#d0f745",
+          "provisional": true
+        },
+        {
+          "value": "V2",
+          "label": "V2",
+          "color": "#eb45f7",
+          "provisional": true
+        },
+        {
+          "value": "V3",
+          "label": "V3",
+          "color": "#25f7ab",
+          "provisional": true
+        },
+        {
+          "value": "V4",
+          "label": "V4",
+          "color": "#de6321",
+          "provisional": true
+        },
+        {
+          "value": "V5",
+          "label": "V5",
+          "color": "#2b21de",
+          "provisional": true
+        },
+        {
+          "value": "V6",
+          "label": "V6",
+          "color": "#4ede21",
+          "provisional": true
+        },
+        {
+          "value": "V7",
+          "label": "V7",
+          "color": "#b81c6e",
+          "provisional": true
+        },
+        {
+          "value": "VS",
+          "label": "VS",
+          "color": "#1c9cb8",
+          "provisional": true
+        }
+      ],
+      "note": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas). Execute ATUALIZAR_SIMBOLOGIA.bat para obter o renderer oficial, quando disponível e compatível.",
+      "source": "https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/SiriemaGeo_Sisla/MapServer/42",
+      "fillOpacity": 0.9
+    },
+    "description": "Unidades de mapeamento de solos, incluindo associações e códigos originais. Mapa regional, não diagnóstico de imóvel.",
+    "scale": "1:250.000",
+    "rendererEndpoint": "https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/SiriemaGeo_Sisla/MapServer/42?f=json"
+  },
+  {
+    "id": "rodovias_federais",
+    "group": "Logística",
+    "name": "Rodovias federais",
+    "color": "#c26d34",
+    "count": 16,
+    "source": "PIN MS e DNIT",
+    "url": "https://www.pinms.ms.gov.br/arcgis/rest/services/AGRAER_SERVICOS/Viario_MS/FeatureServer/2",
+    "date": "2026-08-10",
+    "file": "data/rodovias_federais.geojson",
+    "default": false,
+    "note": "Cópia histórica do pacote de origem; cobertura e atualização não verificadas nesta versão.",
+    "license": "Consultar licença ou termos da instituição responsável",
+    "symbology": {
+      "field": "COBE",
+      "title": "Classes — COBE",
+      "classes": [
+        {
+          "value": "Em pavimentação",
+          "label": "Em pavimentação",
+          "color": "#de6d6d",
+          "provisional": true
+        },
+        {
+          "value": "Pavimentada",
+          "label": "Pavimentada",
+          "color": "#6d8ede",
+          "provisional": true
+        }
+      ],
+      "note": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+      "source": "https://www.pinms.ms.gov.br/arcgis/rest/services/AGRAER_SERVICOS/Viario_MS/FeatureServer/2",
+      "fillOpacity": 0.9
+    },
+    "description": "Trechos rodoviários federais por cobertura registrada.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "rodovias_estaduais",
+    "group": "Logística",
+    "name": "Rodovias estaduais",
+    "color": "#d49a45",
+    "count": 125,
+    "source": "PIN MS, AGRAER e AGESUL",
+    "url": "https://www.pinms.ms.gov.br/arcgis/rest/services/AGRAER_SERVICOS/Viario_MS/FeatureServer/1",
+    "date": "2026-08-10",
+    "file": "data/rodovias_estaduais.geojson",
+    "default": false,
+    "note": "Cópia histórica do pacote de origem; cobertura e atualização não verificadas nesta versão.",
+    "license": "Consultar licença ou termos da instituição responsável",
+    "symbology": {
+      "field": "COBE",
+      "title": "Classes — COBE",
+      "classes": [
+        {
+          "value": "Em pavimentação",
+          "label": "Em pavimentação",
+          "color": "#de6d6d",
+          "provisional": true
+        },
+        {
+          "value": "Pavimentada",
+          "label": "Pavimentada",
+          "color": "#6d8ede",
+          "provisional": true
+        },
+        {
+          "value": "Terra",
+          "label": "Terra",
+          "color": "#afde6d",
+          "provisional": true
+        }
+      ],
+      "note": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+      "source": "https://www.pinms.ms.gov.br/arcgis/rest/services/AGRAER_SERVICOS/Viario_MS/FeatureServer/1",
+      "fillOpacity": 0.9
+    },
+    "description": "Trechos rodoviários estaduais por cobertura registrada.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "estradas_vicinais",
+    "group": "Logística",
+    "name": "Estradas vicinais",
+    "color": "#b6a280",
+    "count": 18857,
+    "source": "PIN MS e AGRAER",
+    "url": "https://www.pinms.ms.gov.br/arcgis/rest/services/AGRAER_SERVICOS/Estradas_Vicinais/MapServer/0",
+    "date": "2026-08-10",
+    "file": "data/estradas_vicinais.geojson",
+    "default": false,
+    "note": "Cópia histórica do pacote de origem; cobertura e atualização não verificadas nesta versão.",
+    "license": "Consultar licença ou termos da instituição responsável",
+    "symbology": {
+      "field": "COBE",
+      "title": "Classes — COBE",
+      "classes": [
+        {
+          "value": " ",
+          "label": " ",
+          "color": "#de6d6d",
+          "provisional": true
+        },
+        {
+          "value": "Terra",
+          "label": "Terra",
+          "color": "#6d8ede",
+          "provisional": true
+        }
+      ],
+      "note": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+      "source": "https://www.pinms.ms.gov.br/arcgis/rest/services/AGRAER_SERVICOS/Estradas_Vicinais/MapServer/0",
+      "fillOpacity": 0.9
+    },
+    "description": "Rede de estradas vicinais registrada no serviço estadual.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "ferrovias_operacao",
+    "group": "Logística",
+    "name": "Ferrovias concedidas",
+    "color": "#60597c",
+    "count": 98,
+    "source": "ANTT e Infra S.A.",
+    "url": "https://geo.infrasa.gov.br/server/rest/services/Ferrovias_Concedidas_em_opera%C3%A7%C3%A3o/FeatureServer/0",
+    "date": "2026-08-10",
+    "file": "data/ferrovias_operacao.geojson",
+    "default": false,
+    "note": "Cópia histórica do pacote de origem; cobertura e atualização não verificadas nesta versão.",
+    "license": "Consultar licença ou termos da instituição responsável",
+    "symbology": {
+      "field": "vhr_ferrov",
+      "title": "Classes — vhr_ferrov",
+      "classes": [
+        {
+          "value": "RMC",
+          "label": "RMC",
+          "color": "#de6d6d",
+          "provisional": true
+        },
+        {
+          "value": "RMN",
+          "label": "RMN",
+          "color": "#6d8ede",
+          "provisional": true
+        },
+        {
+          "value": "RMO",
+          "label": "RMO",
+          "color": "#afde6d",
+          "provisional": true
+        },
+        {
+          "value": "RMP",
+          "label": "RMP",
+          "color": "#b85aac",
+          "provisional": true
+        },
+        {
+          "value": "RMS",
+          "label": "RMS",
+          "color": "#5ab8a8",
+          "provisional": true
+        }
+      ],
+      "note": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+      "source": "https://geo.infrasa.gov.br/server/rest/services/Ferrovias_Concedidas_em_opera%C3%A7%C3%A3o/FeatureServer/0",
+      "fillOpacity": 0.9
+    },
+    "description": "Trechos de ferrovias concedidas, agrupados por ferrovia.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "terminais_ferroviarios",
+    "group": "Logística",
+    "name": "Terminais ferroviários",
+    "color": "#57496c",
+    "count": 28,
+    "source": "Infra S.A. e ANTT",
+    "url": "https://geo.infrasa.gov.br/server/rest/services/Hosted/Terminal_Ferrovi%C3%A1rio/FeatureServer/0",
+    "date": "2026-08-10",
+    "file": "data/terminais_ferroviarios.geojson",
+    "default": false,
+    "note": "Cópia histórica do pacote de origem; cobertura e atualização não verificadas nesta versão.",
+    "license": "Consultar licença ou termos da instituição responsável",
+    "symbology": {
+      "field": "mercadoria_",
+      "title": "Classes — mercadoria_",
+      "classes": [
+        {
+          "value": "Açúcar",
+          "label": "Açúcar",
+          "color": "#de6d6d",
+          "provisional": true
+        },
+        {
+          "value": "Cimento ensacado",
+          "label": "Cimento ensacado",
+          "color": "#6d8ede",
+          "provisional": true
+        },
+        {
+          "value": "Container",
+          "label": "Container",
+          "color": "#afde6d",
+          "provisional": true
+        },
+        {
+          "value": "Gasolina, Diesel S500, Etanol",
+          "label": "Gasolina, Diesel S500, Etanol",
+          "color": "#b85aac",
+          "provisional": true
+        },
+        {
+          "value": "Gasolina, Diesel S500, Etanol, S10",
+          "label": "Gasolina, Diesel S500, Etanol, S10",
+          "color": "#5ab8a8",
+          "provisional": true
+        },
+        {
+          "value": "Gasolina, Diesel S500, S10 e Etanol",
+          "label": "Gasolina, Diesel S500, S10 e Etanol",
+          "color": "#b88d5a",
+          "provisional": true
+        },
+        {
+          "value": "Grão",
+          "label": "Grão",
+          "color": "#9979f7",
+          "provisional": true
+        },
+        {
+          "value": "Minério de Ferro",
+          "label": "Minério de Ferro",
+          "color": "#4df745",
+          "provisional": true
+        },
+        {
+          "value": "Vergalhão de Aço",
+          "label": "Vergalhão de Aço",
+          "color": "#f74581",
+          "provisional": true
+        }
+      ],
+      "note": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+      "source": "https://geo.infrasa.gov.br/server/rest/services/Hosted/Terminal_Ferrovi%C3%A1rio/FeatureServer/0",
+      "fillOpacity": 0.9
+    },
+    "description": "Pontos de terminais ferroviários e mercadorias registradas.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "instalacoes_portuarias",
+    "group": "Logística",
+    "name": "Instalações portuárias",
+    "color": "#456b85",
+    "count": 4,
+    "source": "ANTAQ e Infra S.A.",
+    "url": "https://geo.infrasa.gov.br/server/rest/services/Terminais_Portu%C3%A1rias/FeatureServer/0",
+    "date": "2026-08-10",
+    "file": "data/instalacoes_portuarias.geojson",
+    "default": false,
+    "note": "Cópia histórica do pacote de origem; cobertura e atualização não verificadas nesta versão.",
+    "license": "Consultar licença ou termos da instituição responsável",
+    "description": "Localização das instalações portuárias inventariadas.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "hidrovia_paraguai_ven_antaq",
+    "group": "Logística",
+    "name": "Vias navegadas — ANTAQ",
+    "color": "#548bab",
+    "count": 36,
+    "source": "ANTAQ. Vias Interiores Economicamente Navegadas, VEN 2022, com recorte espacial de Mato Grosso do Sul. Deve ser distinguida do projeto de concessão de 600 km da Hidrovia do Rio Paraguai.",
+    "url": "https://www.gov.br/antaq/pt-br/central-de-conteudos/informacoes-geograficas",
+    "date": "2026-08-10",
+    "file": "data/hidrovia_paraguai_ven_antaq.geojson",
+    "default": false,
+    "note": "Cópia histórica do pacote de origem; cobertura e atualização não verificadas nesta versão.",
+    "license": "Conteúdo ANTAQ sob CC BY-ND 3.0 conforme portal; preservar atribuição e integridade da fonte.",
+    "symbology": {
+      "field": "tipo",
+      "title": "Classes — tipo",
+      "classes": [
+        {
+          "value": "Canal",
+          "label": "Canal",
+          "color": "#de6d6d",
+          "provisional": true
+        },
+        {
+          "value": "Eclusa",
+          "label": "Eclusa",
+          "color": "#6d8ede",
+          "provisional": true
+        },
+        {
+          "value": "Rio",
+          "label": "Rio",
+          "color": "#afde6d",
+          "provisional": true
+        }
+      ],
+      "note": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+      "source": "https://www.gov.br/antaq/pt-br/central-de-conteudos/informacoes-geograficas",
+      "fillOpacity": 0.9
+    },
+    "description": "Trechos navegados da rede hidroviária; não indica condições atuais.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "escolas",
+    "group": "Serviços",
+    "name": "Escolas — Censo 2025",
+    "color": "#746d9b",
+    "count": 1761,
+    "source": "INEP Censo Escolar 2025",
+    "url": "https://download.inep.gov.br/dados_abertos/microdados_censo_escolar_2025_.zip",
+    "date": "2026-08-10",
+    "file": "data/escolas.geojson",
+    "default": false,
+    "note": "Cobertura posicional documentada de 89,6%; não representa todas as escolas.",
+    "license": "Consultar licença ou termos da instituição responsável",
+    "symbology": {
+      "field": "TP_LOCALIZACAO",
+      "title": "Classes — TP_LOCALIZACAO",
+      "classes": [
+        {
+          "value": "1",
+          "label": "Urbana",
+          "color": "#de6d6d",
+          "provisional": true
+        },
+        {
+          "value": "2",
+          "label": "Rural",
+          "color": "#6d8ede",
+          "provisional": true
+        }
+      ],
+      "note": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+      "source": "https://download.inep.gov.br/dados_abertos/microdados_censo_escolar_2025_.zip",
+      "fillOpacity": 0.9
+    },
+    "description": "Estabelecimentos escolares georreferenciados do Censo Escolar 2025.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "pib_municipal_2021",
+    "group": "Economia",
+    "name": "PIB municipal 2023",
+    "color": "#468375",
+    "count": 79,
+    "source": "IBGE — Produto Interno Bruto dos Municípios 2022–2023; snapshot municipal materializado no atlas de referência.",
+    "url": "https://www.ibge.gov.br/estatisticas/economicas/contas-nacionais/9088-produto-interno-bruto-dos-municipios.html",
+    "date": "2026-08-10",
+    "file": "data/pib_municipal_2021.geojson",
+    "default": false,
+    "note": "Indicador municipal, não desagregar por hexágono.",
+    "license": "Consultar termos do IBGE",
+    "symbology": {
+      "field": "classe_visual",
+      "title": "Classes — classe_visual",
+      "classes": [
+        {
+          "value": "1",
+          "label": "≤ 449930.0",
+          "color": "#edf8e9",
+          "provisional": false
+        },
+        {
+          "value": "2",
+          "label": "449930.0 < valor ≤ 782435.0",
+          "color": "#bae4b3",
+          "provisional": false
+        },
+        {
+          "value": "3",
+          "label": "782435.0 < valor ≤ 1348544.0",
+          "color": "#74c476",
+          "provisional": false
+        },
+        {
+          "value": "4",
+          "label": "1348544.0 < valor ≤ 2592615.0",
+          "color": "#31a354",
+          "provisional": false
+        },
+        {
+          "value": "5",
+          "label": "> 2592615.0",
+          "color": "#006d2c",
+          "provisional": false
+        }
+      ],
+      "note": "Faixas de visualização IVY CAR (quantis da base municipal, sem desagregação territorial). Não são classes oficiais.",
+      "source": "https://www.ibge.gov.br/estatisticas/economicas/contas-nacionais/9088-produto-interno-bruto-dos-municipios.html",
+      "fillOpacity": 0.9
+    },
+    "description": "PIB agregado municipal, não distribuição dentro do município.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "pib_per_capita_2021",
+    "group": "Economia",
+    "name": "PIB per capita 2023",
+    "color": "#518b8a",
+    "count": 79,
+    "source": "IBGE — Produto Interno Bruto dos Municípios 2023 e população municipal de referência TCU 2023; reprodução local documentada pelo atlas de referência.",
+    "url": "https://www.ibge.gov.br/estatisticas/economicas/contas-nacionais/9088-produto-interno-bruto-dos-municipios.html",
+    "date": "2026-09-14",
+    "file": "data/pib_per_capita_2021.geojson",
+    "default": false,
+    "note": "Valor reproduzido; escala municipal.",
+    "license": "Consultar termos do IBGE",
+    "symbology": {
+      "field": "classe_visual",
+      "title": "Classes — classe_visual",
+      "classes": [
+        {
+          "value": "1",
+          "label": "≤ 44444.44",
+          "color": "#edf8e9",
+          "provisional": false
+        },
+        {
+          "value": "2",
+          "label": "44444.44 < valor ≤ 59412.14",
+          "color": "#bae4b3",
+          "provisional": false
+        },
+        {
+          "value": "3",
+          "label": "59412.14 < valor ≤ 76969.83",
+          "color": "#74c476",
+          "provisional": false
+        },
+        {
+          "value": "4",
+          "label": "76969.83 < valor ≤ 101963.01",
+          "color": "#31a354",
+          "provisional": false
+        },
+        {
+          "value": "5",
+          "label": "> 101963.01",
+          "color": "#006d2c",
+          "provisional": false
+        }
+      ],
+      "note": "Faixas de visualização IVY CAR (quantis da base municipal, sem desagregação territorial). Não são classes oficiais.",
+      "source": "https://www.ibge.gov.br/estatisticas/economicas/contas-nacionais/9088-produto-interno-bruto-dos-municipios.html",
+      "fillOpacity": 0.9
+    },
+    "description": "PIB per capita municipal, não renda individual.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "populacao_censo_2022_ms",
+    "group": "Economia",
+    "name": "População municipal 2022",
+    "color": "#799f65",
+    "count": 79,
+    "source": "IBGE, Censo Demográfico 2022. População residente por município.",
+    "url": "https://sidra.ibge.gov.br/",
+    "date": "2026-08-10",
+    "file": "data/populacao_censo_2022_ms.geojson",
+    "default": false,
+    "note": "Indicador municipal, não desagregar por hexágono.",
+    "license": "Consultar termos do IBGE",
+    "symbology": {
+      "field": "classe_visual",
+      "title": "Classes — classe_visual",
+      "classes": [
+        {
+          "value": "1",
+          "label": "≤ 7027.0",
+          "color": "#edf8e9",
+          "provisional": false
+        },
+        {
+          "value": "2",
+          "label": "7027.0 < valor ≤ 11100.0",
+          "color": "#bae4b3",
+          "provisional": false
+        },
+        {
+          "value": "3",
+          "label": "11100.0 < valor ≤ 20609.0",
+          "color": "#74c476",
+          "provisional": false
+        },
+        {
+          "value": "4",
+          "label": "20609.0 < valor ≤ 30612.0",
+          "color": "#31a354",
+          "provisional": false
+        },
+        {
+          "value": "5",
+          "label": "> 30612.0",
+          "color": "#006d2c",
+          "provisional": false
+        }
+      ],
+      "note": "Faixas de visualização IVY CAR (quantis da base municipal, sem desagregação territorial). Não são classes oficiais.",
+      "source": "https://sidra.ibge.gov.br/",
+      "fillOpacity": 0.9
+    },
+    "description": "População residente total por município no Censo 2022.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "rotas_culturais_propostas",
+    "group": "Itinerários",
+    "name": "Rotas rodoviárias — seleção individual",
+    "color": "#b96115",
+    "count": 32,
+    "source": "Projeto de pesquisa científica. Fontes específicas por registro. A seleção e a geometria comparativa são autorais, revisáveis e não aprovadas pelo PRICI",
+    "url": "https://github.com/cbuson/atlas-interativo-ms",
+    "date": "Rede histórica (pacote 14/09/2026); reconstrução 28/11/2026",
+    "file": "data/rotas_culturais_propostas.geojson",
+    "default": false,
+    "note": "31 percursos de estudo calculados sobre a rede viária local e Rota Bioceânica preservada. Uma rota por vez. Caminho para os Ervais pendente. Não são itinerários homologados nem orientação de navegação.",
+    "license": "CC BY 4.0 para a composição, atributos e geometria autorais; bases documentais mantêm seus termos originais",
+    "description": "Percursos terrestres de estudo; catálogo rodoviário selecionável individualmente.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "mapa_qualidade_agua_ana",
+    "group": "Água",
+    "name": "Estações de qualidade da água",
+    "color": "#307da2",
+    "count": 86,
+    "source": "ANA/SNIRH — Estações de Qualidade de Água, serviço oficial de dados abertos",
+    "url": "https://www.gov.br/ana/pt-br/assuntos/monitoramento-e-eventos-criticos/qualidade-da-agua",
+    "date": "2026-08-10",
+    "file": "data/mapa_qualidade_agua_ana.geojson",
+    "default": false,
+    "note": "Localização de estações; não representa resultados de qualidade.",
+    "license": "Consultar licença ou termos da instituição responsável",
+    "description": "Estações cadastradas de monitoramento; não indica qualidade atual da água.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "mapa_hidrogeologico_ms",
+    "group": "Água",
+    "name": "Unidades hidroestratigráficas — SGB 2024",
+    "color": "#527f9a",
+    "count": 444,
+    "source": "SGB — pacote SIG do Mapa Hidrogeológico de MS",
+    "url": "https://rigeo.sgb.gov.br/items/72faa1af-56fa-45cd-92d9-d53f2db27ee7",
+    "date": "2024",
+    "file": "data/mapa_hidrogeologico_ms.geojson",
+    "default": false,
+    "note": "Cópia web de PIH MS. 444 feições na origem, 0 excluídas, 61 interceptadas pelo limite IBGE 2025. Geometria simplificada para visualização. Consultar documentação técnica da fonte. O mapa original contém 16 unidades; as classes de estilo agrupam tipos hidrogeológicos.",
+    "license": "Dados institucionais: condições da fonte original. Redistribuição pendente de auditoria. PIH MS: Carlos Busón Buesa e Sandra Garcia Gabas; conteúdo original CC BY-NC-SA 4.0.",
+    "symbology": {
+      "field": "CLS_STYLE",
+      "title": "Classes — CLS_STYLE",
+      "classes": [
+        {
+          "value": "(3) Gr",
+          "label": "(3) Gr — granular",
+          "color": "#add0f7",
+          "provisional": false
+        },
+        {
+          "value": "(4) Fr",
+          "label": "(4) Fr — fraturada",
+          "color": "#98e655",
+          "provisional": false
+        },
+        {
+          "value": "(4) Gr",
+          "label": "(4) Gr — granular",
+          "color": "#c3e5f7",
+          "provisional": false
+        },
+        {
+          "value": "(4) K",
+          "label": "(4) K — cárstica",
+          "color": "#d9d9d9",
+          "provisional": false,
+          "pattern": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEUAAABQCAYAAABPlrgBAAAACXBIWXMAABJ0AAASdAHeZh94AAABBUlEQVR4nO3awQnCUBBF0USswF5swhpTh03Yiy3oWrwbgx/y4ZwCZvFgHrOYddu218KH8+V2HTL4eX8ss84+DZk8OaEEoYRV0X77qWhnLM89c61PEEoQSlC0wUUbs61PEEoQSlC0wUUbrE8QShBKULTBRRuzrU8QShBKULThEBftyOLcM9/6BKEEoQRFG1y0Mdv6BKEEoQRFG1y0wfoEoQShBEUbXLQx2/oEoQShBEUbDnHRjpzt6+BPhBKEEhRtcNHGbOsThBKEEhRtcNEG6xOEEoQSFG1w0cZs6xOEEoQSFG04xEXr62ACQglCCYo2uGhjtvUJQglCCYo2uGiD9QlCCUIJbzZmwmmEB9bIAAAAAElFTkSuQmCC"
+        },
+        {
+          "value": "(5) Fr",
+          "label": "(5) Fr — fraturada",
+          "color": "#e0ffab",
+          "provisional": false
+        },
+        {
+          "value": "(5) Gr",
+          "label": "(5) Gr — granular",
+          "color": "#e0f4ff",
+          "provisional": false
+        },
+        {
+          "value": "(6) Fr",
+          "label": "(6) Fr — fraturada",
+          "color": "#a87000",
+          "provisional": false
+        },
+        {
+          "value": "(6) Gr",
+          "label": "(6) Gr — granular",
+          "color": "#a87000",
+          "provisional": false
+        }
+      ],
+      "note": "Cores e padrão de imagem extraídos do projeto QGIS oficial do SGB, renderer conservado em PIH MS.",
+      "source": "https://rigeo.sgb.gov.br/items/72faa1af-56fa-45cd-92d9-d53f2db27ee7",
+      "fillOpacity": 1
+    },
+    "description": "Unidades aflorantes e subjacentes, segundo o mapa hidrogeológico estadual. Referência regional, não comprova disponibilidade em imóvel.",
+    "scale": "1:1.000.000"
+  },
+  {
+    "id": "mapa_vegetacao_original_radam",
+    "group": "Ambiente",
+    "name": "Vegetação original — RADAM",
+    "color": "#66834e",
+    "count": 7190,
+    "source": "PIN MS e IBGE. Mapeamento estadual de vegetação RADAM",
+    "url": "https://bdiaweb.ibge.gov.br/",
+    "date": "2026-08-10",
+    "file": "data/mapa_vegetacao_original_radam.geojson",
+    "default": false,
+    "note": "Cartografia histórica de referência; não equivale à cobertura atual nem à vegetação declarada no CAR.",
+    "license": "Consultar licença ou termos da instituição responsável",
+    "symbology": {
+      "field": "legenda",
+      "title": "Classes — legenda",
+      "classes": [
+        {
+          "value": "1Cb - Floresta Estacional Decidual das Terras Baixas",
+          "label": "1Cb - Floresta Estacional Decidual das Terras Baixas",
+          "color": "#de6d6d",
+          "provisional": true
+        },
+        {
+          "value": "1Cbe - Floresta Estacional Decidual das Terras Baixas com dossel emergente",
+          "label": "1Cbe - Floresta Estacional Decidual das Terras Baixas com dossel emergente",
+          "color": "#6d8ede",
+          "provisional": true
+        },
+        {
+          "value": "1Cs - Floresta Estacional Decidual Submontana",
+          "label": "1Cs - Floresta Estacional Decidual Submontana",
+          "color": "#afde6d",
+          "provisional": true
+        },
+        {
+          "value": "1Cse - Floresta Estacional Decidual Submontana com dossel emergente",
+          "label": "1Cse - Floresta Estacional Decidual Submontana com dossel emergente",
+          "color": "#b85aac",
+          "provisional": true
+        },
+        {
+          "value": "1Fa - Floresta Estacional Semidecidual Aluvial",
+          "label": "1Fa - Floresta Estacional Semidecidual Aluvial",
+          "color": "#5ab8a8",
+          "provisional": true
+        },
+        {
+          "value": "1Fae - Floresta Estacional Semidecidual Aluvial com dossel emergente",
+          "label": "1Fae - Floresta Estacional Semidecidual Aluvial com dossel emergente",
+          "color": "#b88d5a",
+          "provisional": true
+        },
+        {
+          "value": "1Fb - Floresta Estacional Semidecidual das Terras Baixas",
+          "label": "1Fb - Floresta Estacional Semidecidual das Terras Baixas",
+          "color": "#9979f7",
+          "provisional": true
+        },
+        {
+          "value": "1Fm - Floresta Estacional Semidecidual Montana",
+          "label": "1Fm - Floresta Estacional Semidecidual Montana",
+          "color": "#4df745",
+          "provisional": true
+        },
+        {
+          "value": "1Fs - Floresta Estacional Semidecidual Submontana",
+          "label": "1Fs - Floresta Estacional Semidecidual Submontana",
+          "color": "#f74581",
+          "provisional": true
+        },
+        {
+          "value": "1Pahs - Formação Pioneira com influência fluvial e/ou lacustre herbácea sem palmeiras",
+          "label": "1Pahs - Formação Pioneira com influência fluvial e/ou lacustre herbácea sem palmeiras",
+          "color": "#3ea2de",
+          "provisional": true
+        },
+        {
+          "value": "1Pap - Formação Pioneira com influência fluvial e/ou lacustre palmeiral",
+          "label": "1Pap - Formação Pioneira com influência fluvial e/ou lacustre palmeiral",
+          "color": "#d1de3e",
+          "provisional": true
+        },
+        {
+          "value": "1Saf - Savana Arborizada com floresta-de-galeria",
+          "label": "1Saf - Savana Arborizada com floresta-de-galeria",
+          "color": "#bc3ede",
+          "provisional": true
+        },
+        {
+          "value": "1Sas - Savana Arborizada sem floresta-de-galeria",
+          "label": "1Sas - Savana Arborizada sem floresta-de-galeria",
+          "color": "#33b875",
+          "provisional": true
+        },
+        {
+          "value": "1Sd - Savana Florestada",
+          "label": "1Sd - Savana Florestada",
+          "color": "#b84f33",
+          "provisional": true
+        },
+        {
+          "value": "1Sgf - Savana Gramíneo-Lenhosa com floresta-de-galeria",
+          "label": "1Sgf - Savana Gramíneo-Lenhosa com floresta-de-galeria",
+          "color": "#1c29b8",
+          "provisional": true
+        },
+        {
+          "value": "1Sgs - Savana Gramíneo-Lenhosa sem floresta-de-galeria",
+          "label": "1Sgs - Savana Gramíneo-Lenhosa sem floresta-de-galeria",
+          "color": "#74f725",
+          "provisional": true
+        },
+        {
+          "value": "1Spf - Savana Parque com floresta-de-galeria",
+          "label": "1Spf - Savana Parque com floresta-de-galeria",
+          "color": "#f725b2",
+          "provisional": true
+        },
+        {
+          "value": "1Sps - Savana Parque sem floresta-de-galeria",
+          "label": "1Sps - Savana Parque sem floresta-de-galeria",
+          "color": "#25eff7",
+          "provisional": true
+        },
+        {
+          "value": "1Tas - Savana-Estépica Arborizada sem palmeiras e sem floresta-de-galeria",
+          "label": "1Tas - Savana-Estépica Arborizada sem palmeiras e sem floresta-de-galeria",
+          "color": "#deae21",
+          "provisional": true
+        },
+        {
+          "value": "1Td - Savana-Estépica Florestada",
+          "label": "1Td - Savana-Estépica Florestada",
+          "color": "#7721de",
+          "provisional": true
+        },
+        {
+          "value": "1Tgf - Savana-Estépica Gramíneo-Lenhosa com floresta-de-galeria",
+          "label": "1Tgf - Savana-Estépica Gramíneo-Lenhosa com floresta-de-galeria",
+          "color": "#21de40",
+          "provisional": true
+        },
+        {
+          "value": "1Tgs - Savana-Estépica Gramíneo-Lenhosa sem palmeiras e sem floresta-de-galeria",
+          "label": "1Tgs - Savana-Estépica Gramíneo-Lenhosa sem palmeiras e sem floresta-de-galeria",
+          "color": "#b85a66",
+          "provisional": true
+        },
+        {
+          "value": "1Tpf - Savana-Estépica Parque com floresta-de-galeria",
+          "label": "1Tpf - Savana-Estépica Parque com floresta-de-galeria",
+          "color": "#5a81b8",
+          "provisional": true
+        },
+        {
+          "value": "1Tps - Savana-Estépica Parque sem palmeiras e sem floresta-de-galeria",
+          "label": "1Tps - Savana-Estépica Parque sem palmeiras e sem floresta-de-galeria",
+          "color": "#9db85a",
+          "provisional": true
+        },
+        {
+          "value": "2Cb - Floresta Estacional Decidual das Terras Baixas",
+          "label": "2Cb - Floresta Estacional Decidual das Terras Baixas",
+          "color": "#f779f7",
+          "provisional": true
+        },
+        {
+          "value": "2Cs - Floresta Estacional Decidual Submontana",
+          "label": "2Cs - Floresta Estacional Decidual Submontana",
+          "color": "#79f7d2",
+          "provisional": true
+        },
+        {
+          "value": "2Fa - Floresta Estacional Semidecidual Aluvial",
+          "label": "2Fa - Floresta Estacional Semidecidual Aluvial",
+          "color": "#f7ad79",
+          "provisional": true
+        },
+        {
+          "value": "2Fae - Floresta Estacional Semidecidual Aluvial com dossel emergente",
+          "label": "2Fae - Floresta Estacional Semidecidual Aluvial com dossel emergente",
+          "color": "#7a6dde",
+          "provisional": true
+        },
+        {
+          "value": "2Fb - Floresta Estacional Semidecidual das Terras Baixas",
+          "label": "2Fb - Floresta Estacional Semidecidual das Terras Baixas",
+          "color": "#59de3e",
+          "provisional": true
+        },
+        {
+          "value": "2Fs - Floresta Estacional Semidecidual Submontana",
+          "label": "2Fs - Floresta Estacional Semidecidual Submontana",
+          "color": "#de3e88",
+          "provisional": true
+        },
+        {
+          "value": "2Paas - Formação Pioneira com influência fluvial e/ou lacustre arbustiva sem palmeiras",
+          "label": "2Paas - Formação Pioneira com influência fluvial e/ou lacustre arbustiva sem palmeiras",
+          "color": "#3397b8",
+          "provisional": true
+        },
+        {
+          "value": "2Pahs - Formação Pioneira com influência fluvial e/ou lacustre herbácea sem palmeiras",
+          "label": "2Pahs - Formação Pioneira com influência fluvial e/ou lacustre herbácea sem palmeiras",
+          "color": "#b8b233",
+          "provisional": true
+        },
+        {
+          "value": "2STt - Contato Savana/Savana-Estépica - Ecótono",
+          "label": "2STt - Contato Savana/Savana-Estépica - Ecótono",
+          "color": "#8b33b8",
+          "provisional": true
+        },
+        {
+          "value": "2Saf - Savana Arborizada com floresta-de-galeria",
+          "label": "2Saf - Savana Arborizada com floresta-de-galeria",
+          "color": "#45f787",
+          "provisional": true
+        },
+        {
+          "value": "2Sas - Savana Arborizada sem floresta-de-galeria",
+          "label": "2Sas - Savana Arborizada sem floresta-de-galeria",
+          "color": "#f75345",
+          "provisional": true
+        },
+        {
+          "value": "2Sd - Savana Florestada",
+          "label": "2Sd - Savana Florestada",
+          "color": "#2552f7",
+          "provisional": true
+        },
+        {
+          "value": "2Sgs - Savana Gramíneo-Lenhosa sem floresta-de-galeria",
+          "label": "2Sgs - Savana Gramíneo-Lenhosa sem floresta-de-galeria",
+          "color": "#80de21",
+          "provisional": true
+        },
+        {
+          "value": "2Sps - Savana Parque sem floresta-de-galeria",
+          "label": "2Sps - Savana Parque sem floresta-de-galeria",
+          "color": "#de21b7",
+          "provisional": true
+        },
+        {
+          "value": "2Tas - Savana-Estépica Arborizada sem palmeiras e sem floresta-de-galeria",
+          "label": "2Tas - Savana-Estépica Arborizada sem palmeiras e sem floresta-de-galeria",
+          "color": "#21decd",
+          "provisional": true
+        },
+        {
+          "value": "2Td - Savana-Estépica Florestada",
+          "label": "2Td - Savana-Estépica Florestada",
+          "color": "#b87c1c",
+          "provisional": true
+        },
+        {
+          "value": "2Tgf - Savana-Estépica Gramíneo-Lenhosa com floresta-de-galeria",
+          "label": "2Tgf - Savana-Estépica Gramíneo-Lenhosa com floresta-de-galeria",
+          "color": "#4f1cb8",
+          "provisional": true
+        },
+        {
+          "value": "2Tps - Savana-Estépica Parque sem palmeiras e sem floresta-de-galeria",
+          "label": "2Tps - Savana-Estépica Parque sem palmeiras e sem floresta-de-galeria",
+          "color": "#1cb821",
+          "provisional": true
+        },
+        {
+          "value": "3Acc - Agricultura com Culturas Cíclicas",
+          "label": "3Acc - Agricultura com Culturas Cíclicas",
+          "color": "#f77999",
+          "provisional": true
+        },
+        {
+          "value": "3Ag - Agropecuária",
+          "label": "3Ag - Agropecuária",
+          "color": "#79bef7",
+          "provisional": true
+        },
+        {
+          "value": "3Ap - Pecuária (pastagens)",
+          "label": "3Ap - Pecuária (pastagens)",
+          "color": "#e3f779",
+          "provisional": true
+        },
+        {
+          "value": "3Iu - Influência urbana",
+          "label": "3Iu - Influência urbana",
+          "color": "#cf6dde",
+          "provisional": true
+        },
+        {
+          "value": "3Re - Florestamento/Reflorestamento com Eucaliptos",
+          "label": "3Re - Florestamento/Reflorestamento com Eucaliptos",
+          "color": "#6ddeae",
+          "provisional": true
+        },
+        {
+          "value": "3Rp - Florestamento/Reflorestamento com Pinus",
+          "label": "3Rp - Florestamento/Reflorestamento com Pinus",
+          "color": "#de8d6d",
+          "provisional": true
+        },
+        {
+          "value": "3Vss - Vegetação Secundária sem palmeiras",
+          "label": "3Vss - Vegetação Secundária sem palmeiras",
+          "color": "#5a5bb8",
+          "provisional": true
+        },
+        {
+          "value": "4Acc - Agricultura com Culturas Cíclicas",
+          "label": "4Acc - Agricultura com Culturas Cíclicas",
+          "color": "#5bb833",
+          "provisional": true
+        },
+        {
+          "value": "4Ag - Agropecuária",
+          "label": "4Ag - Agropecuária",
+          "color": "#b83381",
+          "provisional": true
+        },
+        {
+          "value": "4Ap - Pecuária (pastagens)",
+          "label": "4Ap - Pecuária (pastagens)",
+          "color": "#45e2f7",
+          "provisional": true
+        },
+        {
+          "value": "4Iu - Influência urbana",
+          "label": "4Iu - Influência urbana",
+          "color": "#f7d845",
+          "provisional": true
+        },
+        {
+          "value": "4Re - Florestamento/Reflorestamento com Eucaliptos",
+          "label": "4Re - Florestamento/Reflorestamento com Eucaliptos",
+          "color": "#a545f7",
+          "provisional": true
+        },
+        {
+          "value": "4Vss - Vegetação Secundária sem palmeiras",
+          "label": "4Vss - Vegetação Secundária sem palmeiras",
+          "color": "#3ede65",
+          "provisional": true
+        },
+        {
+          "value": "5Corpo d'água continental",
+          "label": "5Corpo d'água continental",
+          "color": "#de3e46",
+          "provisional": true
+        }
+      ],
+      "note": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas). Execute ATUALIZAR_SIMBOLOGIA.bat para obter o renderer oficial, quando disponível e compatível.",
+      "source": "https://bdiaweb.ibge.gov.br/",
+      "fillOpacity": 0.9
+    },
+    "description": "Vegetação original mapeada pelo RADAM; não representa cobertura atual.",
+    "rendererEndpoint": "https://www.pinms.ms.gov.br/arcgis/rest/services/SGI/Vegetacao_RADAM_MS/MapServer/0?f=json",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "mapa_geologico_ms",
+    "group": "Meio físico",
+    "name": "Geologia — unidades litoestratigráficas SGB 2006",
+    "color": "#527f9a",
+    "count": 863,
+    "source": "SGB — litoestratigrafia estadual, mapa geológico 2006",
+    "url": "https://geoportal.sgb.gov.br/server/rest/services/geologia/litoestratigrafia_estados/MapServer/7",
+    "date": "2006; renderer 12/08/2026",
+    "file": "data/mapa_geologico_ms.geojson",
+    "default": false,
+    "note": "Cópia web de PIH MS. 870 feições na origem, 7 excluídas, 89 interceptadas pelo limite IBGE 2025. Geometria simplificada para visualização. Consultar documentação técnica da fonte.",
+    "license": "Dados institucionais: condições da fonte original. Redistribuição pendente de auditoria. PIH MS: Carlos Busón Buesa e Sandra Garcia Gabas; conteúdo original CC BY-NC-SA 4.0.",
+    "symbology": {
+      "field": "ID_UNIDADE_ESTRATIGRAFICA",
+      "title": "Classes — ID_UNIDADE_ESTRATIGRAFICA",
+      "classes": [
+        {
+          "value": "1000",
+          "label": "NPu — Formação Urucum",
+          "color": "#736869",
+          "provisional": false
+        },
+        {
+          "value": "101",
+          "label": "ENch — Formação Cachoeirinha",
+          "color": "#fbeac9",
+          "provisional": false
+        },
+        {
+          "value": "1016",
+          "label": "O3S1rv — Grupo Rio Ivaí",
+          "color": "#c6c1fd",
+          "provisional": false
+        },
+        {
+          "value": "1024",
+          "label": "P1p — Formação Palermo",
+          "color": "#d6e0e6",
+          "provisional": false
+        },
+        {
+          "value": "1062",
+          "label": "PP3_alfa_sb — Suíte Serra da Bocaina",
+          "color": "#ffd37f",
+          "provisional": false
+        },
+        {
+          "value": "1064",
+          "label": "PP3_gamma_al — Corpo Granito Alumiador",
+          "color": "#fd5050",
+          "provisional": false
+        },
+        {
+          "value": "129",
+          "label": "NP3_gamma_4t — Corpo Granito Taboco",
+          "color": "#fa3d53",
+          "provisional": false
+        },
+        {
+          "value": "1455",
+          "label": "PP4at — Formação Alto Tererê",
+          "color": "#9d8673",
+          "provisional": false
+        },
+        {
+          "value": "1465",
+          "label": "PP3ap — Complexo Rio Apa",
+          "color": "#f0cbe6",
+          "provisional": false
+        },
+        {
+          "value": "1503",
+          "label": "Q1p1 — Fácies Pantanal, terraços aluvionares",
+          "color": "#fdfb90",
+          "provisional": false
+        },
+        {
+          "value": "1504",
+          "label": "Q1p2 — Fácies Pantanal, depósitos aluvionares",
+          "color": "#fdf1be",
+          "provisional": false
+        },
+        {
+          "value": "1505",
+          "label": "Q1pc — Fácies Pantanal, depósitos coluvionares",
+          "color": "#f2fd9a",
+          "provisional": false
+        },
+        {
+          "value": "1507",
+          "label": "Q2a — Depósitos aluvionares",
+          "color": "#fefac2",
+          "provisional": false
+        },
+        {
+          "value": "1515",
+          "label": "Q2x — Formação Xaraiés",
+          "color": "#97e4f9",
+          "provisional": false
+        },
+        {
+          "value": "1554",
+          "label": "Sc — Formação Coimbra",
+          "color": "#feac00",
+          "provisional": false
+        },
+        {
+          "value": "1559",
+          "label": "PP4_delta_mt — Corpo Gabro Morro do Triunfo",
+          "color": "#02bb30",
+          "provisional": false
+        },
+        {
+          "value": "182",
+          "label": "C2P1a — Formação Aquidauana",
+          "color": "#92b9b2",
+          "provisional": false
+        },
+        {
+          "value": "200",
+          "label": "D1f — Formação Furnas",
+          "color": "#dd9100",
+          "provisional": false
+        },
+        {
+          "value": "2050",
+          "label": "K2c — Grupo Caiuá",
+          "color": "#c6da9b",
+          "provisional": false
+        },
+        {
+          "value": "206",
+          "label": "Dpg — Formação Ponta Grossa",
+          "color": "#e6b460",
+          "provisional": false
+        },
+        {
+          "value": "221",
+          "label": "ENdl — Coberturas detrito-lateríticas com concreções ferruginosas",
+          "color": "#fecf19",
+          "provisional": false
+        },
+        {
+          "value": "2212",
+          "label": "T3_lambda_fm — Corpo Feixe dos Morros",
+          "color": "#57c7b4",
+          "provisional": false
+        },
+        {
+          "value": "243",
+          "label": "K1bt — Formação Botucatu",
+          "color": "#90cadf",
+          "provisional": false
+        },
+        {
+          "value": "2655",
+          "label": "NP3_gamma_4n — Corpo Granito Rio Negro",
+          "color": "#ff0101",
+          "provisional": false
+        },
+        {
+          "value": "2657",
+          "label": "NP3_gamma_4c — Corpo Granito Coxim",
+          "color": "#ff0000",
+          "provisional": false
+        },
+        {
+          "value": "270",
+          "label": "K1sg — Grupo Serra Geral",
+          "color": "#46cb83",
+          "provisional": false
+        },
+        {
+          "value": "3340",
+          "label": "NP3tbc — Litofácies Tamengo, brecha carbonática",
+          "color": "#1cdbf8",
+          "provisional": false
+        },
+        {
+          "value": "3341",
+          "label": "NP3bod — Fácies Bocaina, dolomito silicoso",
+          "color": "#bfd2e1",
+          "provisional": false
+        },
+        {
+          "value": "3342",
+          "label": "NP3boc — Fácies Bocaina, calcário oolítico",
+          "color": "#b6d9d6",
+          "provisional": false
+        },
+        {
+          "value": "3343",
+          "label": "NP3ced — Fácies Cerradinho, calcário dolomítico",
+          "color": "#57bcc7",
+          "provisional": false
+        },
+        {
+          "value": "3344",
+          "label": "NP3cec — Fácies Cerradinho, calcário calcítico",
+          "color": "#75d7d7",
+          "provisional": false
+        },
+        {
+          "value": "3345",
+          "label": "NPczba — Membro Banda Alta",
+          "color": "#a18e8c",
+          "provisional": false
+        },
+        {
+          "value": "3346",
+          "label": "NPczcp — Membro Córrego das Pedras",
+          "color": "#6e5252",
+          "provisional": false
+        },
+        {
+          "value": "3347",
+          "label": "NPug — Litofácies Urucum, metagrauvaca",
+          "color": "#8f8f8f",
+          "provisional": false
+        },
+        {
+          "value": "3348",
+          "label": "NPcumm — Litofácies Cuiabá, mármore",
+          "color": "#958ea9",
+          "provisional": false
+        },
+        {
+          "value": "3349",
+          "label": "NPcuxt — Litofácies Cuiabá, xisto",
+          "color": "#c2958b",
+          "provisional": false
+        },
+        {
+          "value": "3350",
+          "label": "NPcuxtqt — Litofácies Cuiabá, xisto e quartzito",
+          "color": "#ca8664",
+          "provisional": false
+        },
+        {
+          "value": "3351",
+          "label": "NPcufl — Litofácies Cuiabá, filito",
+          "color": "#92643f",
+          "provisional": false
+        },
+        {
+          "value": "3352",
+          "label": "NPcuflqt — Litofácies Cuiabá, filito e metagrauvaca",
+          "color": "#cf9e75",
+          "provisional": false
+        },
+        {
+          "value": "3353",
+          "label": "NPcuqt — Litofácies Cuiabá, quartzito",
+          "color": "#b392a8",
+          "provisional": false
+        },
+        {
+          "value": "3355",
+          "label": "NPcuqtgf — Litofácies Cuiabá, quartzito grafitoso",
+          "color": "#5a524b",
+          "provisional": false
+        },
+        {
+          "value": "3356",
+          "label": "NPcugqt — Litofácies Cuiabá, metagrauvaca",
+          "color": "#a4907f",
+          "provisional": false
+        },
+        {
+          "value": "3357",
+          "label": "NPcucg — Litofácies Cuiabá, quartzito conglomerático",
+          "color": "#d2744c",
+          "provisional": false
+        },
+        {
+          "value": "3358",
+          "label": "NPrbx — Litofácies Rio Bacuri, filito e xistos",
+          "color": "#00d973",
+          "provisional": false
+        },
+        {
+          "value": "3359",
+          "label": "NPrbgx — Fácies Rio Bacuri, grafita xistos",
+          "color": "#04ff00",
+          "provisional": false
+        },
+        {
+          "value": "3360",
+          "label": "NPrbqfh — Fácies Rio Bacuri, quartzito e filito hematíticos",
+          "color": "#458a70",
+          "provisional": false
+        },
+        {
+          "value": "3361",
+          "label": "NPrbax — Fácies Rio Bacuri, anfibólio xisto",
+          "color": "#5c8000",
+          "provisional": false
+        },
+        {
+          "value": "3362",
+          "label": "MPa5 — Fácies Amolar, ortoquartzito",
+          "color": "#d9c700",
+          "provisional": false
+        },
+        {
+          "value": "3363",
+          "label": "MPa4 — Fácies Amolar, metarenito sericítico",
+          "color": "#cda300",
+          "provisional": false
+        },
+        {
+          "value": "3364",
+          "label": "MPa3 — Fácies Amolar, quartzito impuro",
+          "color": "#e18234",
+          "provisional": false
+        },
+        {
+          "value": "3365",
+          "label": "MPa2 — Fácies Amolar, quartzo-sericita xisto",
+          "color": "#9f6230",
+          "provisional": false
+        },
+        {
+          "value": "3366",
+          "label": "MPa1 — Fácies Amolar, metagrauvaca",
+          "color": "#944547",
+          "provisional": false
+        },
+        {
+          "value": "3367",
+          "label": "MPpm — Formação Córrego Palmital",
+          "color": "#ffc7ad",
+          "provisional": false
+        },
+        {
+          "value": "3368",
+          "label": "MPmd — Formação Mandioré",
+          "color": "#fdc5ab",
+          "provisional": false
+        },
+        {
+          "value": "3373",
+          "label": "PP4_delta_sa — Corpo Gabro-anortosito Serra da Alegria",
+          "color": "#4fb800",
+          "provisional": false
+        },
+        {
+          "value": "3375",
+          "label": "PP3_gamma_almgr — Fácies Microgranito Alumiador",
+          "color": "#e65c21",
+          "provisional": false
+        },
+        {
+          "value": "3377",
+          "label": "PP4atqt — Litofácies Alto Tererê, quartzito",
+          "color": "#ffff73",
+          "provisional": false
+        },
+        {
+          "value": "3378",
+          "label": "PP4atv — Litofácies Alto Tererê, metavulcânica básica",
+          "color": "#02d700",
+          "provisional": false
+        },
+        {
+          "value": "3379",
+          "label": "PP4atvaf — Litofácies Alto Tererê, anfibolito",
+          "color": "#4c7300",
+          "provisional": false
+        },
+        {
+          "value": "395",
+          "label": "K2m — Formação Marília",
+          "color": "#79d379",
+          "provisional": false
+        },
+        {
+          "value": "402",
+          "label": "K2sa — Formação Santo Anastácio",
+          "color": "#9db975",
+          "provisional": false
+        },
+        {
+          "value": "408",
+          "label": "K2vp — Formação Vale do Rio do Peixe",
+          "color": "#c8eed9",
+          "provisional": false
+        },
+        {
+          "value": "877",
+          "label": "NP3bo — Formação Bocaina",
+          "color": "#92dcd6",
+          "provisional": false
+        },
+        {
+          "value": "917",
+          "label": "NP3ce — Formação Cerradinho",
+          "color": "#4ca1ac",
+          "provisional": false
+        },
+        {
+          "value": "922",
+          "label": "NPcz — Formação Santa Cruz",
+          "color": "#b0a4b6",
+          "provisional": false
+        },
+        {
+          "value": "946",
+          "label": "NP3pu — Formação Puga",
+          "color": "#b9a210",
+          "provisional": false
+        },
+        {
+          "value": "999",
+          "label": "NP3t — Formação Tamengo",
+          "color": "#cda0c0",
+          "provisional": false
+        }
+      ],
+      "note": "Cores do renderer oficial SGB, captura 12/08/2026.",
+      "source": "https://geoportal.sgb.gov.br/server/rest/services/geologia/litoestratigrafia_estados/MapServer/7",
+      "fillOpacity": 1
+    },
+    "description": "Distribuição de unidades geológicas, litologias e idades. Escala regional.",
+    "scale": "1:1.000.000"
+  },
+  {
+    "id": "sistema_aquifero_guarani_ana",
+    "group": "Água",
+    "name": "Sistema Aquífero Guarani — recorte MS",
+    "color": "#234f87",
+    "count": 1,
+    "source": "ANA e CPRM. Sistemas aquíferos do Brasil — feições do Sistema Aquífero Guarani filtradas no serviço oficial SNIRH",
+    "url": "https://www.snirh.gov.br/arcgis/rest/services/SNIRH2016/Disponibilidade_hidrica_sistemas_aquiferos/MapServer",
+    "date": "snapshot 2026-08-10",
+    "file": "data/sistema_aquifero_guarani_ana.geojson",
+    "default": false,
+    "note": "Recorte da geometria regional; não indica disponibilidade local de água. Contorno tracejado; não representa classe de produtividade.",
+    "license": "Consultar termos de uso da ANA/SNIRH",
+    "outlineOnly": true,
+    "description": "Extensão regional do Sistema Aquífero Guarani; não implica acesso local.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "siga_ms_safras_2023_2024",
+    "group": "Produção",
+    "name": "SIGA MS 2023–2024 — captura parcial",
+    "color": "#b99145",
+    "count": 1510,
+    "source": "SEMADESC/PIN MS. SIGA MS Safras 2023–2024: soja, milho, cana, algodão, eucalipto, pastagens e outros usos produtivos. O serviço geográfico do PIN MS exige autenticação no acesso atual; o Atlas mantém o vínculo sem simular uma captura.",
+    "url": "https://www.pinms.ms.gov.br/arcgis/rest/services/SEMADESC/SIGA_MS_SAFRAS/MapServer",
+    "date": "snapshot 2026-08-10",
+    "file": "data/siga_ms_safras_2023_2024.geojson",
+    "default": false,
+    "note": "Captura histórica parcial; somente códigos SGO, MIL, ALG e PIN no arquivo. Não representa cobertura estadual completa. Hectare é atributo original, não área recortada. Serviço original descrito como exigindo autenticação.",
+    "license": "Consultar termos do PIN MS/SEMADESC",
+    "symbology": {
+      "field": "UCS",
+      "title": "Classes — UCS",
+      "classes": [
+        {
+          "value": "ALG",
+          "label": "ALG",
+          "color": "#de6d6d",
+          "provisional": true
+        },
+        {
+          "value": "MIL",
+          "label": "MIL",
+          "color": "#6d8ede",
+          "provisional": true
+        },
+        {
+          "value": "PIN",
+          "label": "PIN",
+          "color": "#afde6d",
+          "provisional": true
+        },
+        {
+          "value": "SGO",
+          "label": "SGO",
+          "color": "#b85aac",
+          "provisional": true
+        }
+      ],
+      "note": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+      "source": "https://www.pinms.ms.gov.br/arcgis/rest/services/SEMADESC/SIGA_MS_SAFRAS/MapServer",
+      "fillOpacity": 0.9
+    },
+    "description": "Captura parcial de classes de uso produtivo da safra 2023–2024.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "unidades_saude",
+    "group": "Serviços",
+    "name": "Estabelecimentos CNES — amostra histórica",
+    "color": "#a6647d",
+    "count": 20,
+    "source": "Ministério da Saúde, DEMAS, Cadastro Nacional de Estabelecimentos de Saúde — CNES. Captura explícita da API de dados abertos com filtro de Mato Grosso do Sul e status ativo.",
+    "url": "https://apidadosabertos.saude.gov.br/static/swagger.json",
+    "date": "snapshot 2026-08-10",
+    "file": "data/unidades_saude.geojson",
+    "default": false,
+    "note": "Amostra histórica de 20 pontos no arquivo de origem, não inventário completo de MS.",
+    "license": "API DEMAS publicada como dados abertos. Ver metadados e termos da fonte primária.",
+    "symbology": {
+      "field": "codigo_tipo_unidade",
+      "title": "Classes — codigo_tipo_unidade",
+      "classes": [
+        {
+          "value": "22",
+          "label": "22",
+          "color": "#de6d6d",
+          "provisional": true
+        },
+        {
+          "value": "36",
+          "label": "36",
+          "color": "#6d8ede",
+          "provisional": true
+        },
+        {
+          "value": "39",
+          "label": "39",
+          "color": "#afde6d",
+          "provisional": true
+        },
+        {
+          "value": "4",
+          "label": "4",
+          "color": "#b85aac",
+          "provisional": true
+        },
+        {
+          "value": "40",
+          "label": "40",
+          "color": "#5ab8a8",
+          "provisional": true
+        }
+      ],
+      "note": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+      "source": "https://apidadosabertos.saude.gov.br/static/swagger.json",
+      "fillOpacity": 0.9
+    },
+    "description": "Amostra de estabelecimentos CNES, não inventário completo.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "aeroportos_aerodromos",
+    "group": "Logística",
+    "name": "Aeródromos — captura histórica",
+    "color": "#766b9c",
+    "count": 20,
+    "source": "ANAC e Infra S.A.",
+    "url": "https://geo.infrasa.gov.br/server/rest/services/Aeroportos/FeatureServer/0",
+    "date": "snapshot 2026-08-10",
+    "file": "data/aeroportos_aerodromos.geojson",
+    "default": false,
+    "note": "Captura histórica, filtrada espacialmente e por UF quando disponível; cobertura não validada.",
+    "license": "Consultar licença ou termos da instituição responsável",
+    "symbology": {
+      "field": "vhr_tipo",
+      "title": "Classes — vhr_tipo",
+      "classes": [
+        {
+          "value": "Aeroporto Público com Voos Internacionais",
+          "label": "Aeroporto Público com Voos Internacionais",
+          "color": "#de6d6d",
+          "provisional": true
+        },
+        {
+          "value": "Aeroporto Público com Voos Regulares",
+          "label": "Aeroporto Público com Voos Regulares",
+          "color": "#6d8ede",
+          "provisional": true
+        },
+        {
+          "value": "Aeródromo Concedido",
+          "label": "Aeródromo Concedido",
+          "color": "#afde6d",
+          "provisional": true
+        },
+        {
+          "value": "Aeródromo Concedido com voos Internacionais",
+          "label": "Aeródromo Concedido com voos Internacionais",
+          "color": "#b85aac",
+          "provisional": true
+        },
+        {
+          "value": "Aeródromo Público",
+          "label": "Aeródromo Público",
+          "color": "#5ab8a8",
+          "provisional": true
+        }
+      ],
+      "note": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+      "source": "https://geo.infrasa.gov.br/server/rest/services/Aeroportos/FeatureServer/0",
+      "fillOpacity": 0.9
+    },
+    "description": "Aeródromos cadastrados na base de referência.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "concessoes_rodoviarias",
+    "group": "Logística",
+    "name": "Concessões rodoviárias — recorte MS",
+    "color": "#b56946",
+    "count": 134,
+    "source": "ANTT e Infra S.A.",
+    "url": "https://geo.infrasa.gov.br/server/rest/services/Hosted/Concess%C3%B5es_Rodovi%C3%A1rias/FeatureServer/35",
+    "date": "snapshot 2026-08-10",
+    "file": "data/concessoes_rodoviarias.geojson",
+    "default": false,
+    "note": "Trechos recortados ao limite estadual; não representa inventário atualizado de concessões.",
+    "license": "Consultar licença ou termos da instituição responsável",
+    "symbology": {
+      "field": "concessionaria",
+      "title": "Classes — concessionaria",
+      "classes": [
+        {
+          "value": "CRO",
+          "label": "CRO",
+          "color": "#de6d6d",
+          "provisional": true
+        },
+        {
+          "value": "Caminhos da Celulose",
+          "label": "Caminhos da Celulose",
+          "color": "#6d8ede",
+          "provisional": true
+        },
+        {
+          "value": "MSVIA",
+          "label": "MSVIA",
+          "color": "#afde6d",
+          "provisional": true
+        },
+        {
+          "value": "Via Brasil MT-100",
+          "label": "Via Brasil MT-100",
+          "color": "#b85aac",
+          "provisional": true
+        },
+        {
+          "value": "WAY 112",
+          "label": "WAY 112",
+          "color": "#5ab8a8",
+          "provisional": true
+        },
+        {
+          "value": "WAY-306",
+          "label": "WAY-306",
+          "color": "#b88d5a",
+          "provisional": true
+        }
+      ],
+      "note": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+      "source": "https://geo.infrasa.gov.br/server/rest/services/Hosted/Concess%C3%B5es_Rodovi%C3%A1rias/FeatureServer/35",
+      "fillOpacity": 0.9
+    },
+    "description": "Trechos de concessões rodoviárias, por concessionária.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "risco_fogo_observado_ms",
+    "group": "Ambiente",
+    "name": "Risco de fogo — observação histórica",
+    "color": "#bc6f38",
+    "count": 5,
+    "source": "IMASUL/PIN MS com dados do INPE. Risco de fogo observado em serviço oficial dinâmico.",
+    "url": "https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/quei_rf_observado/MapServer",
+    "date": "snapshot 2026-08-10",
+    "file": "data/risco_fogo_observado_ms.geojson",
+    "default": false,
+    "note": "Observação histórica, não risco atual; serviço original descrito como exigindo autenticação.",
+    "license": "Consultar termos do PIN MS/IMASUL/INPE",
+    "symbology": {
+      "field": "risco_fogo",
+      "title": "Classes — risco_fogo",
+      "classes": [
+        {
+          "value": "Alto",
+          "label": "Alto",
+          "color": "#de6d6d",
+          "provisional": true
+        },
+        {
+          "value": "Baixo",
+          "label": "Baixo",
+          "color": "#6d8ede",
+          "provisional": true
+        },
+        {
+          "value": "Crítico",
+          "label": "Crítico",
+          "color": "#afde6d",
+          "provisional": true
+        },
+        {
+          "value": "Médio",
+          "label": "Médio",
+          "color": "#b85aac",
+          "provisional": true
+        },
+        {
+          "value": "Mínimo",
+          "label": "Mínimo",
+          "color": "#5ab8a8",
+          "provisional": true
+        }
+      ],
+      "note": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+      "source": "https://www.pinms.ms.gov.br/arcgis/rest/services/IMASUL/quei_rf_observado/MapServer",
+      "fillOpacity": 0.9
+    },
+    "description": "Captura histórica de risco de fogo, não risco atual.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "unidades_conservacao",
+    "group": "Ambiente",
+    "name": "Unidades federais — captura CNUC",
+    "color": "#276744",
+    "count": 5,
+    "source": "CNUC/MMA. Captura oficial por WFS do ICMBio/INDE, com recorte espacial de Mato Grosso do Sul e espelho PAMGIA como contingência.",
+    "url": "https://dados.mma.gov.br/dataset/44b6dc8a-dc82-4a84-8d95-1b0da7c85dac/resource/b1f7a269-a0b2-4a81-9ac5-108905e74a00",
+    "date": "snapshot 2026-08-10",
+    "file": "data/unidades_conservacao.geojson",
+    "default": false,
+    "note": "Captura histórica parcial; pode sobrepor o mosaico estadual. Não somar as duas fontes.",
+    "license": "Creative Commons Atribuição no recurso CNUC. Preservar atribuição, metadados e termos da fonte.",
+    "symbology": {
+      "field": "categoria_",
+      "title": "Classes — categoria_",
+      "classes": [
+        {
+          "value": "Parque Nacional",
+          "label": "Parque Nacional",
+          "color": "#de6d6d",
+          "provisional": true
+        },
+        {
+          "value": "Área de Proteção Ambiental",
+          "label": "Área de Proteção Ambiental",
+          "color": "#6d8ede",
+          "provisional": true
+        }
+      ],
+      "note": "Paleta de identificação IVY CAR (provisória; cores da fonte não verificadas).",
+      "source": "https://dados.mma.gov.br/dataset/44b6dc8a-dc82-4a84-8d95-1b0da7c85dac/resource/b1f7a269-a0b2-4a81-9ac5-108905e74a00",
+      "fillOpacity": 0.9
+    },
+    "description": "Captura parcial de unidades de conservação da fonte federal.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "postos_combustivel_anp",
+    "group": "Economia",
+    "name": "Postos autorizados — total municipal",
+    "color": "#a27e53",
+    "count": 79,
+    "source": "Agência Nacional do Petróleo, Gás Natural e Biocombustíveis — ANP. Dados cadastrais de revendedores varejistas de combustíveis automotivos em operação. A camada pública do Atlas agrega registros por município.",
+    "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/dados-cadastrais-dos-revendedores-varejistas-de-combustiveis-automotivos",
+    "date": "2026-07-28",
+    "file": "data/postos_combustivel_anp.geojson",
+    "default": false,
+    "note": "Ponto representativo da sede municipal, não localização física de postos. Síntese de julho de 2026.",
+    "license": "Consultar os termos da ANP e do portal gov.br aplicáveis ao arquivo. O Atlas preserva a atribuição e não redistribui CNPJ ou endereço individual nesta síntese.",
+    "symbology": {
+      "field": "classe_visual",
+      "title": "Classes — classe_visual",
+      "classes": [
+        {
+          "value": "1",
+          "label": "≤ 2.0",
+          "color": "#edf8e9",
+          "provisional": false
+        },
+        {
+          "value": "2",
+          "label": "2.0 < valor ≤ 3.0",
+          "color": "#bae4b3",
+          "provisional": false
+        },
+        {
+          "value": "3",
+          "label": "3.0 < valor ≤ 5.0",
+          "color": "#74c476",
+          "provisional": false
+        },
+        {
+          "value": "4",
+          "label": "5.0 < valor ≤ 9.0",
+          "color": "#31a354",
+          "provisional": false
+        },
+        {
+          "value": "5",
+          "label": "> 9.0",
+          "color": "#006d2c",
+          "provisional": false
+        }
+      ],
+      "note": "Faixas de visualização IVY CAR (quantis da base municipal, sem desagregação territorial). Não são classes oficiais.",
+      "source": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/dados-cadastrais-dos-revendedores-varejistas-de-combustiveis-automotivos",
+      "fillOpacity": 0.9
+    },
+    "description": "Número municipal agregado de postos autorizados, não localização individual.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "dominio_hidrolitologico_sgb_2024",
+    "group": "Água",
+    "name": "Domínios hidrolitológicos — SGB 2024",
+    "color": "#527f9a",
+    "count": 483,
+    "source": "SGB — pacote SIG do Mapa Hidrogeológico de MS",
+    "url": "https://rigeo.sgb.gov.br/items/72faa1af-56fa-45cd-92d9-d53f2db27ee7",
+    "date": "2024",
+    "file": "data/dominio_hidrolitologico_sgb_2024.geojson",
+    "default": false,
+    "description": "Diferencia domínios granulares, fraturados e cársticos.",
+    "note": "Cópia web de PIH MS. 483 feições na origem, 0 excluídas, 63 interceptadas pelo limite IBGE 2025. Geometria simplificada para visualização. Consultar documentação técnica da fonte.",
+    "license": "Dados institucionais: condições da fonte original. Redistribuição pendente de auditoria. PIH MS: Carlos Busón Buesa e Sandra Garcia Gabas; conteúdo original CC BY-NC-SA 4.0.",
+    "symbology": {
+      "field": "U_HL_AFL",
+      "title": "Classes — U_HL_AFL",
+      "classes": [
+        {
+          "value": "Cárstica (K)",
+          "label": "Cárstica (K)",
+          "color": "#d9d9d9",
+          "provisional": false,
+          "pattern": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEUAAABQCAYAAABPlrgBAAAACXBIWXMAABJ0AAASdAHeZh94AAABCklEQVR4nO3awQnCUBBF0cTGbEAswwbsxjJ+B1ama/FuDH5I4JwCZvFgHrOYdYzxWviwLvfLlFDG+bZcn48Zo6fPPk2ZfHBCCUIJq6L99lPRHrE8t8y1PkEoQShB0QYXbcy2PkEoQShB0QYXbbA+QShBKEHRBhdtzLY+QShBKEHRhl1ctDOLc8t86xOEEoQSFG1w0cZs6xOEEoQSFG1w0QbrE4QShBIUbXDRxmzrE4QShBIUbdjFRTtztq+DPxFKEEpQtMFFG7OtTxBKEEpQtMFFG6xPEEoQSlC0wUUbs61PEEoQSlC0YRcXra+DAxBKEEpQtMFFG7OtTxBKEEpQtMFFG6xPEEoQSngDLlTQaSOUze0AAAAASUVORK5CYII="
+        },
+        {
+          "value": "Fraturada (Fr)",
+          "label": "Fraturada (Fr)",
+          "color": "#98e655",
+          "provisional": false
+        },
+        {
+          "value": "Granular (Gr)",
+          "label": "Granular (Gr)",
+          "color": "#82adcf",
+          "provisional": false
+        }
+      ],
+      "note": "Cores e padrão extraídos do projeto QGIS oficial SGB.",
+      "source": "https://rigeo.sgb.gov.br/items/72faa1af-56fa-45cd-92d9-d53f2db27ee7",
+      "fillOpacity": 1
+    },
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "capacidade_infiltracao_sgb_2024",
+    "group": "Água",
+    "name": "Capacidade de infiltração dos solos — SGB 2024",
+    "color": "#527f9a",
+    "count": 625,
+    "source": "SGB — pacote SIG do Mapa Hidrogeológico de MS",
+    "url": "https://rigeo.sgb.gov.br/items/72faa1af-56fa-45cd-92d9-d53f2db27ee7",
+    "date": "2024",
+    "file": "data/capacidade_infiltracao_sgb_2024.geojson",
+    "default": false,
+    "description": "Classes qualitativas de infiltração associadas aos solos. Não equivalem a medições locais de recarga.",
+    "note": "Cópia web de PIH MS. 625 feições na origem, 0 excluídas, 88 interceptadas pelo limite IBGE 2025. Geometria simplificada para visualização. Consultar documentação técnica da fonte.",
+    "license": "Dados institucionais: condições da fonte original. Redistribuição pendente de auditoria. PIH MS: Carlos Busón Buesa e Sandra Garcia Gabas; conteúdo original CC BY-NC-SA 4.0.",
+    "symbology": {
+      "field": "infiltraca",
+      "title": "Classes — infiltraca",
+      "classes": [
+        {
+          "value": "Boa",
+          "label": "Boa",
+          "color": "#00ff40",
+          "provisional": true
+        },
+        {
+          "value": "Moderada",
+          "label": "Moderada",
+          "color": "#ffff00",
+          "provisional": true
+        },
+        {
+          "value": "Muito Boa",
+          "label": "Muito Boa",
+          "color": "#379bff",
+          "provisional": true
+        },
+        {
+          "value": "Muito Ruim",
+          "label": "Muito Ruim",
+          "color": "#ff0000",
+          "provisional": true
+        },
+        {
+          "value": "Ruim",
+          "label": "Ruim",
+          "color": "#ffc082",
+          "provisional": true
+        }
+      ],
+      "note": "Paleta de referência PIH MS; equivalência com a legenda oficial não verificada.",
+      "source": "https://rigeo.sgb.gov.br/items/72faa1af-56fa-45cd-92d9-d53f2db27ee7",
+      "fillOpacity": 0.9
+    },
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "geomorfologia_sgb_2024",
+    "group": "Meio físico",
+    "name": "Geomorfologia — SGB 2024",
+    "color": "#527f9a",
+    "count": 339,
+    "source": "SGB — pacote SIG do Mapa Hidrogeológico de MS",
+    "url": "https://rigeo.sgb.gov.br/items/72faa1af-56fa-45cd-92d9-d53f2db27ee7",
+    "date": "2024",
+    "file": "data/geomorfologia_sgb_2024.geojson",
+    "default": false,
+    "description": "Compartimentos do relevo: planícies, depressões, patamares, planaltos, chapadas e serras.",
+    "note": "Cópia web de PIH MS. 339 feições na origem, 0 excluídas, 76 interceptadas pelo limite IBGE 2025. Geometria simplificada para visualização. Consultar documentação técnica da fonte.",
+    "license": "Dados institucionais: condições da fonte original. Redistribuição pendente de auditoria. PIH MS: Carlos Busón Buesa e Sandra Garcia Gabas; conteúdo original CC BY-NC-SA 4.0.",
+    "symbology": {
+      "field": "compartime",
+      "title": "Classes — compartime",
+      "classes": [
+        {
+          "value": "Chapadas",
+          "label": "Chapadas",
+          "color": "#f06670",
+          "provisional": true
+        },
+        {
+          "value": "Depressões",
+          "label": "Depressões",
+          "color": "#d1ff73",
+          "provisional": true
+        },
+        {
+          "value": "Patamares",
+          "label": "Patamares",
+          "color": "#ffff73",
+          "provisional": true
+        },
+        {
+          "value": "Planaltos",
+          "label": "Planaltos",
+          "color": "#ffbf61",
+          "provisional": true
+        },
+        {
+          "value": "Planícies",
+          "label": "Planícies",
+          "color": "#267300",
+          "provisional": true
+        },
+        {
+          "value": "Serras",
+          "label": "Serras",
+          "color": "#cd6699",
+          "provisional": true
+        }
+      ],
+      "note": "Paleta de referência PIH MS; equivalência com a legenda oficial não verificada.",
+      "source": "https://rigeo.sgb.gov.br/items/72faa1af-56fa-45cd-92d9-d53f2db27ee7",
+      "fillOpacity": 0.9
+    },
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "bacias_hidrograficas_sgb_2024",
+    "group": "Água",
+    "name": "Bacias hidrográficas — SGB / IMASUL",
+    "color": "#527f9a",
+    "count": 15,
+    "source": "SGB — pacote SIG do Mapa Hidrogeológico de MS",
+    "url": "https://rigeo.sgb.gov.br/items/72faa1af-56fa-45cd-92d9-d53f2db27ee7",
+    "date": "2014; pacote SGB 2024",
+    "file": "data/bacias_hidrograficas_sgb_2024.geojson",
+    "default": false,
+    "description": "Unidades hidrográficas estaduais da base SEMAC/IMASUL/PERH 2014, incluída no pacote SGB 2024.",
+    "note": "Cópia web de PIH MS. 15 feições na origem, 0 excluídas, 15 interceptadas pelo limite IBGE 2025. Geometria simplificada para visualização. Consultar documentação técnica da fonte.",
+    "license": "Dados institucionais: condições da fonte original. Redistribuição pendente de auditoria. PIH MS: Carlos Busón Buesa e Sandra Garcia Gabas; conteúdo original CC BY-NC-SA 4.0.",
+    "symbology": {
+      "field": "No",
+      "title": "Classes — No",
+      "classes": [
+        {
+          "value": "1",
+          "label": "Taquari (1)",
+          "color": "#d7fcb6",
+          "provisional": true
+        },
+        {
+          "value": "10",
+          "label": "Quitéria (10)",
+          "color": "#fcd7de",
+          "provisional": true
+        },
+        {
+          "value": "11",
+          "label": "Verde (11)",
+          "color": "#b3c8fc",
+          "provisional": true
+        },
+        {
+          "value": "12",
+          "label": "Pardo MS (12)",
+          "color": "#b3fcbd",
+          "provisional": true
+        },
+        {
+          "value": "13",
+          "label": "Ivinhema (13)",
+          "color": "#fcb8e5",
+          "provisional": true
+        },
+        {
+          "value": "14",
+          "label": "Amambaí (14)",
+          "color": "#dbfccf",
+          "provisional": true
+        },
+        {
+          "value": "15",
+          "label": "Iguatemi (15)",
+          "color": "#fcf0d7",
+          "provisional": true
+        },
+        {
+          "value": "2",
+          "label": "Correntes (2)",
+          "color": "#f5b3fc",
+          "provisional": true
+        },
+        {
+          "value": "3",
+          "label": "Negro MS (3)",
+          "color": "#c0e4fc",
+          "provisional": true
+        },
+        {
+          "value": "4",
+          "label": "Miranda (4)",
+          "color": "#fcd3bb",
+          "provisional": true
+        },
+        {
+          "value": "5",
+          "label": "Nabileque (5)",
+          "color": "#fcb3c4",
+          "provisional": true
+        },
+        {
+          "value": "6",
+          "label": "Apa (6)",
+          "color": "#cafce7",
+          "provisional": true
+        },
+        {
+          "value": "7",
+          "label": "Aporé (7)",
+          "color": "#b4b3fc",
+          "provisional": true
+        },
+        {
+          "value": "8",
+          "label": "Sucuriú (8)",
+          "color": "#efd2fc",
+          "provisional": true
+        },
+        {
+          "value": "9",
+          "label": "Santana (9)",
+          "color": "#fcf7c5",
+          "provisional": true
+        }
+      ],
+      "note": "Paleta de referência PIH MS; equivalência com a legenda oficial não verificada.",
+      "source": "https://rigeo.sgb.gov.br/items/72faa1af-56fa-45cd-92d9-d53f2db27ee7",
+      "fillOpacity": 0.9
+    },
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "cursos_agua_sgb_2024",
+    "group": "Água",
+    "name": "Cursos de água — SGB 2024",
+    "color": "#3388bb",
+    "count": 2279,
+    "source": "SGB — pacote SIG do Mapa Hidrogeológico de MS",
+    "url": "https://rigeo.sgb.gov.br/items/72faa1af-56fa-45cd-92d9-d53f2db27ee7",
+    "date": "2024",
+    "file": "data/cursos_agua_sgb_2024.geojson",
+    "default": false,
+    "description": "Rede de drenagem regional do pacote SGB; não representa toda a drenagem em escala de imóvel.",
+    "note": "Cópia web de PIH MS. 2280 feições na origem, 1 excluídas, 48 interceptadas pelo limite IBGE 2025. Geometria simplificada para visualização. Consultar documentação técnica da fonte.",
+    "license": "Dados institucionais: condições da fonte original. Redistribuição pendente de auditoria. PIH MS: Carlos Busón Buesa e Sandra Garcia Gabas; conteúdo original CC BY-NC-SA 4.0.",
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "massas_agua_sgb_2024",
+    "group": "Água",
+    "name": "Massas de água — SGB 2024",
+    "color": "#527f9a",
+    "count": 57,
+    "source": "SGB — pacote SIG do Mapa Hidrogeológico de MS",
+    "url": "https://rigeo.sgb.gov.br/items/72faa1af-56fa-45cd-92d9-d53f2db27ee7",
+    "date": "2024",
+    "file": "data/massas_agua_sgb_2024.geojson",
+    "default": false,
+    "description": "Superfícies de água mapeadas no pacote regional.",
+    "note": "Cópia web de PIH MS. 57 feições na origem, 0 excluídas, 8 interceptadas pelo limite IBGE 2025. Geometria simplificada para visualização. Consultar documentação técnica da fonte.",
+    "license": "Dados institucionais: condições da fonte original. Redistribuição pendente de auditoria. PIH MS: Carlos Busón Buesa e Sandra Garcia Gabas; conteúdo original CC BY-NC-SA 4.0.",
+    "symbology": {
+      "field": "TIPO",
+      "title": "Classes — TIPO",
+      "classes": [
+        {
+          "value": "LAGO OU LAGOA OU REP",
+          "label": "LAGO OU LAGOA OU REP",
+          "color": "#de6d6d",
+          "provisional": true
+        },
+        {
+          "value": "RIO",
+          "label": "RIO",
+          "color": "#6d8ede",
+          "provisional": true
+        },
+        {
+          "value": "null",
+          "label": "Não informado",
+          "color": "#aaa",
+          "provisional": true
+        }
+      ],
+      "note": "Paleta de referência PIH MS; equivalência com a legenda oficial não verificada.",
+      "source": "https://rigeo.sgb.gov.br/items/72faa1af-56fa-45cd-92d9-d53f2db27ee7",
+      "fillOpacity": 0.9
+    },
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "hidrogeologia_contatos_sgb_2024",
+    "group": "Água",
+    "name": "Contatos hidroestratigráficos — SGB 2024",
+    "color": "#527f9a",
+    "count": 1123,
+    "source": "SGB — pacote SIG do Mapa Hidrogeológico de MS",
+    "url": "https://rigeo.sgb.gov.br/items/72faa1af-56fa-45cd-92d9-d53f2db27ee7",
+    "date": "2024",
+    "file": "data/hidrogeologia_contatos_sgb_2024.geojson",
+    "default": false,
+    "description": "Linhas de contato entre unidades hidroestratigráficas do mapa oficial.",
+    "note": "Cópia web de PIH MS. 1123 feições na origem, 0 excluídas, 53 interceptadas pelo limite IBGE 2025. Geometria simplificada para visualização. Consultar documentação técnica da fonte.",
+    "license": "Dados institucionais: condições da fonte original. Redistribuição pendente de auditoria. PIH MS: Carlos Busón Buesa e Sandra Garcia Gabas; conteúdo original CC BY-NC-SA 4.0.",
+    "symbology": {
+      "field": "Tipo",
+      "title": "Classes — Tipo",
+      "classes": [
+        {
+          "value": "Contato de unidade hidroestratigráfica aflorante",
+          "label": "Contato de unidade hidroestratigráfica aflorante",
+          "color": "#de6d6d",
+          "provisional": true
+        },
+        {
+          "value": "Contato interpretado de unidade hidroestratigráfica subjacente",
+          "label": "Contato interpretado de unidade hidroestratigráfica subjacente",
+          "color": "#6d8ede",
+          "provisional": true
+        }
+      ],
+      "note": "Paleta de referência PIH MS; equivalência com a legenda oficial não verificada.",
+      "source": "https://rigeo.sgb.gov.br/items/72faa1af-56fa-45cd-92d9-d53f2db27ee7",
+      "fillOpacity": 0.9
+    },
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "pocos_siagas_ms",
+    "group": "Água",
+    "name": "Poços cadastrados — SIAGAS",
+    "color": "#126ab5",
+    "count": 3877,
+    "source": "SGB/SIAGAS; cópia PIH MS, Carlos Busón Buesa e Sandra Garcia Gabas",
+    "url": "https://siagasweb.sgb.gov.br/",
+    "date": "14/08/2026",
+    "file": "data/pocos_siagas_ms.geojson",
+    "default": false,
+    "description": "Localização de poços cadastrados, com informações construtivas e hidráulicas quando disponíveis. Não indica outorga ou disponibilidade de água.",
+    "note": "Cópia web de PIH MS. 3877 feições na origem, 0 excluídas, 0 interceptadas pelo limite IBGE 2025. Consultar documentação técnica da fonte. Campos ausentes permanecem nulos. Unidade de vazão estabilizada/capacidade específica não confirmada; valores mantidos como registrados.",
+    "license": "Dados institucionais: condições da fonte original. Redistribuição pendente de auditoria. PIH MS: Carlos Busón Buesa e Sandra Garcia Gabas; conteúdo original CC BY-NC-SA 4.0.",
+    "symbology": {
+      "field": "situacao",
+      "title": "Classes — situacao",
+      "classes": [
+        {
+          "value": "Abandonado",
+          "label": "Abandonado",
+          "color": "#a57b49",
+          "provisional": true
+        },
+        {
+          "value": "Bombeando",
+          "label": "Bombeando",
+          "color": "#126ab5",
+          "provisional": true
+        },
+        {
+          "value": "Colmatado",
+          "label": "Colmatado",
+          "color": "#afde6d",
+          "provisional": true
+        },
+        {
+          "value": "Equipado",
+          "label": "Equipado",
+          "color": "#b85aac",
+          "provisional": true
+        },
+        {
+          "value": "Fechado",
+          "label": "Fechado",
+          "color": "#5ab8a8",
+          "provisional": true
+        },
+        {
+          "value": "Não instalado",
+          "label": "Não instalado",
+          "color": "#b88d5a",
+          "provisional": true
+        },
+        {
+          "value": "Não utilizável",
+          "label": "Não utilizável",
+          "color": "#9979f7",
+          "provisional": true
+        },
+        {
+          "value": "Parado",
+          "label": "Parado",
+          "color": "#4df745",
+          "provisional": true
+        },
+        {
+          "value": "Poço RIMAS equipado c medidor automático de nível",
+          "label": "Poço RIMAS equipado c medidor automático de nível",
+          "color": "#f74581",
+          "provisional": true
+        },
+        {
+          "value": "Seco",
+          "label": "Seco",
+          "color": "#98583b",
+          "provisional": true
+        },
+        {
+          "value": "null",
+          "label": "Não informado",
+          "color": "#aaa",
+          "provisional": true
+        }
+      ],
+      "note": "Cores de identificação IVY CAR por situação cadastral; não são simbologia oficial SIAGAS.",
+      "source": "https://siagasweb.sgb.gov.br/",
+      "fillOpacity": 0.9
+    },
+    "scale": "Não confirmada no pacote"
+  },
+  {
+    "id": "armazens_sicarm_ms",
+    "group": "Logística",
+    "name": "Silos e armazéns — CONAB/WRI (2026)",
+    "color": "#d17b23",
+    "source": "World Resources Institute, Soft Commodity Infrastructure (Brazil); origem CONAB/SICARM",
+    "url": "https://source.coop/tristangruppwri/soft-commodity-infrastructure",
+    "date": "Compilação 23/07/2026; arquivo modificado 20/08/2026",
+    "license": "CC BY 4.0 declarada pelo catálogo WRI; preservar crédito e verificar condições da fonte original CONAB antes da publicação.",
+    "note": "967 linhas com UF MS; 7 descartadas. Limites municipais simplificados do protótipo. Não representa estoque atual nem atualização em tempo real. CDA repetidos não idênticos mantidos; não somar capacidades sem auditoria.",
+    "count": 960,
+    "default": false,
+    "file": "data/armazens_sicarm_ms.geojson",
+    "description": "Unidades armazenadoras georreferenciadas; capacidade registrada, não estoque corrente.",
+    "scale": "Pontos; precisão posicional não certificada."
+  }
+]
