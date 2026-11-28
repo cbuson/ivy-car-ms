@@ -167,3 +167,18 @@ Contatos hidroestratigráficos SGB 2024: 1.116 contatos aflorantes em linha cont
 
 ## v0.6.0 — rotas individuais e datas de corte
 32 percursos selecionáveis, um de cada vez: 31 reconstruídos na rede rodoviária histórica disponível, mais a Bioceânica preservada. Caminho para os Ervais permanece pendente porque há ponto fora da tolerância de 3 km do componente conectado. Não são rotas de navegação; continuidade física, permissões e condições atuais não foram verificadas. O original esquemático foi arquivado em docs. Ajuda > Datas de corte e atualização das bases mostra metadados por camada e caminhos opcionais para atualizar. Preserve data/local e data/camadas_locais.json ao extrair esta versão sobre a instalação existente: não há necessidade de baixar silos novamente se já importados. O importador SICAR aceita GPKG e ZIP de um tema. Nenhuma nova base externa foi baixada.
+
+### Publicação HTTPS com consulta federal
+
+Este pacote acrescenta um servidor público de leitura, separado do servidor
+local e das rotas de aquisição. Publique o Dockerfile em um serviço de
+contêineres HTTPS, na raiz do domínio, com acesso de saída aos GeoServer do
+SICAR. O serviço atende a interface e `GET /api/sicar-wfs` na mesma origem.
+A interface ativa essa rota automaticamente quando aberta nesse servidor.
+O mapa federal conserva a fonte dos perímetros e consulta os temas no GeoServer
+da Consulta Pública. Os arquivos estaduais de GeoPackage ficam fora do pacote.
+
+Para testar o contêiner localmente, execute `docker build -t ivy-car-publico .`
+e `docker run --rm -p 8080:8080 ivy-car-publico`. Abra
+`http://127.0.0.1:8080/` e consulte a área visível no menu CAR federal.
+A API aceita apenas operações de leitura previamente validadas no gateway.

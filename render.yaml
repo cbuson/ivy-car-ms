@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: ivy-car-sicar
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      - key: IVY_PAGES_ORIGIN
+        value: https://cbuson.github.io

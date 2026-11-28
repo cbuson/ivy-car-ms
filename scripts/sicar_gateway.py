@@ -51,6 +51,9 @@ def build(params):
     else:raise ValueError('Operação inválida.')
     return url+'?'+urllib.parse.urlencode(q)
 
+class WFSQueryError(ValueError):
+    pass
+
 def fetch(params):
     url=build(params)
     raw=sicar_transport.fetch(url,MAX)
@@ -61,7 +64,7 @@ def fetch(params):
         try:
             tree=ET.fromstring(raw); msg=' '.join((e.text or '').strip() for e in tree.iter() if e.tag.split('}')[-1] in ('ExceptionText','ServiceException'))[:250]
         except ET.ParseError: msg=''
-        raise ValueError('GeoServer retornou erro XML'+(': '+msg if msg else '.'))
+        raise WFSQueryError('GeoServer retornou erro XML'+(': '+msg if msg else '.'))
     obj=json.loads(raw)
     if obj.get('type')!='FeatureCollection' or not isinstance(obj.get('features'),list):raise ValueError('Resposta WFS inválida.')
     for f in obj['features']:
