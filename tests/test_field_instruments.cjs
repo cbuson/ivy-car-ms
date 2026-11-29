@@ -1,0 +1,18 @@
+const assert = require('node:assert/strict');
+const {cameraPose, clean, difference} = require('../field-instruments');
+const north = cameraPose({alpha: 0, beta: 90, gamma: 0, absolute: true});
+assert.equal(north.heading_deg, 0);
+assert.ok(Math.abs(north.inclination_deg) < 1e-9);
+assert.equal(cameraPose({alpha: 90, beta: 90, gamma: 0, absolute: true}).heading_deg, 270);
+assert.equal(cameraPose({alpha: 0, beta: 90, gamma: 0}).heading_deg, null);
+assert.equal(cameraPose({alpha: 0, beta: 0, gamma: 0, absolute: true}).heading_deg, null);
+const a = { ...north, role: 'a', axis: 'camera', heading_deg: 359, latitude: -20 };
+const b = { ...a, role: 'b', heading_deg: 1, inclination_deg: 3 };
+const items = clean([a,b,{...a,role:'other'}]);
+assert.equal(items.length, 2);
+assert.equal(items[0].latitude, undefined);
+assert.equal(difference(...items).horizontal, 2);
+assert.ok(Math.abs(difference(...items).vertical - 3) < 1e-9);
+assert.equal(difference(a, {...b,axis:'edge'}), null);
+assert.equal(difference(a, {...b,reference:null}).horizontal, null);
+console.log('Instrumentos: eixos, referência angular, retorno e limpeza de importação OK');
