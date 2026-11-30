@@ -112,7 +112,7 @@ Mantenha o endereço `http://127.0.0.1:18768/index.html`: IndexedDB depende da o
 
 ## v0.4.7 — Ajuda, autoria e bibliografia
 
-Dez seções da ajuda em português, acessíveis por ?, ⓘ e Mais. Inclui referências documentais selecionadas, as 49 fontes locais e os 12 serviços remotos, separados por estado de aquisição; catálogo pesquisável e cópia HTML/Markdown/CSV. Logos originais UEMS/PPGDRS e perfis biográficos recuperados do pacote JOAJU MS, sem declaração de endosso; verificar autorização de publicação. Metadados bibliográficos e licenças externas ainda sujeitos a revisão. Nenhuma alteração nas geometrias, perfis, itinerários, armazenamento do caderno ou porta 18768.
+Dez seções da ajuda em português, acessíveis por ?, ⓘ e Mais. Inclui referências documentais selecionadas, as 49 fontes locais e os 12 serviços remotos, separados por estado de aquisição; catálogo pesquisável e cópia HTML/Markdown/CSV. O IVY CAR é desenvolvido no âmbito do projeto de pós-doutorado. A UEMS e o PPGDRS autorizaram o uso de seus logotipos neste projeto. Os perfis biográficos foram recuperados do pacote JOAJU MS e sua autorização de publicação deve ser verificada separadamente. Metadados bibliográficos e licenças externas ainda sujeitos a revisão. Nenhuma alteração nas geometrias, perfis, itinerários, armazenamento do caderno ou porta 18768.
 
 
 ## v0.4.8 — SICAR federal e poços locais
