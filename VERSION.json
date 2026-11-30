@@ -1,7 +1,7 @@
 {
   "name": "IVY CAR",
   "version": "0.6.7-campo",
-  "status": "Consulta federal por tema independente, progressiva; filtro espacial e alternativa em lotes; verificação exploratória registrada em validacao_exploratoria",
+  "status": "Consulta CAR por área e tema com medição exportável no navegador.",
   "date": "2026-11-29",
   "pilot": "Mato Grosso do Sul",
   "language": "pt-BR",
@@ -10,12 +10,12 @@
   "official_car_data": false,
   "source_code_license": "MIT (arquivo LICENSE); licenças de dados e materiais de terceiros são independentes",
   "data_redistribution": "pendente de verificação por fonte",
-  "online_connector": "Conectores experimentais. Consulta federal temática observada em produção; avaliação sistemática de disponibilidade e desempenho pendente.",
+  "online_connector": "Conectores experimentais; avaliação sistemática de disponibilidade e desempenho pendente.",
   "local_layers": 50,
   "local_records": 47819,
   "territory": "Mato Grosso do Sul",
   "hex_stats": "históricos; não recalculados",
-  "federal_car": "WFS 1.0.0: área ou código; 51 tipos temáticos identificados no Consulta SICAR 1.0.1; consulta temática observada na PWA pública; compatibilidade CORS direta por origem não verificada nessa sessão; 9 categorias locais preservadas",
+  "federal_car": "WFS 1.0.0: área ou código; 51 tipos temáticos identificados no Consulta SICAR 1.0.1; compatibilidade CORS direta por origem não verificada nessa sessão; 9 categorias locais preservadas",
   "state_car": "conector experimental; download pendente",
   "car_importer": "testado com geometria sintética; dados oficiais pendentes",
   "hex_default": false,
@@ -27,7 +27,7 @@
   "thematic_style": "SGB: renderer recuperado; outras paletas identificadas; PIN MS: atualização local pendente",
   "field_notebook": "Instrumentos experimentais de ITA MAÑA: mira traseira, leituras avulsas e sequência A/B/retorno, foto do alvo e exportação; Caderno territorial: fichas opcionais, contexto poligonal, vínculo manual, GPS, área local, foto opcional original, relatório HTML A4, GPX/JSON/CSV/GeoJSON/ZIP; validação física pendente",
   "help": "113 fichas didáticas (50 locais, 51 tipos federais, 12 serviços remotos), 7 atividades, glossário e guia imprimível; datas de corte e atualização opcional preservadas. Capítulo de arquitetura, instalação por dispositivo, privacidade, limites e exercício de verificação offline.",
-  "federal_selection": "Vista: filtro espacial MS por tema independente; até 500 feições por tema, 200 perímetros por vista; alternativa em lotes de 15 (máximo 60 lotes); 24 MiB de feições por consulta. Avançada manual: 15 códigos. Verificação exploratória em produção; medições repetidas pendentes.",
+  "federal_selection": "Vista: filtro espacial MS por tema independente; até 500 feições por tema, 200 perímetros por vista; alternativa em lotes de 15 (máximo 60 lotes); 24 MiB de feições por consulta. Avançada manual: 15 códigos. Medição exportável; avaliação repetida pendente.",
   "map_reference": "OSM Carto padrão/cinza opcional, grade geográfica WGS84 adaptativa e coordenadas do centro; teste de rede real pendente",
   "sicar_transport": "HTTPS verificado: Python/OpenSSL; alternativa curl.exe do Windows em falha TLS, teste real pendente",
   "cartographic_line_style": "Contatos hidroestratigráficos: linhas contínuas e tracejadas, cores de visualização IVY CAR, espessura/opacidade adaptativas; rótulos municipais sem sobreposição.",
@@ -43,13 +43,5 @@
     "áreas urbanizadas"
   ],
   "car_ui": "APP e APP a recompor separadas; seleção por grupo; estados individuais; consulta automática opcional, desativada inicialmente",
-  "validacao_exploratoria": {
-    "ambiente": "PWA pública, IVY CAR v0.6.7-campo",
-    "centro_aproximado_wgs84": {
-      "latitude": -20.5,
-      "longitude": -54.525
-    },
-    "resultado": "APP de rios até 10 m: 81 feições recebidas. Perímetros: limite de 200 feições atingido, sem resultado integral.",
-    "limites": "Observação da interface em uma sessão. Não foram registrados bytes, latência, caminho de rede por camada ou carga do SICAR."
-  }
+  "consulta_metricas": "Duração, requisições do navegador, bytes do corpo lido e resultado por camada. Chamadas internas do relay fora da medição."
 }

@@ -182,3 +182,15 @@ Para testar o contêiner localmente, execute `docker build -t ivy-car-publico .`
 e `docker run --rm -p 8080:8080 ivy-car-publico`. Abra
 `http://127.0.0.1:8080/` e consulte a área visível no menu CAR federal.
 A API aceita apenas operações de leitura previamente validadas no gateway.
+
+## Medição das consultas CAR
+
+Em **CAR → área visível → Medição da consulta**, exporte o JSON gerado pela última consulta federal ou estadual da sessão. O arquivo registra área, temas, duração, tentativas de requisição no navegador, bytes do corpo lido e resultado por camada. Respostas incompletas ou com tamanho desconhecido são sinalizadas. Os bytes são medidos após a descompressão e não representam tráfego de rede. As chamadas internas do relay, carga do SICAR e comparação com arquivos integrais exigem medições próprias. Nenhum resultado de teste é incluído por padrão.
+
+### Pontos de revisão do protótipo
+
+- Executar séries repetidas em recortes comparáveis e manter testes automatizados de comportamento e limites, além da verificação em produção.
+- Medir a disponibilidade e o arranque após inatividade no plano gratuito do Render. Avaliar hospedagem contínua para operação institucional.
+- Medir chamadas repetidas ao serviço de origem antes de dimensionar cache. Verificar atributos suportados pela fonte para filtros adicionais.
+- Conferir direitos de redistribuição por camada e a proveniência do catálogo de temas. A licença MIT do código é independente dessas permissões.
+- Documentar parâmetros necessários para replicar o piloto em outras UFs e identificar a versão enviada por tag após a revisão.
