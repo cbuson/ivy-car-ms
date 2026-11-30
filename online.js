@@ -1,11 +1,12 @@
 'use strict';
 /* Explicit, bounded read-only ArcGIS queries. No credentials or automatic refresh. */
 let onlineBusy=false;
-async function onlineJSON(url,params={},measure=null){
+async function onlineJSON(url,params={},measure=null,signal){
  const started=performance.now();let status=null,bytes=null;
  const u=new URL(url); for(const [k,v] of Object.entries(params))u.searchParams.set(k,String(v));
  const ctl=new AbortController(), timer=setTimeout(()=>ctl.abort(),20000);
- try {const r=await fetch(u,{signal:ctl.signal,credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer'});status=r.status;if(!r.ok)throw Error('HTTP '+r.status);let x;if(measure){const raw=await r.arrayBuffer();bytes=raw.byteLength;x=JSON.parse(new TextDecoder().decode(raw));}else{x=await r.json();}if(x.error)throw Error('Serviço retornou erro '+(x.error.code||''));return x}finally{clearTimeout(timer);measure?.({status,body_bytes:bytes,complete:bytes!==null,duration_ms:Math.round(performance.now()-started)});}
+ const abort=()=>ctl.abort();signal?.addEventListener('abort',abort,{once:true});if(signal?.aborted)abort();
+ try {const r=await fetch(u,{signal:ctl.signal,credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer'});status=r.status;if(!r.ok)throw Error('HTTP '+r.status);let x;if(measure){const raw=await r.arrayBuffer();bytes=raw.byteLength;x=JSON.parse(new TextDecoder().decode(raw));}else{x=await r.json();}if(x.error)throw Error('Serviço retornou erro '+(x.error.code||''));return x}finally{clearTimeout(timer);signal?.removeEventListener('abort',abort);measure?.({status,body_bytes:bytes,complete:bytes!==null,duration_ms:Math.round(performance.now()-started)});}
 }
 async function renderOnline(scope=false){
  const carOnly=Boolean(scope), federal=scope==='federal', estadual=scope==='estadual';

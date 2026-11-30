@@ -82,8 +82,8 @@ const IvySicar=(()=>{
  // Direct spatial selection, independently of the number of property boundaries.
  function thematicFilter(geom,b){if(!/^(?:the_geom|geom|geometry|geo_[a-z0-9_]{1,64})$/.test(geom))throw Error('Campo geométrico não permitido.');return "cod_imovel LIKE 'MS-50%' AND BBOX("+geom+','+b.join(',')+",'EPSG:4674')";}
  const batchCodes=ids=>Array.from({length:Math.ceil(ids.length/15)},(_,i)=>ids.slice(i*15,i*15+15));
- async function viewport(b,ids,onProgress=()=>true,measure=null){
- if(busy)throw Error('Outra consulta federal em andamento.');busy=true;viewportMeasure=measure;ctl=new AbortController();try{
+ async function viewport(b,ids,onProgress=()=>true,measure=null,signal){
+ if(busy)throw Error('Outra consulta federal em andamento.');busy=true;viewportMeasure=measure;ctl=new AbortController();const abort=()=>ctl.abort();signal?.addEventListener('abort',abort,{once:true});if(signal?.aborted)abort();try{
  const wanted=themes.length?themes:await fetchJson('data/sicar-online-themes.json');
  const chosen=wanted.filter(t=>ids.includes(t.id));const layers=[],errors=[],reports=[];
  const tasks=[...(ids.includes('perimetro')?[boundary]:[]),...chosen];let fs=null,perimFailure=null,attempted=false,bytes=0,batchBudget=60,transportFailures=0,stopReason='';
@@ -91,6 +91,7 @@ const IvySicar=(()=>{
  const getPerim=async()=>{if(!attempted){attempted=true;try{fs=(await query(perim,{bbox:b.join(',')},200)).filter(f=>overlaps(f.bbox,b));}catch(e){perimFailure=e;}}if(perimFailure)throw perimFailure;return fs;};
  function putResult(t,found,partial=''){const visible=found.filter(f=>overlaps(f.bbox,b));const n=new TextEncoder().encode(JSON.stringify(visible)).length;if(bytes+n>24*1024*1024)throw Error('Limite de memória desta consulta (24 MiB de feições). Reduza a área ou os temas.');bytes+=n;layers.push({t,fs:visible.map((f,i)=>({...f,id:String(i)}))});reports.push({id:t.id,status:partial?'partial':visible.length?'received':'empty',count:visible.length,message:partial});if(partial)errors.push(t.label+': '+partial);}
  for(const t of tasks){
+   if(signal?.aborted)break;
    if(stopReason){reports.push({id:t.id,status:'error',message:stopReason});errors.push(t.label+': '+stopReason);if(notifyProgress()===false)break;continue;}
    try{
      if(t.id==='perimetro'){putResult(t,await getPerim());}
@@ -113,7 +114,7 @@ const IvySicar=(()=>{
    if(notifyProgress()===false)break;
  }
  return {layers,errors,reports,count:fs?new Set(fs.map(codeOf)).size:null};
- }finally{viewportMeasure=null;busy=false;ctl=null;}
+ }finally{signal?.removeEventListener('abort',abort);viewportMeasure=null;busy=false;ctl=null;}
  }
  return {render,viewport,parseCodes,params,filter,onlySelected,toggleCode,signature,thematicFilter,batchCodes};
 })();

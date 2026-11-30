@@ -30,3 +30,9 @@ header img{background:#193f32;border:1px solid #b9d9a6;border-radius:9px;color-s
 .ivy-architecture{margin:12px 0;display:grid;gap:6px;min-width:0}.ivy-arch-node{border:1px solid #91a89a;border-radius:8px;padding:12px;display:grid;gap:5px;overflow-wrap:anywhere}.ivy-arch-device{border:2px solid #54866b}.ivy-arch-storage{padding:9px;border:1px dashed #91a89a;border-radius:6px;display:grid;gap:4px}.ivy-arch-arrow{text-align:center;font-size:.85em;padding:3px;overflow-wrap:anywhere}.ivy-architecture figcaption{font-size:.85em;line-height:1.4;margin:5px 0}.ivy-arch-node span,.ivy-arch-storage span{font-size:.9em;line-height:1.4}
 
 .vc-item small[data-state=partial]{font-weight:650}.vc-go-bottom{position:sticky;bottom:0;z-index:2}#vcProgress{accent-color:#307551}
+
+.vc-loading{width:min(23rem,calc(100% - 2rem));max-height:calc(100% - 2rem);box-sizing:border-box;border:1px solid #9ab09f;border-radius:14px;background:#fffdf5;color:#193f32;padding:1rem 1.25rem;box-shadow:0 12px 32px #193f324d}
+.vc-loading::backdrop{background:#193f323b}
+.vc-loading h2{margin:0;font-size:1.15rem}
+.vc-loading progress{display:block;width:100%;accent-color:#286047}
+.vc-loading button{min-height:44px}
