@@ -20,7 +20,8 @@ def application(environ, start):
     def with_cors(status, headers, exc_info=None):
         headers = [*headers, ('Vary', 'Origin')]
         if origin:
-            headers.append(('Access-Control-Allow-Origin', origin))
+            headers.extend([('Access-Control-Allow-Origin', origin),
+                            ('Access-Control-Expose-Headers', 'X-IVY-Cache')])
         return start(status, headers, exc_info)
 
     method = environ.get('REQUEST_METHOD')
