@@ -62,4 +62,21 @@ const IvyField=(()=>{
  function drawMap(){if(measureState?.length){ctx.save();const ps=measureState.map(p=>px([p.longitude,p.latitude]));ctx.strokeStyle='#a34e16';ctx.fillStyle='#a34e16';ctx.lineWidth=3;if(ps.length===2){ctx.beginPath();ctx.moveTo(...ps[0]);ctx.lineTo(...ps[1]);ctx.stroke();}for(const q of ps){ctx.beginPath();ctx.arc(...q,5,0,Math.PI*2);ctx.fill()}ctx.restore();}if(!visible&&!trackState)return;ctx.save();for(let r of records){if(!visible&&r.id!==trackState?.record.id)continue;for(const seg of IvyTerritory.segments(r.track)){if(seg.length<2)continue;ctx.strokeStyle='#773e93';ctx.lineWidth=3;ctx.beginPath();seg.forEach((p,i)=>{let q=px([p.longitude,p.latitude]);if(i)ctx.lineTo(...q);else ctx.moveTo(...q)});ctx.stroke();}if(!core.position(r.position))continue;let q=px([r.position.longitude,r.position.latitude]);if(q[0]<-10||q[0]>W+10||q[1]<-10||q[1]>H+10)continue;ctx.fillStyle='#8b348d';ctx.strokeStyle='#fff';ctx.lineWidth=2;ctx.beginPath();ctx.arc(q[0],q[1],6,0,Math.PI*2);ctx.fill();ctx.stroke();}ctx.restore();}
  function selectMap(x,y){if(measureState){if(measureState.length===2)measureState=[];const [longitude,latitude]=ll(x,y),p={latitude,longitude};if(inMS(p)!==true){notify('Selecione um ponto no território de MS.');return true;}measureState.push(p);if(measureState.length===2){const d=IvyTerritory.distance(...measureState);el('fcmeasuremap').textContent='× '+(d>=1000?(d/1000).toFixed(2)+' km':d.toFixed(0)+' m')+' · Limpar';notify('Distância aproximada em linha reta; não mede percurso ou terreno.');}else notify('Toque no segundo ponto.');requestDraw();return true;}if(!visible)return false;let r=records.find(r=>core.position(r.position)&&Math.hypot(...px([r.position.longitude,r.position.latitude]).map((v,i)=>v-[x,y][i]))<10);if(!r)return false;if(trackState?.record.id===r.id){notify('Encerre o percurso antes de editar.');return true;}edit(r);return true;}
  document.addEventListener('visibilitychange',()=>{if(document.hidden){stopSensors();instruments?.stop();if(el('fclive'))el('fclive').textContent='Sensores desligados';}});window.addEventListener('pagehide',()=>{stopSensors();instruments?.stop()});window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue='';}});
- return Object.freeze({render,drawMap,selectMap,leave,canLeave,linkFeature:(m,f)=>edit(null,IvyTerritory.describe(m,f,'vínculo manual; sem inferência espacial')),isVisible:()=>visible,ready:()=>ready});})();
+ function exportMapFeatures(area) {
+  if (!ready) throw Error('Aguarde o carregamento do Caderno de Campo.');
+  const features = core.geo(records).features;
+  return [
+   ['Point', 'observacoes-campo', 'Observações de campo'],
+   ['LineString', 'percursos-campo', 'Percursos de campo']
+  ].map(([type, id, name]) => ({
+   layer: {id, name, source: 'Caderno de Campo · registros deste dispositivo',
+    license: 'Conteúdo do usuário. Revise a localização e as notas antes de compartilhar.'},
+   features: features.filter(feature => {
+    if (feature.geometry.type !== type) return false;
+    const box = [Infinity, Infinity, -Infinity, -Infinity];
+    scanCoords(feature.geometry.coordinates, box);
+    return overlaps(box, area);
+   })
+  })).filter(layer => layer.features.length);
+ }
+ return Object.freeze({render,exportMapFeatures,drawMap,selectMap,leave,canLeave,linkFeature:(m,f)=>edit(null,IvyTerritory.describe(m,f,'vínculo manual; sem inferência espacial')),isVisible:()=>visible,ready:()=>ready});})();
